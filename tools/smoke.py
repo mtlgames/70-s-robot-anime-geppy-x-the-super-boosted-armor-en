@@ -29,7 +29,9 @@ def boot(disc, original):
         return disc, 1, f"missing {image}"
     cmd = [sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts/emu.py"), str(image),
            "--out", str(ROOT / f"work/qa/smoke/disc{disc}"), "--route", str(ROOT / "tools/routes/boot.txt"), "--smoke"]
-    r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
+    # DEVNULL: an unattended harness may hand us an invalid stdin handle, and inheriting it raises WinError 6
+    r = subprocess.run(cmd, cwd=ROOT, stdin=subprocess.DEVNULL, capture_output=True, text=True, encoding="utf-8",
+                       errors="replace")
     return disc, r.returncode, (r.stdout + r.stderr).strip()
 
 

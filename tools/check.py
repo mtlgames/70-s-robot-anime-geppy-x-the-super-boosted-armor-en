@@ -19,7 +19,9 @@ def parts():
 
 def run(job):
     name, cmd = job
-    r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
+    # DEVNULL: an unattended harness may hand us an invalid stdin handle, and inheriting it raises WinError 6
+    r = subprocess.run(cmd, cwd=ROOT, stdin=subprocess.DEVNULL, capture_output=True, text=True, encoding="utf-8",
+                       errors="replace")
     return name, r.returncode, (r.stdout + r.stderr).strip()
 
 
