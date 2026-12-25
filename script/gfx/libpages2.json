@@ -1,0 +1,496 @@
+{
+ "entries": [
+  {
+   "id": "BG_B_883",
+   "kind": "page",
+   "jp": "アオシマの合体巨艦シリーズのひとつで、合体ロボ「ムサシ」の母艦。ムサシの上半身がそのまま艦橋になっているという奇想天外なアイデアは、当時の子供達に相当のショックを与えたに違いない。ゲーム本編には出て来ないが、作者が好きだったので入れた。",
+   "en": "One of Aoshima's Combining Battleship series, mother ship of the Combining Robot \"Musashi\". The wild idea of Musashi's upper body serving as is for the bridge must have quite shocked the children of the day. It is not in the game proper, but the author liked it, so in it went."
+  },
+  {
+   "id": "BG_B_884",
+   "kind": "page",
+   "jp": "隠しキャラ。なかなか本来の威力を発揮できない64式に業を煮やした防衛隊司令部は、強引にパワーアップを施して戦線に投入した。結果、登場の瞬間、にせゲッPのビームで爆発四散した。合掌。",
+   "en": "Hidden character. Defense Force command, tired of the Type 64 never using its true power, forced a power-up on it and sent it to war. Fake Geppy's beam blew it up at once. Rest in peace."
+  },
+  {
+   "id": "BG_B_885",
+   "kind": "page",
+   "jp": "隠しキャラ。ウシビーストとともに宇宙に散ったゲッPエックスの機体を防衛軍がひそかに回収し、開発した、最新鋭ロボット。しかしその性能は、謎に包まれている…。",
+   "en": "Hidden character. The Defense Forces secretly recovered the wreck of Geppy-X, lost in space with the Bull Beast, and from it built this very latest robot. Its abilities, however, are shrouded in mystery..."
+  },
+  {
+   "id": "BG_B_886",
+   "kind": "page",
+   "jp": "隠しキャラ。64式ロボの水中戦仕様モデルの試験機。シュノーケル、足ヒレなどを装備するほか、防水対策も施されているのがうかがえる。",
+   "en": "Hidden character. A test unit for the underwater combat model of the Type 64 Robot. Besides its snorkel, flippers and so on, one can see that it has even been waterproofed."
+  },
+  {
+   "id": "BG_B_887",
+   "kind": "page",
+   "jp": "ヒッサーにかわって地球侵略の任についたジャーグが搭乗する。自分の乗り込むメカにいちいち顔をつけたり、赤く塗って目立ってみたり等、いろいろとこだわりのある御仁である。彼の部下は、苦労することだろう。",
+   "en": "Flown by Jarg, who took over from Hisser the task of invading the Earth. A gentleman of many fixations, he puts a face on every machine he rides and paints it red so as to stand out. His subordinates must have a very hard time of it."
+  },
+  {
+   "id": "BG_B_888",
+   "kind": "page",
+   "jp": "地獄谷にて、おびきだされたゲッPエックスを迎撃するべく配備された、ビーム発射基地。随所に配置されたサテライトにビームを反射させることにより複雑な地形でも敵に一撃必殺の攻撃を行える。",
+   "en": "A beam base stationed in Hell Valley to intercept Geppy-X once it was lured there. By bouncing its beam off satellites placed all around, it can strike an enemy dead in one blow, even over complex terrain."
+  },
+  {
+   "id": "BG_B_889",
+   "kind": "page",
+   "jp": "隠しキャラ。ゲッPと同じシステムを搭載することにより、複雑な変形ギミックを持つことになった。人類の科学技術の粋を集めて設計された、シンプルで飽きの来ないデザインとなっている。",
+   "en": "Hidden character. Given the same system as Geppy, it gained a complex transforming gimmick. Designed with the finest of human science and technology, it has a simple look one never tires of."
+  },
+  {
+   "id": "BG_B_890",
+   "kind": "page",
+   "jp": "隠しキャラ。アオシマの合体巨艦シリーズで、最も人気の高いものであろう。艦首部にはアトランジャーを格納しており、ビッグサイズのモデルは、当時の子供達のあこがれのまとであった。",
+   "en": "Hidden character. Surely the most popular of Aoshima's Combining Battleship series. It carries Atlanger inside its bow, and the big-size model kit was the envy of every child of the day."
+  },
+  {
+   "id": "BG_B_891",
+   "kind": "page",
+   "jp": "言わずと知れたアオシマの大傑作ロボット。現在の目で見てもまったく古さを感じさせない、素晴らしいデザインである。彼の友情出演には、本当に大感謝である。",
+   "en": "Aoshima's great masterpiece of a robot, as everyone knows. Its splendid design does not look the least bit dated, even to modern eyes. We are truly and deeply grateful for his guest appearance."
+  },
+  {
+   "id": "BG_B_892",
+   "kind": "page",
+   "jp": "地球防衛隊が開発した、凡庸人型防衛兵器。首都に出現したアルマジロビースト迎撃のため、投入されるが…。",
+   "en": "A mediocre Earth Defense Force robot, sent to stop the Armadillo Beast in the capital, but..."
+  },
+  {
+   "id": "BG_B_893",
+   "kind": "page",
+   "jp": "現状で飛行能力を持たない64式を輸送するための大型ヘリコプター。",
+   "en": "A large helicopter for carrying the Type 64, which at present is unable to fly."
+  },
+  {
+   "id": "BG_B_894",
+   "kind": "page",
+   "jp": "呉石博士の孫娘であるミオが操縦する、補給用のロボット。呉石博士がゲッPエックスを開発する際に、プロトタイプとして制作したロボットをベースにしてあるため、関節部の形状が球体であることに注目したい。また、ゲッPに対する「愛情回路」も組み込まれている。微力ながらも、ある程度の戦闘能力を有している。",
+   "en": "A supply robot flown by Mio, Dr. Kureishi's grandchild. Note that its joints are ball-shaped, for it is based on the robot the Doctor built as a prototype while developing Geppy-X. It has a built-in \"Affection Circuit\" aimed at Geppy. Though weak, it can fight to some degree."
+  },
+  {
+   "id": "BG_B_895",
+   "kind": "page",
+   "jp": "アメリカの巨大ロボット選手権の第1位に輝いたロボット。主に射撃戦を得意とし、それを見る者に、古き良き時代をほうふつとさせるようなデザインセンスは、まさしくアメリカン・スピリットにあふれているといえよう。",
+   "en": "The robot that won first place in America's Giant Robot Title Match. It excels chiefly at gunfights, and its sense of design, which calls to the beholder's mind the good old days, may fairly be said to overflow with the American spirit."
+  },
+  {
+   "id": "BG_B_896",
+   "kind": "page",
+   "jp": "記念すべき放映第一回目の前半に登場した大型宇宙ビースト。円盤形態、戦車形態、怪獣形態…と、変形することができる。全長102m 体重6万5千t 腕力はアフリカゾウの実に2千倍。",
+   "en": "A large Space Beast that appeared in the first half of the historic first broadcast. It can change into saucer form, tank form, monster form and so on. Length: 102 m. Weight: 65,000 t. Arm strength: a full 2,000 times that of an African elephant."
+  },
+  {
+   "id": "BG_B_897",
+   "kind": "page",
+   "jp": "第一話の後半に登場する、大型宇宙ビースト。飛翔時のはばたきによって起こるソニックブームは、地上に甚大な被害をもたらした。サイチョウをモデルにデザインされており、ハゲタカのようなフォルムを持つ。全長138.5m 翼開長148m 体重4万t 口から発射する超音波は、カラオケBOX200軒分。",
+   "en": "A large Space Beast from the second half of Episode 1. The sonic booms of its beating wings did terrible damage below. Modeled on the hornbill, it is shaped like a vulture. Length: 138.5 m. Wingspan: 148 m. Weight: 40,000 t. The ultrasonic waves from its mouth equal 200 karaoke parlors."
+  },
+  {
+   "id": "BG_B_898",
+   "kind": "page",
+   "jp": "太平洋深海に沈む戦艦の残骸を寄せ集めて作られた大型宇宙ビースト。深海悪魔作戦の阻止に乗り出してくるゲッPエックス迎撃のために配備された。全長143m 総排水量8万t 積み込まれた弾薬は野球場30杯分。",
+   "en": "A large Space Beast pieced together from the wrecks of battleships lying deep in the Pacific. It was stationed to intercept Geppy-X when it moved to thwart Operation Deep-Sea Demon. Length: 143 m. Displacement: 80,000 t. Ammunition aboard: enough to fill 30 baseball stadiums."
+  },
+  {
+   "id": "BG_B_899",
+   "kind": "page",
+   "jp": "地球の制海権を一気に手中に収めるために配備された、巨大サメ型宇宙ビースト。深海に潜み、頭上を通過する漁船やタンカーを襲った。全長120m 体重5万5千t 水中をマッハ8で移動する。",
+   "en": "A giant shark-shaped Space Beast, deployed to seize command of the Earth's seas at a stroke. Lurking in the depths, it attacked the fishing boats and tankers that passed overhead. Length: 120 m. Weight: 55,000 t. Travels underwater at Mach 8."
+  },
+  {
+   "id": "BG_B_900",
+   "kind": "page",
+   "jp": "北海道は大雪山に生息する雪男を改造した宇宙ビースト。雪男が本来持っている抜群の運動性能を誇る。太郎少年とは、友達であるらしい。雪男の友達…。(^^;) 全長87m 体重2万8千t 一日に食べる量は、ゲラダヒヒ2千頭分。",
+   "en": "A Space Beast remodeled from a yeti living in Mount Daisetsu, Hokkaido. It boasts the superb agility natural to yetis. It is apparently friends with young Taro. A yeti's friend... (^^;) Length: 87 m. Weight: 28,000 t. It eats as much in a day as 2,000 gelada baboons."
+  },
+  {
+   "id": "BG_B_901",
+   "kind": "page",
+   "jp": "日本氷河期作戦のために開発された、氷河発生能力を持つ宇宙ビースト。踵兄弟という、宇宙悪魔帝国の下級兵士が操縦する他、モンタロービースト、タマタロービースト、出血ゴロービーストを体内で生産している。全長98m 体重7万t 足の大きさは、温泉旅館の大宴会場10個分。",
+   "en": "A Space Beast that makes glaciers, for Operation Japan Ice Age. It is piloted by the Heel Brothers, lowly soldiers of the Space Demon Empire, and it makes Montaro, Tamataro and Bleeding Goro Beasts inside itself. Length: 98 m. Weight: 70,000 t. Its feet are as big as 10 banquet halls at a spa inn."
+  },
+  {
+   "id": "BG_B_902",
+   "kind": "page",
+   "jp": "宇宙ビースト運搬能力もある、超弩級空中戦艦。艦首にある顔は分離して、Aパーツ、Bパーツドッキング後は、専用宇宙ビーストになる。全長666m 重量百万t 着陸すると、自重で崩壊すること必至。",
+   "en": "A huge air battleship that can carry Space Beasts. Its bow face splits off and, once Parts A and B dock, is a Space Beast of its own. Length: 666 m. Weight: 1,000,000 t. Landing would surely crush it flat."
+  },
+  {
+   "id": "BG_B_903",
+   "kind": "page",
+   "jp": "ヒッサー艦から分離した、ヒッサー専用の宇宙ビースト。タコをモチーフにしたデザイン。エックス1号のエックスワンキックで倒される。全長70m 体重1万t",
+   "en": "Hisser's Personal Space Beast, detached from her ship. Its design is based on the octopus. It is felled by the X-One Kick of X Unit 1. Length: 70 m. Weight: 10,000 t."
+  },
+  {
+   "id": "BG_B_904",
+   "kind": "page",
+   "jp": "富士山大爆破作戦のために開発された宇宙ビースト。本体は超核子爆弾であり、富士山大爆発を阻止するために、ゲッPエックスは宇宙にある「ビースト墓場」に投棄したが、もろともに爆発、宇宙に散華した 全長200m 体重11万t 強力なウシビースト胃で、なんでも溶かすぞ！",
+   "en": "A Space Beast developed for Operation Blow Up Mt. Fuji. Its body is a super nucleon bomb. To stop the eruption, Geppy-X dumped it in space's \"Beast Graveyard\", but both blew up and died gloriously. Length: 200 m. Weight: 110,000 t. Its mighty Bull Beast stomach dissolves anything!"
+  },
+  {
+   "id": "BG_B_905",
+   "kind": "page",
+   "jp": "ゲッPエックスの不在を狙って、大規模な侵略を開始したビースト軍団の中心的存在。それまでの宇宙ビーストと違い、かなりの知性を有する、大幹部。アトランジャー、クィーンフェアリー、ワイルドジョンを捕獲し、地獄谷ではりつけにした。身長95m 体重3万5千t",
+   "en": "Leader of the Beast army that began a great invasion while Geppy-X was away. Unlike earlier Space Beasts, this top officer is highly intelligent. It captured Atlanger, Queen Fairy and Wild John and crucified them in Hell Valley. Height: 95 m. Weight: 35,000 t."
+  },
+  {
+   "id": "BG_B_906",
+   "kind": "page",
+   "jp": "メテヲボーグ・バンダの下半身が割れて、弟のバイラが出現した状態。兄弟の愛情パワーによって発生する「兄弟ビーム」は、超強力だ！身長88m 体重3万1千t 口は悪いが、性格は結構いいヤツだ！",
+   "en": "Meteoborg Banda with its lower half split open to reveal little brother Byra. The \"Brother Beam\", born of the power of brotherly love, is super strong! Height: 88 m. Weight: 31,000 t. Foul-mouthed, but a pretty nice guy at heart!"
+  },
+  {
+   "id": "BG_B_907",
+   "kind": "page",
+   "jp": "新幹線にぎたいしたビーストのロボット形態。その車内に修学旅行に向かう子供達を乗せたままの戦いでゲッPを苦戦させた。よくよく見ると先頭車両が3つあるが、頭部は合体後に生えてくるので、気にしないでください。身長101m 体重3万t 物語もここらへんから、製作陣につかれとマンネリ化が見え始める。",
+   "en": "Robot form of a Beast disguised as a Shinkansen. It gave Geppy a hard fight with children on a school trip still aboard. Look closely and there are three lead cars, but the head sprouts after combining, so please don't mind. Height: 101 m. Weight: 30,000 t. About here, the staff begin to show fatigue and the story gets stale."
+  },
+  {
+   "id": "BG_B_908",
+   "kind": "page",
+   "jp": "ゲッPダブルエックスにいわれのない汚名を着せるべく開発されたメテヲボーグ。よく見るとつま先がとがっていたり、目つきが悪そうだったり、マフラーが黄色かったりすることで、本物と区別できるぞ。身長24～26m 体重8千t ほとんどゲッPダブルエックスと同等の性能を有しているが、熱い正義の心に負けたと言える。",
+   "en": "A Meteoborg built to smear Geppy-XX's good name with crimes it never did. Look well and you can tell it from the real one by its pointed toes, its nasty look and its yellow scarf. Height: 24 to 26 m. Weight: 8,000 t. Its abilities are almost the equal of Geppy-XX's, but it may be said to have lost to a burning heart of justice."
+  },
+  {
+   "id": "BG_B_909",
+   "kind": "page",
+   "jp": "衛星軌道上から地球を監視する大型宇宙ビースト。戦闘能力自体は低いが、独特のいやな攻撃でゲッPを苦しめる。怒った一つ目がチャーミングである。全長120m 体重7万t",
+   "en": "A large Space Beast that watches the Earth from orbit. No great fighter, it yet torments Geppy with its own nasty brand of attacks. Its angry single eye is charming. Length: 120 m. Weight: 70,000 t."
+  },
+  {
+   "id": "BG_B_910",
+   "kind": "page",
+   "jp": "ジャーグ将軍が乗り込んでいるらしき、最強のメテヲボーグ。長大なしっぽを利用して、四方からのオールレンジ攻撃をする。開発計画では、両足をつけたパーフェクトタイプもあったらしいが…。全長300m 体重5万t",
+   "en": "The mightiest Meteoborg, apparently piloted by General Jarg. With its enormous tail it attacks from all sides at any range. The plans, it seems, had a perfect type with both legs, but... Length: 300 m. Weight: 50,000 t."
+  },
+  {
+   "id": "BG_B_911",
+   "kind": "page",
+   "jp": "宇宙悪魔帝国本部を防衛するために開発された、究極の宇宙ビースト。コンパクトな外観からは想像もつかないような莫大なエネルギーを誇り、無数の反射ビームを発射する。全高82m 体重1万2千t 特殊コーティングされた本体は、インテリアとしても充分な見栄えがするように配慮されている。",
+   "en": "The ultimate Space Beast, built to guard Space Demon Empire Headquarters from harm. Its compact looks hide vast energy, and it fires countless reflecting beams. Height: 82 m. Weight: 12,000 t. Care has been taken that its specially coated body looks quite fine as an interior ornament."
+  },
+  {
+   "id": "BG_B_912",
+   "kind": "page",
+   "jp": "宇宙の悪の根元である総統デービンの、本当の正体。強力なバーリアを発生させることで、ゲッPの攻撃をことごとく跳ね返したが、アトランジャーの捨て身の攻撃で、バーリアを破られた。身長99.9m 体重 不明 本体内には、悪のパワーがいっぱい詰まっているぞ！",
+   "en": "The true identity of Supreme Leader Devin, root of all evil in the universe. Its mighty barrier threw back Geppy's every attack, until Atlanger's do-or-die charge broke it. Height: 99.9 m. Weight: unknown. Its body is packed full of evil power!"
+  },
+  {
+   "id": "BG_B_913",
+   "kind": "page",
+   "jp": "バーリアを破られたデービンが、恐竜型のパーツと合体することによって完成する形態。主に腕力を武器にした戦い方で、ゲッPを苦しめる。身長128m 体重 不明",
+   "en": "The form Devin completes, its barrier broken, by combining with dinosaur parts. It torments Geppy by fighting chiefly with brute strength. Height: 128 m. Weight: unknown."
+  },
+  {
+   "id": "BG_B_914",
+   "kind": "page",
+   "jp": "恐竜形態から、より原始的で強力な節足動物形態に変わった姿。ほぼ究極の形態であり、強烈なインパクトのある外観である。全長256m 体重 不明 さすがにこの形態をも破られた後は、デービンも回復が遅れたようだ。",
+   "en": "Changed from dinosaur to a cruder, stronger arthropod form. Nearly the ultimate form, it looks most striking. Length: 256 m. Weight: unknown. With even this beaten, it seems Devin was slow to recover."
+  },
+  {
+   "id": "BG_B_915",
+   "kind": "page",
+   "jp": "本作品の主人公ロボット。ファルコン→シャーク→パンサーの順に合体する。バランスのとれた射撃戦、格闘戦性能を持っている。必殺技はシャイニングバードクラッシュ。身長20m 体重40.5t 飛行速度マッハ2.5 ゲッPエックスにおいて特筆すべきは、その常識を逸脱した変形合体機能である。それは「スーパーブーステッドアーマーX」という新開発の合金によるものであり、ゲッP物理学理論によって得られる超高密度のエネルギーによって、初めて可能になったシステムである。",
+   "en": "The hero robot of this work. It combines in the order Falcon -> Shark -> Panther, and is good both at gunfights and up close. Its finishing move is the Shining Bird Crash. Height: 20 m. Weight: 40.5 t. Flight speed: Mach 2.5. Most notable in Geppy-X is its transforming and combining, which defies all common sense. It is owed to a new alloy, \"Super Boosted Armor X\", a system only made possible by the ultra-dense energy got from Geppy physics theory."
+  },
+  {
+   "id": "BG_B_916",
+   "kind": "page",
+   "jp": "シャーク→パンサー→ファルコンの順で合体した形態。主に射撃戦を得意とする。身長23m 体重37t 飛行速度マッハ3.0 全体をスリムな形状にすることで機体の軽量化をはかり、長射程兵器を使用するために、両腕はかなりひきのばされている。必殺技は、胸部から発射するエックスミサイルだ。",
+   "en": "The form combined in the order Shark -> Panther -> Falcon. It excels at gunfights. Height: 23 m. Weight: 37 t. Flight speed: Mach 3.0. Its body was slimmed to save weight, and its arms much lengthened to use long-range weapons. Its finishing move is the X Missile, fired from the chest."
+  },
+  {
+   "id": "BG_B_917",
+   "kind": "page",
+   "jp": "パンサー→ファルコン→シャークの順で合体した形態。格闘戦を得意とする。鈍重で運動性能には難があるが、分厚い装甲で敵の攻撃を防ぐ。身長18m 体重45t 飛行速度マッハ1.0 地中など、特殊な環境での戦闘を想定した機体。両腕は巨大なドリルにもなり、地底を時速500キロのスピードで進むことが可能だ。必殺技は、特大エックスキャノンだ。",
+   "en": "The form combined in the order Panther -> Falcon -> Shark. It excels at close combat. Slow and clumsy, it yet blocks attacks with thick armor. Height: 18 m. Weight: 45 t. Flight speed: Mach 1.0. It was designed to fight in special places such as underground. Its arms turn into giant drills, and it can bore below at 500 km per hour. Its finisher is the extra-large X Cannon."
+  },
+  {
+   "id": "BG_B_918",
+   "kind": "page",
+   "jp": "X1号の胸と頭になるジェット戦闘機。バルカン砲などで武装しており、小型ビーストならば互角に戦う性能がある。",
+   "en": "A jet fighter, the chest and head of X Unit 1. With Vulcans and more, it can match a small Beast."
+  },
+  {
+   "id": "BG_B_919",
+   "kind": "page",
+   "jp": "X2号の胸と頭になる特殊潜水艇。魚雷を装備し、深海1万メートルの水圧もへっちゃらだ。",
+   "en": "A special sub, the chest and head of X Unit 2. It has torpedoes and laughs at 10,000 m of water."
+  },
+  {
+   "id": "BG_B_920",
+   "kind": "page",
+   "jp": "エックス3号の胸と頭になる地底探検車。強力なドリルでどんなところでも潜って行けるぞ。",
+   "en": "A digger, the chest and head of X Unit 3. Its mighty drill can bore into anywhere!"
+  },
+  {
+   "id": "BG_B_921",
+   "kind": "page",
+   "jp": "旧エックス1号に、最新の兵器を搭載することによって生まれ変わった姿。フェニックス→トライトン→ストームの順で合体する。ゲッPエンジンの出力見直しによりパワーはエックスの優に10倍にはねあがっている。必殺技は、ゴッドシャイニングクラッシュ。身長24m 体重45t 飛行速度マッハ5",
+   "en": "The old X Unit 1 reborn with the latest weapons. It combines in the order Phoenix -> Triton -> Storm. A rethink of the Geppy Engine's output has raised its power to fully 10 times that of X. Finisher: God Shining Crash. Height: 24 m. Weight: 45 t. Flight speed: Mach 5."
+  },
+  {
+   "id": "BG_B_922",
+   "kind": "page",
+   "jp": "両肩の大型バインダーの装備で、さらに安定性が増している。旧エックス2号の弱点であった格とう戦性能を強化し、オールラウンドな状況に対処できるように設計されている。身長26m 体重41t 飛行速度マッハ7.5 必殺技は、サンダーイリュージョンスピアー。",
+   "en": "Large binders on both shoulders make it steadier still. It boosts close combat, the old X Unit 2's weak point, and is designed to cope with all situations. Height: 26 m. Weight: 41 t. Flight speed: Mach 7.5. Finisher: Thunder Illusion Spear."
+  },
+  {
+   "id": "BG_B_923",
+   "kind": "page",
+   "jp": "格とう戦性能を、さらに強化した機体特性を持つ。旧エックス3号で問題のあった運動性能を見直してある。身長23m 体重55t 飛行速度マッハ2 必殺技は、ものすごい通天覚パンチ。",
+   "en": "Its trait is close combat power boosted even further. The poor mobility of the old X Unit 3 has been put right. Height: 23 m. Weight: 55 t. Flight speed: Mach 2. Finisher: the tremendous Tsutenkaku Punch."
+  },
+  {
+   "id": "BG_B_924",
+   "kind": "page",
+   "jp": "ファイヤー号のAパーツになる。全体に大型化して、武装を強化してある。機体重量が増加した分は、推力を大幅にパワーアップすることで補っている。",
+   "en": "Forms Part A of XX Fire. It is bigger all over, with stronger weapons. The added weight is made up for by a great boost in thrust."
+  },
+  {
+   "id": "BG_B_925",
+   "kind": "page",
+   "jp": "サンダー号のAパーツになる。ステルス翼という革新的な構造を取り入れ、激しい空中戦も可能になっている。",
+   "en": "Forms Part A of XX Thunder. Its bold new stealth wing allows fierce dogfights."
+  },
+  {
+   "id": "BG_B_926",
+   "kind": "page",
+   "jp": "トルネード号のAパーツになる。巨大なジャイロが生み出す推進力で、空を飛ぶ。",
+   "en": "Forms Part A of XX Tornado. It flies on the thrust made by its giant gyros."
+  },
+  {
+   "id": "BG_B_927",
+   "kind": "page",
+   "jp": "神谷さんに「ぶーめらぁんっ！」と叫んでいただきたかったがために、考え出した技。",
+   "en": "A move thought up purely because we wanted Mr. Kamiya to yell \"Boomerang!!\" for us."
+  },
+  {
+   "id": "BG_B_928",
+   "kind": "page",
+   "jp": "気象すらもその支配下に置いてしまうゲッPの力には、ただ驚嘆するばかりである。",
+   "en": "One can only marvel at the power of Geppy, which brings even the weather under its rule."
+  },
+  {
+   "id": "BG_B_929",
+   "kind": "page",
+   "jp": "何故投げられただけで爆発するのか…。そういうことを深く考えているようでは、立派な大人になれないぞっ！",
+   "en": "Why blow up from just a throw...? Think too hard on such things and you'll never grow up right!"
+  },
+  {
+   "id": "BG_B_930",
+   "kind": "page",
+   "jp": "内田監督入魂のシーンである。何もここまでやらんでも…て感じだが、格好良ければ良いのだ。制作スタッフの熱意に乾杯！",
+   "en": "A scene Director Uchida put his soul in. Why go this far...? But cool is cool. A toast to the staff's zeal!"
+  },
+  {
+   "id": "BG_B_931",
+   "kind": "page",
+   "jp": "どこをどうすれば改造されてしまったカンタローを元に戻すことができるのか見当もつかないが、なんとか無理矢理ケリをつけてしまったシーン。当時、勢いさえあれば何やっても良いと思っていた、あの時代の出来事である…。",
+   "en": "How on earth could a remodeled Kantaro be turned back? No one has a clue, yet this scene somehow forces an end to it all. So it went in an age when anything would do if done with gusto..."
+  },
+  {
+   "id": "BG_B_932",
+   "kind": "page",
+   "jp": "君は気づいていたかな？「六甲山おろし」は風を巻き起こす技、「六甲山おとし」は、六甲山の美味しい氷を降らせる技なんだ。……わかったかな？",
+   "en": "Did you notice? The \"Rokko Oroshi\" is a move that whips up wind, while the \"Rokko Otoshi\" is one that rains down Mt. Rokko's tasty ice. ...Got that?"
+  },
+  {
+   "id": "BG_B_933",
+   "kind": "page",
+   "jp": "どっからどー見ても採石場っぽいのですが、「富士山系のどこか」と思っていただきたい。がけから転落する際、中に入ったスタントマンの「ためらい」の動きに注目したい。",
+   "en": "It looks every bit like a quarry, but please think of it as \"somewhere in the Fuji range\". As it falls off the cliff, note the \"hesitation\" of the stuntman inside."
+  },
+  {
+   "id": "BG_B_934",
+   "kind": "page",
+   "jp": "ぐふ。言い訳ありません。でも、格好良いでしょ？",
+   "en": "Guh. There is no excuse. But it looks cool, right?"
+  },
+  {
+   "id": "BG_B_935",
+   "kind": "page",
+   "jp": "あのぅ…。まだ、中に子供乗ってるんすけど…。……いいです。もう。",
+   "en": "Um...\n\nThere are still kids riding inside...\n\n...Never mind."
+  },
+  {
+   "id": "BG_B_936",
+   "kind": "page",
+   "jp": "特撮時代劇な感じである。分かる人には分かる、と信じている。サンダー号の、手に注目！",
+   "en": "It feels like a tokusatsu samurai show. Those who know will know, we trust. Watch XX Thunder's hands!"
+  },
+  {
+   "id": "BG_B_937",
+   "kind": "page",
+   "jp": "地球の衛星軌道上からブン投げられたクラゲビーストが、太陽に飲み込まれる…。あのぅ…光速、超えてるんですけど……。まぁ、アニメなりの表現ということで。",
+   "en": "Hurled from Earth orbit, the Jellyfish Beast is swallowed by the Sun... Um... that's faster than light... Well, call it just the way anime puts things."
+  },
+  {
+   "id": "BG_B_938",
+   "kind": "page",
+   "jp": "ファイヤー号の、握り拳の開き方に注目して欲しい。あと、発射ポーズもね。",
+   "en": "Please watch how XX Fire opens its clenched fist. And the firing pose too."
+  },
+  {
+   "id": "BG_B_939",
+   "kind": "page",
+   "jp": "重力攻撃で、ちっちゃく圧縮されて倒されるクジャクビースト。わかる人は手をあげて！",
+   "en": "The Peacock Beast, squashed tiny and felled by a gravity attack. Hands up if you get it!"
+  },
+  {
+   "id": "BG_B_940",
+   "kind": "page",
+   "jp": "「飛べっ！」とかいうより、「飛～べ～♪」ってC調な感じですな。ゲーム中に登場したエックスフレアーを身体にまとい、本体ごと敵に体当たりする必殺技です。",
+   "en": "Less \"Fly!\" than a breezy, flippant \"Fly~ awaaay~\". A finisher that wraps the body in the X Flare seen in the game and rams the foe with its whole self."
+  },
+  {
+   "id": "BG_B_941",
+   "kind": "page",
+   "jp": "なんとも理不尽な技である。あの巨大なミサイルを、一体どこにしまっていたのか。謎は深まるばかりである。",
+   "en": "A most absurd move. Just where had it been keeping that huge missile? The mystery only deepens."
+  },
+  {
+   "id": "BG_B_942",
+   "kind": "page",
+   "jp": "目にガンクロスが降りるところが気に入っている。2本のビームが、途中でより合わさるところも。",
+   "en": "We like how gun sights drop over its eyes. And how the two beams twist into one on the way."
+  },
+  {
+   "id": "BG_B_943",
+   "kind": "page",
+   "jp": "こちらも、神谷さんに叫んで欲しかったがために考えた技の名前である。存分に堪能していただきたい。",
+   "en": "Another move name thought up because we wanted Mr. Kamiya to yell it. Please enjoy it to the full."
+  },
+  {
+   "id": "BG_B_944",
+   "kind": "page",
+   "jp": "無数のヤリが敵に向かって飛んで行くという…なんとも無慈悲な技である。最も痛そうな技ではなかろうか。",
+   "en": "Countless spears fly at the foe... a truly merciless move. Surely none of them looks more painful."
+  },
+  {
+   "id": "BG_B_945",
+   "kind": "page",
+   "jp": "要するに「気合いパンチ」な訳だが、ちょっとだけ、違う。どう違うかは、秘密。",
+   "en": "In short, it's a \"Fighting Spirit Punch\", but just a little different. How it differs is a secret."
+  },
+  {
+   "id": "BG_B_946",
+   "kind": "page",
+   "jp": "某「空飛ぶ巨大亀が大暴れする映画」のCGを担当した方に作っていただきました。",
+   "en": "Made for us by the CG artist of a certain \"movie where a giant flying turtle runs wild\"."
+  },
+  {
+   "id": "BG_B_947",
+   "kind": "page",
+   "jp": "某「巨大翼竜の親子の愛情を描いた映画」みたいですね。",
+   "en": "Rather like a certain \"movie about the love between a giant pterosaur and its child\", isn't it?"
+  },
+  {
+   "id": "BG_B_948",
+   "kind": "page",
+   "jp": "マンモスビーストの出現シーンです。",
+   "en": "This is the scene where the Mammoth Beast appears."
+  },
+  {
+   "id": "BG_B_949",
+   "kind": "page",
+   "jp": "ウシビーストの巨大感、威圧感を表現したかったのですが、いかがでしょうか？",
+   "en": "We wanted to show how huge and menacing the Bull Beast is. How did we do?"
+  },
+  {
+   "id": "BG_B_950",
+   "kind": "page",
+   "jp": "新シリーズ開幕ということで、敵キャラもレベルアップです。…なので、空を割ってみました。わかる？",
+   "en": "A new series begins, so the enemies level up too. ...So we tried splitting the sky open. Get it?"
+  },
+  {
+   "id": "BG_B_951",
+   "kind": "page",
+   "jp": "試作ゲッPで不利な戦いを切り抜けた一同の前に出現する、さらに強力な敵！",
+   "en": "Our friends scrape through an uphill fight in the prototype Geppy, only to face a still mightier foe!"
+  },
+  {
+   "id": "BG_B_952",
+   "kind": "page",
+   "jp": "こいつが暴れた後に子供達に「ゲッPのバカ！」とか言われて、石投げられたりする訳ですね。",
+   "en": "So after this one runs wild, the children shout \"Geppy, you jerk!\" and throw stones and such."
+  },
+  {
+   "id": "BG_B_953",
+   "kind": "page",
+   "jp": "こう近づけば、四方からの攻撃は無理みたいですね。",
+   "en": "Get this close, and it seems it can't attack from all sides."
+  },
+  {
+   "id": "BG_B_954",
+   "kind": "page",
+   "jp": "クィーンフェアリーというキャラは、CG版、アニメ版、一枚絵ビジュアル版で、ちょっとずつ細部が違っていますので、それをつついてみるのも、一興でしょう。",
+   "en": "Queen Fairy differs a little in her details between the CG, the anime and the still artwork versions. Picking at those differences might be good fun."
+  },
+  {
+   "id": "BG_B_955",
+   "kind": "page",
+   "jp": "本部に突入したゲッPが見たものは！？",
+   "en": "Geppy charges into headquarters. And what does it see there!?"
+  },
+  {
+   "id": "BG_B_956",
+   "kind": "page",
+   "jp": "メカデービンの展開した強固なバーリアを、自らの体内に組み込まれた超熱核ゆう合炉をぶつけることによって破るシーン。ぼくはヒーロー達のそんな気高い行為を見て、自己犠牲の精神の尊さを知った。",
+   "en": "The tough barrier of Mecha-Devin is broken by ramming it with a super heat fusion reactor built into the hero's own body. Seeing this noble deed, I learned how precious self-sacrifice is."
+  },
+  {
+   "id": "BG_B_957",
+   "kind": "page",
+   "jp": "とうとう、究極の進化をとげるメカデービン。\n\nがんばれ、ゲッP！！",
+   "en": "At long last, Mecha-Devin reaches its ultimate evolution.\n\nGo for it, Geppy!!"
+  },
+  {
+   "id": "BG_B_958",
+   "kind": "page",
+   "jp": "ゴザッキュンチームのリーダー。",
+   "en": "Leader of the Go-Zakkyun team."
+  },
+  {
+   "id": "BG_B_959",
+   "kind": "page",
+   "jp": "クールな二枚目が搭乗しているに違いない。",
+   "en": "A cool, handsome fellow must surely be piloting it."
+  },
+  {
+   "id": "BG_B_960",
+   "kind": "page",
+   "jp": "カレーが大好物。",
+   "en": "Just loves curry."
+  },
+  {
+   "id": "BG_B_961",
+   "kind": "page",
+   "jp": "ピンク色だが、男が入っているぞ！",
+   "en": "It may be pink, but there's a man inside!"
+  },
+  {
+   "id": "BG_B_962",
+   "kind": "page",
+   "jp": "影うすいねん。",
+   "en": "Nobody ever notices me, ya know."
+  },
+  {
+   "id": "BG_B_963",
+   "kind": "page",
+   "jp": "隠しキャラ。エースパイロットのコウ・ミヤハラが搭乗する、純白のザッキュン。",
+   "en": "Hidden character. A pure white Zakkyun, piloted by the ace Ko Miyahara."
+  },
+  {
+   "id": "BG_B_964",
+   "kind": "page",
+   "jp": "ザッキュン単体での大気けん突入テストにて失敗し、燃え尽きるザッキュン。だが、無駄死にではない。ところで、どこに出てきたでしょう？",
+   "en": "A Zakkyun burns up, having failed a test of atmospheric entry on its own.\nBut it did not die in vain.\n\n\n\nBy the way, where did it show up?"
+  }
+ ]
+}

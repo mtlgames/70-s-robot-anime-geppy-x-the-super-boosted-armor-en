@@ -8,10 +8,10 @@
    "0x016628"
   ],
   "jp": "メモリーカードがメモリーカー{nl}{end}",
-  "en": "",
+  "en": " There is no memory card in{nl}",
   "raw_len": 30,
   "max": 32,
-  "status": "todo",
+  "status": "done",
   "notes": "mc msg ids: 0"
  },
  {
@@ -23,10 +23,10 @@
    "0x01663C"
   ],
   "jp": "ド差込口１に差されていません。{nl}{end}",
-  "en": "",
+  "en": "     MEMORY CARD slot 1.{nl}",
   "raw_len": 32,
   "max": 32,
-  "status": "todo",
+  "status": "done",
   "notes": "mc msg ids: 0"
  },
  {
@@ -46,10 +46,10 @@
    "0x016A08"
   ],
   "jp": "　○ボタンを押してください。{nl}{end}",
-  "en": "",
+  "en": "  Press the circle button.{nl}",
   "raw_len": 30,
   "max": 32,
-  "status": "todo",
+  "status": "done",
   "notes": "mc msg ids: 0, 1, 2, 3, 4, 11, 12, 13, 20"
  },
  {
@@ -61,10 +61,10 @@
    "0x01666C"
   ],
   "jp": "　　　メモリーカードの{nl}{end}",
-  "en": "",
+  "en": "The memory card does not have{nl}",
   "raw_len": 24,
   "max": 24,
-  "status": "todo",
+  "status": "done",
   "notes": "mc msg ids: 1"
  },
  {
@@ -76,10 +76,10 @@
    "0x016680"
   ],
   "jp": "　　空きブロックが足りません{nl}{end}",
-  "en": "",
+  "en": "     enough free blocks.{nl}",
   "raw_len": 30,
   "max": 32,
-  "status": "todo",
+  "status": "done",
   "notes": "mc msg ids: 1"
  },
  {
@@ -91,10 +91,10 @@
    "0x0166B0"
   ],
   "jp": "　　　デ－タのセ－ブに{nl}{end}",
-  "en": "",
+  "en": "     The data could not{nl}",
   "raw_len": 24,
   "max": 24,
-  "status": "todo",
+  "status": "done",
   "notes": "mc msg ids: 2"
  },
  {
@@ -106,10 +106,10 @@
    "0x0166C4"
   ],
   "jp": "　　　　失敗しました。{nl}{end}",
-  "en": "",
+  "en": "          be saved.{nl}",
   "raw_len": 24,
   "max": 24,
-  "status": "todo",
+  "status": "done",
   "notes": "mc msg ids: 2"
  },
  {
@@ -121,10 +121,10 @@
    "0x0166F4"
   ],
   "jp": "　　初期化できませんでした。{nl}{end}",
-  "en": "",
+  "en": " The card was not formatted.{nl}",
   "raw_len": 30,
   "max": 32,
-  "status": "todo",
+  "status": "done",
   "notes": "mc msg ids: 3"
  },
  {
@@ -136,10 +136,10 @@
    "0x016738"
   ],
   "jp": "　　　メモリーカードが{nl}{end}",
-  "en": "",
+  "en": "       The memory card{nl}",
   "raw_len": 24,
   "max": 24,
-  "status": "todo",
+  "status": "done",
   "notes": "mc msg ids: 20"
  },
  {
@@ -151,10 +151,10 @@
    "0x01674C"
   ],
   "jp": "　　　破壊されています。{nl}{end}",
-  "en": "",
+  "en": "         is damaged.{nl}",
   "raw_len": 26,
   "max": 28,
-  "status": "todo",
+  "status": "done",
   "notes": "mc msg ids: 20"
  },
  {
@@ -166,10 +166,10 @@
    "0x01677C"
   ],
   "jp": "　　　　デ－タのロードに{nl}{end}",
-  "en": "",
+  "en": "     The data could not{nl}",
   "raw_len": 26,
   "max": 28,
-  "status": "todo",
+  "status": "done",
   "notes": "mc msg ids: 4"
  },
  {
@@ -181,10 +181,10 @@
    "0x016790"
   ],
   "jp": "　　　　　失敗しました。{nl}{end}",
-  "en": "",
+  "en": "         be loaded.{nl}",
   "raw_len": 26,
   "max": 28,
-  "status": "todo",
+  "status": "done",
   "notes": "mc msg ids: 4"
  },
  {
@@ -196,10 +196,10 @@
    "0x0167C0"
   ],
   "jp": "セ－ブ中です。メモリーカード{nl}{end}",
-  "en": "",
+  "en": "    Saving. Do not remove{nl}",
   "raw_len": 30,
   "max": 32,
-  "status": "todo",
+  "status": "done",
   "notes": "mc msg ids: 7"
  },
  {
@@ -213,10 +213,10 @@
    "0x01685C"
   ],
   "jp": "をメモリーカード差込口１から{nl}{end}",
-  "en": "",
+  "en": "    the memory card from{nl}",
   "raw_len": 30,
   "max": 32,
-  "status": "todo",
+  "status": "done",
   "notes": "mc msg ids: 7, 8, 9"
  },
  {
@@ -230,10 +230,10 @@
    "0x016870"
   ],
   "jp": "　　　抜かないでください。{nl}{end}",
-  "en": "",
+  "en": "     MEMORY CARD slot 1.{nl}",
   "raw_len": 28,
   "max": 28,
-  "status": "todo",
+  "status": "done",
   "notes": "mc msg ids: 7, 8, 9"
  },
  {
@@ -245,10 +245,10 @@
    "0x016804"
   ],
   "jp": "ロード中です。メモリーカード{nl}{end}",
-  "en": "",
+  "en": "   Loading. Do not remove{nl}",
   "raw_len": 30,
   "max": 32,
-  "status": "todo",
+  "status": "done",
   "notes": "mc msg ids: 8"
  },
  {
@@ -260,10 +260,10 @@
    "0x016848"
   ],
   "jp": "初期化中です。メモリーカード{nl}{end}",
-  "en": "",
+  "en": "  Formatting. Do not remove{nl}",
   "raw_len": 30,
   "max": 32,
-  "status": "todo",
+  "status": "done",
   "notes": "mc msg ids: 9"
  },
  {
@@ -276,10 +276,10 @@
    "0x0168D0"
   ],
   "jp": "メモリーカードが初期化されてい{nl}{end}",
-  "en": "",
+  "en": "   The memory card is not{nl}",
   "raw_len": 32,
   "max": 32,
-  "status": "todo",
+  "status": "done",
   "notes": "mc msg ids: 10, 14"
  },
  {
@@ -292,10 +292,10 @@
    "0x0168E4"
   ],
   "jp": "ません　初期化しますか？{nl}{end}",
-  "en": "",
+  "en": "  formatted. Format it now?{nl}",
   "raw_len": 26,
   "max": 28,
-  "status": "todo",
+  "status": "done",
   "notes": "mc msg ids: 10, 14"
  },
  {
@@ -311,10 +311,10 @@
    "0x016C28"
   ],
   "jp": "　　はい　　　　⇒いいえ{nl}{end}",
-  "en": "",
+  "en": "        Yes      >No{nl}",
   "raw_len": 26,
   "max": 28,
-  "status": "todo",
+  "status": "done",
   "notes": "mc msg ids: 14, 17, 19, 23, 25"
  },
  {
@@ -330,10 +330,10 @@
    "0x016C6C"
   ],
   "jp": "　⇒はい　　　　　いいえ{nl}{end}",
-  "en": "",
+  "en": "       >Yes       No{nl}",
   "raw_len": 26,
   "max": 28,
-  "status": "todo",
+  "status": "done",
   "notes": "mc msg ids: 10, 16, 18, 22, 24"
  },
  {
@@ -345,10 +345,10 @@
    "0x016928"
   ],
   "jp": "　　　　　セ－ブ完了{nl}{end}",
-  "en": "",
+  "en": "       Save complete.{nl}",
   "raw_len": 22,
   "max": 24,
-  "status": "todo",
+  "status": "done",
   "notes": "mc msg ids: 11"
  },
  {
@@ -360,10 +360,10 @@
    "0x01696C"
   ],
   "jp": "　　　　　ロード完了{nl}{end}",
-  "en": "",
+  "en": "       Load complete.{nl}",
   "raw_len": 22,
   "max": 24,
-  "status": "todo",
+  "status": "done",
   "notes": "mc msg ids: 12"
  },
  {
@@ -375,10 +375,10 @@
    "0x01699C"
   ],
   "jp": "　　　メモリーカードを{nl}{end}",
-  "en": "",
+  "en": "        Checking the{nl}",
   "raw_len": 24,
   "max": 24,
-  "status": "todo",
+  "status": "done",
   "notes": "mc msg ids: 5"
  },
  {
@@ -390,10 +390,10 @@
    "0x0169B0"
   ],
   "jp": "　　　　チェック中．．．{nl}{end}",
-  "en": "",
+  "en": "       memory card...{nl}",
   "raw_len": 26,
   "max": 28,
-  "status": "todo",
+  "status": "done",
   "notes": "mc msg ids: 5"
  },
  {
@@ -405,10 +405,10 @@
    "0x0169F4"
   ],
   "jp": "　　　　　初期化完了{nl}{end}",
-  "en": "",
+  "en": "      Format complete.{nl}",
   "raw_len": 22,
   "max": 24,
-  "status": "todo",
+  "status": "done",
   "notes": "mc msg ids: 13"
  },
  {
@@ -420,10 +420,10 @@
    "0x016A38"
   ],
   "jp": "　　　　ＮＯ　ＤＡＴＡ{nl}{end}",
-  "en": "",
+  "en": "           NO DATA{nl}",
   "raw_len": 24,
   "max": 24,
-  "status": "todo",
+  "status": "done",
   "notes": "mc msg ids: 15"
  },
  {
@@ -436,10 +436,10 @@
    "0x016AAC"
   ],
   "jp": "　ここにセーブしますか？{nl}{end}",
-  "en": "",
+  "en": "         Save here?{nl}",
   "raw_len": 26,
   "max": 28,
-  "status": "todo",
+  "status": "done",
   "notes": "mc msg ids: 16, 17"
  },
  {
@@ -452,10 +452,10 @@
    "0x016B34"
   ],
   "jp": "　　　ロードしますか？{nl}{end}",
-  "en": "",
+  "en": "       Load this data?{nl}",
   "raw_len": 24,
   "max": 24,
-  "status": "todo",
+  "status": "done",
   "notes": "mc msg ids: 18, 19"
  },
  {
@@ -468,10 +468,10 @@
    "0x016BBC"
   ],
   "jp": "　上書きでセーブしますか？{nl}{end}",
-  "en": "",
+  "en": "    Overwrite this data?{nl}",
   "raw_len": 28,
   "max": 28,
-  "status": "todo",
+  "status": "done",
   "notes": "mc msg ids: 22, 23"
  },
  {
@@ -484,10 +484,10 @@
    "0x016C44"
   ],
   "jp": "　すぐにゲームを始めますか？{nl}{end}",
-  "en": "",
+  "en": " Start the game right away?{nl}",
   "raw_len": 30,
   "max": 36,
-  "status": "todo",
+  "status": "done",
   "notes": "mc msg ids: 24, 25"
  }
 ]

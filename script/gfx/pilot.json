@@ -1,0 +1,12 @@
+{"entries": [
+{"id": "BG_B_801", "kind": "page", "jp": "ドリルで体当たりしてくる。もともとは土木工事用ビーストなので、戦とう力は低い。", "en": "Rams you with its drill. It was built as a construction Beast, so it isn't much of a fighter."},
+{"id": "BG_B_803", "kind": "page", "jp": "爆げきによる、都市攻げき用ビースト。単体での戦とう力は低いが、大量投入によって、地球の各都市に甚大な被害をもたらした。", "en": "A Beast built to attack cities with its bombs. Weak in combat on its own, but sent out in huge numbers it did terrible damage to cities all over the Earth."},
+{"id": "TIM_P_201", "kind": "stage", "jp": "アルマジロビースト|バルMk-Ⅱ", "en": "Armadillo Beast|VUL Mk-II"},
+{"id": "TIM_P_200", "kind": "stage", "jp": "東京市街", "en": "Downtown Tokyo"},
+{"id": "EYE_K_101", "kind": "place", "jp": "宇宙ロボット研究所", "en": "Space Robot Laboratory"},
+{"id": "EYE_K_121", "kind": "tag", "jp": "呉石博士 (声:永井一郎)", "en": "Dr. Kureishi (Voice: Ichiro Nagai)"},
+{"id": "EYE_K_051", "kind": "sub", "jp": "まずは基本的な操作方法を伝授しよう！", "en": "First, I shall teach you the basic controls!"},
+{"id": "EYE_K_012", "kind": "crawl", "with": ["EYE_K_013"], "jp": "時に、西暦197X年。\n宇宙悪魔帝国と名乗る巨大な悪の軍団が、まずは日本から地球侵略を開始した。帝国の送り出す宇宙ビーストの圧倒的な破壊力の前に、地球側の抵抗もむなしく、日本国民は全滅の危機にさらされていた。\n\nそんな時である。\n日本が世界に誇る天才科学者、呉石博士は、こんなこともあろうかと密かに開発していた戦闘用巨大ロボット、ゲッP-エックスに発進命令を下した・・・。", "en": "The year is 197X.\nA vast army of evil calling itself the Space Demon Empire has begun its invasion of the Earth, starting with Japan. Against the overwhelming might of its Space Beasts, all resistance was in vain, and the people of Japan stood on the brink of annihilation.\n\nIt was then that Dr. Kureishi, the genius scientist who is Japan's pride before the world, ordered the launch of the giant fighting robot he had built in secret for just such a day: Geppy-X..."},
+{"id": "BG_B_601", "jp": "ドリモグルゲHe1", "en": "DRIMOGRUGE He1", "clear": [[0, 112, 192, 30]], "text": [{"box": [6, 114, 180, 24], "style": "name"}]},
+{"id": "BG_B_700", "jp": "雪男ビースト|カンタローMk-I", "en": "Yeti Beast|KANTARO Mk-I", "clear": [[14, 96, 162, 45, "paint"]], "text": [{"box": [10, 97, 172, 14], "style": "small", "stroke": [1, "#000000"]}, {"box": [10, 112, 172, 26], "style": "name", "stroke": [1, "#000000"]}]}
+]}

@@ -24,10 +24,10 @@
    "0x013BD8"
   ],
   "jp": "ゲッＰＸ．００　　　　　　第　話　　　　　　　　図鑑　　　％{end}",
-  "en": "",
+  "en": "GEPPY-X{again}.{no} {no2}    {clear}Ep.{ep}{route}    Lib{lib}%",
   "raw_len": 61,
   "max": 64,
-  "status": "todo",
+  "status": "done",
   "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
  },
  {
@@ -40,10 +40,10 @@
    "0x013CB0"
   ],
   "jp": "（再）．{end}",
-  "en": "",
+  "en": "(R).",
   "raw_len": 9,
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
  },
  {
@@ -55,10 +55,10 @@
    "0x013C78"
   ],
   "jp": "ゲッＰＸＸ．００　　　　　第　話　　　　　　　　図鑑　　　％{end}",
-  "en": "",
+  "en": "GEPPY-XX{again}.{no} {no2}   {clear}Ep.{ep}{route}    Lib{lib}%",
   "raw_len": 61,
   "max": 64,
-  "status": "todo",
+  "status": "done",
   "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
  },
  {
@@ -70,10 +70,10 @@
    "0x013D5C"
   ],
   "jp": "ルートＡ{end}",
-  "en": "",
+  "en": "(A) ",
   "raw_len": 9,
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
  },
  {
@@ -85,10 +85,10 @@
    "0x013D88"
   ],
   "jp": "ルートＢ{end}",
-  "en": "",
+  "en": "(B) ",
   "raw_len": 9,
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
  },
  {
@@ -100,10 +100,10 @@
    "0x013DB4"
   ],
   "jp": "ルートＣ{end}",
-  "en": "",
+  "en": "(C) ",
   "raw_len": 9,
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
  },
  {
@@ -115,10 +115,10 @@
    "0x013E28"
   ],
   "jp": "ゲッＰＸ．００　スターＧＰ　ＥＰＩＳＯＤＥ．　　図鑑　　　％{end}",
-  "en": "",
+  "en": "GEPPY-X.{no} Stars {clear} Ep.{ep}    {lib}%",
   "raw_len": 61,
   "max": 64,
-  "status": "todo",
+  "status": "done",
   "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
  },
  {
@@ -130,10 +130,10 @@
    "0x013E88"
   ],
   "jp": "　　　クリア　　　{end}",
-  "en": "",
+  "en": " CLEARED ",
   "raw_len": 19,
   "max": 20,
-  "status": "todo",
+  "status": "done",
   "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
  },
  {
@@ -145,10 +145,10 @@
    "0x013EB0"
   ],
   "jp": "ゲッＰＸ．００　アトランジャー　ＡＣＴ．　　　　図鑑　　　％{end}",
-  "en": "",
+  "en": "GEPPY-X.{no} Atlanger {clear}Act {ep} {lib}%",
   "raw_len": 61,
   "max": 64,
-  "status": "todo",
+  "status": "done",
   "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
  },
  {
@@ -161,10 +161,10 @@
    "0x0140E0"
   ],
   "jp": "　クリア　{end}",
-  "en": "",
+  "en": "CLEAR",
   "raw_len": 11,
   "max": 12,
-  "status": "todo",
+  "status": "done",
   "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
  },
  {
@@ -176,10 +176,10 @@
    "0x013F38"
   ],
   "jp": "ゲッＰＸ．００　　Ｗ・ジョン　ＴＡＲＧＥＴ＿　　図鑑　　　％{end}",
-  "en": "",
+  "en": "GEPPY-X.{no} W.John {clear}Target {ep}{lib}%",
   "raw_len": 61,
   "max": 64,
-  "status": "todo",
+  "status": "done",
   "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
  },
  {
@@ -191,10 +191,10 @@
    "0x013F98"
   ],
   "jp": "　　クリア　　　{end}",
-  "en": "",
+  "en": "CLEARED ",
   "raw_len": 17,
   "max": 20,
-  "status": "todo",
+  "status": "done",
   "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
  },
  {
@@ -206,10 +206,10 @@
    "0x013FC0"
   ],
   "jp": "ゲッＰＸ．００　　Ｑ・フェアリー　　第　回　　　図鑑　　　％{end}",
-  "en": "",
+  "en": "GEPPY-X.{no} Q.Fairy  {clear}No.{ep}  {lib}%",
   "raw_len": 61,
   "max": 64,
-  "status": "todo",
+  "status": "done",
   "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
  },
  {
@@ -221,10 +221,10 @@
    "0x014048"
   ],
   "jp": "ゲッＰＸ．００　　Ｒ－６４　　作戦第＃号　　　　図鑑　　　％{end}",
-  "en": "",
+  "en": "GEPPY-X.{no} R-{seven}64   {clear}Op. {ep}   {lib}%",
   "raw_len": 61,
   "max": 64,
-  "status": "todo",
+  "status": "done",
   "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
  },
  {
@@ -236,10 +236,10 @@
    "0x014108"
   ],
   "jp": "ゲッＰＸ．００　　　　映画版クリア　　　　　　　図鑑　　　％{end}",
-  "en": "",
+  "en": "GEPPY-X.{no} Movie Cleared  {lib}%",
   "raw_len": 61,
   "max": 64,
-  "status": "todo",
+  "status": "done",
   "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
  },
  {
@@ -266,10 +266,10 @@
    "0x0159C4"
   ],
   "jp": "　　　　　ゲッＰ－Ｘ　　　　　{end}",
-  "en": "",
+  "en": "GEPPY-X",
   "raw_len": 31,
   "max": 32,
-  "status": "todo",
+  "status": "done",
   "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
  },
  {
@@ -281,10 +281,10 @@
    "0x015A70"
   ],
   "jp": "　　　　　図鑑　　　％　　　　{end}",
-  "en": "",
+  "en": "Library {lib}%",
   "raw_len": 31,
   "max": 32,
-  "status": "todo",
+  "status": "done",
   "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
  },
  {
@@ -296,10 +296,10 @@
    "0x015DB4"
   ],
   "jp": "　　　ゲッＰ－Ｘ（再）　　　　{end}",
-  "en": "",
+  "en": "GEPPY-X (Rerun)",
   "raw_len": 31,
   "max": 32,
-  "status": "todo",
+  "status": "done",
   "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
  },
  {
@@ -311,10 +311,10 @@
    "0x015DE4"
   ],
   "jp": "　　　　ゲッＰ－ＸＸ　　　　　{end}",
-  "en": "",
+  "en": "GEPPY-XX",
   "raw_len": 31,
   "max": 32,
-  "status": "todo",
+  "status": "done",
   "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
  },
  {
@@ -326,10 +326,10 @@
    "0x015E04"
   ],
   "jp": "　　　ゲッＰ－ＸＸ（再）　　　{end}",
-  "en": "",
+  "en": "GEPPY-XX (Rerun)",
   "raw_len": 31,
   "max": 32,
-  "status": "todo",
+  "status": "done",
   "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
  },
  {
@@ -341,10 +341,10 @@
    "0x015E30"
   ],
   "jp": "　　　　　　第Ｘ話　　　　　　{end}",
-  "en": "",
+  "en": "Episode {ep}",
   "raw_len": 31,
   "max": 32,
-  "status": "todo",
+  "status": "done",
   "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
  },
  {
@@ -356,10 +356,10 @@
    "0x015E68"
   ],
   "jp": "　　　　ルート＠　クリア　　　{end}",
-  "en": "",
+  "en": "Route {route} Cleared",
   "raw_len": 31,
   "max": 32,
-  "status": "todo",
+  "status": "done",
   "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
  },
  {
@@ -371,10 +371,10 @@
    "0x015E98"
   ],
   "jp": "　　　　第Ｘ話　ルート＠　　　{end}",
-  "en": "",
+  "en": "Episode {ep}, Route {route}",
   "raw_len": 31,
   "max": 32,
-  "status": "todo",
+  "status": "done",
   "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
  },
  {
@@ -386,10 +386,10 @@
    "0x015F7C"
   ],
   "jp": "ゲッＰＸ　　スターゲッピーズ　{end}",
-  "en": "",
+  "en": "GEPPY-X: STAR GEPPIES",
   "raw_len": 31,
   "max": 32,
-  "status": "todo",
+  "status": "done",
   "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
  },
  {
@@ -401,10 +401,10 @@
    "0x015F94"
   ],
   "jp": "　　　ＥＰＩＳＯＤＥ．０　　　{end}",
-  "en": "",
+  "en": "Episode {ep}",
   "raw_len": 31,
   "max": 32,
-  "status": "todo",
+  "status": "done",
   "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
  },
  {
@@ -416,10 +416,10 @@
    "0x015FCC"
   ],
   "jp": "ゲッＰＸ　　　アトランジャー　{end}",
-  "en": "",
+  "en": "GEPPY-X: ATLANGER",
   "raw_len": 31,
   "max": 32,
-  "status": "todo",
+  "status": "done",
   "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
  },
  {
@@ -431,10 +431,10 @@
    "0x015FE4"
   ],
   "jp": "　　　　　ＡＣＴ．Ｘ　　　　　{end}",
-  "en": "",
+  "en": "Act {ep}",
   "raw_len": 31,
   "max": 32,
-  "status": "todo",
+  "status": "done",
   "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
  },
  {
@@ -446,10 +446,10 @@
    "0x01601C"
   ],
   "jp": "ゲッＰＸ　　　ワイルドジョン　{end}",
-  "en": "",
+  "en": "GEPPY-X: WILD JOHN",
   "raw_len": 31,
   "max": 32,
-  "status": "todo",
+  "status": "done",
   "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
  },
  {
@@ -461,10 +461,10 @@
    "0x016034"
   ],
   "jp": "　　　ＴＡＲＧＥＴ＿Ｘ　　　　{end}",
-  "en": "",
+  "en": "Target {ep}",
   "raw_len": 31,
   "max": 32,
-  "status": "todo",
+  "status": "done",
   "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
  },
  {
@@ -476,10 +476,10 @@
    "0x01606C"
   ],
   "jp": "ゲッＰＸ　　クイーンフェアリー{end}",
-  "en": "",
+  "en": "GEPPY-X: QUEEN FAIRY",
   "raw_len": 31,
   "max": 32,
-  "status": "todo",
+  "status": "done",
   "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
  },
  {
@@ -491,10 +491,10 @@
    "0x016084"
   ],
   "jp": "　　　　　　第Ｘ回　　　　　　{end}",
-  "en": "",
+  "en": "Part {ep}",
   "raw_len": 31,
   "max": 32,
-  "status": "todo",
+  "status": "done",
   "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
  },
  {
@@ -506,10 +506,10 @@
    "0x0160D0"
   ],
   "jp": "ゲッＰＸ　　　　　Ｒ－６４　　{end}",
-  "en": "",
+  "en": "GEPPY-X: R-64",
   "raw_len": 31,
   "max": 32,
-  "status": "todo",
+  "status": "done",
   "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
  },
  {
@@ -521,10 +521,10 @@
    "0x0160F0"
   ],
   "jp": "ゲッＰＸ　　　　　Ｒ－７４　　{end}",
-  "en": "",
+  "en": "GEPPY-X: R-74",
   "raw_len": 31,
   "max": 32,
-  "status": "todo",
+  "status": "done",
   "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
  },
  {
@@ -536,10 +536,10 @@
    "0x016108"
   ],
   "jp": "　　　　　作戦第Ｘ号　　　　　{end}",
-  "en": "",
+  "en": "Operation {ep}",
   "raw_len": 31,
   "max": 32,
-  "status": "todo",
+  "status": "done",
   "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
  },
  {
@@ -551,10 +551,10 @@
    "0x016130"
   ],
   "jp": "　　　　映画版クリア　　　　　{end}",
-  "en": "",
+  "en": "Movie Version Cleared",
   "raw_len": 31,
   "max": 32,
-  "status": "todo",
+  "status": "done",
   "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
  },
  {
@@ -566,10 +566,10 @@
    "0x016178"
   ],
   "jp": "　　　　　　クリア　　　　　　{end}",
-  "en": "",
+  "en": "Cleared",
   "raw_len": 31,
   "max": 32,
-  "status": "todo",
+  "status": "done",
   "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
  }
 ]

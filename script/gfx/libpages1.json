@@ -1,0 +1,484 @@
+{
+ "entries": [
+  {
+   "id": "BG_B_802",
+   "kind": "page",
+   "jp": "くるくる回りながら、たまを吐いて攻げきしてくる。「たこやき獣」とは、地球ぼうえい隊での通り名である。",
+   "en": "It spins and spins, spitting shots. In the Earth Defense Force it goes by \"Takoyaki Beast.\""
+  },
+  {
+   "id": "BG_B_804",
+   "kind": "page",
+   "jp": "新しくなったバンダである。もちろん下の巨大カプセルの中には弟であるバイラが潜んでいるのだが、それはこの際目をつむって、彼の復活を心から祝福してやろうではないか。",
+   "en": "This is the new and improved Banda. Of course, his younger brother Byra is lurking inside the giant capsule below, but let us turn a blind eye to that for now and celebrate his comeback with all our hearts."
+  },
+  {
+   "id": "BG_B_805",
+   "kind": "page",
+   "jp": "水中および周辺の地域への攻げき用に大量生産されたビースト。真ん中に目玉でもあれば東京を征服しそうないきおいがある。",
+   "en": "A Beast built in great numbers to attack targets underwater and in the surrounding areas. With an eyeball in the middle, it would look all set to conquer Tokyo."
+  },
+  {
+   "id": "BG_B_806",
+   "kind": "page",
+   "jp": "地球の制空権を確保すべく投入された、本格対空ビースト。スピード、武器の威力において、小型ビーストの中でもかなり優秀な部類であるが、投入時期が遅すぎたため、ゲッP－XXには大気圏を脱出されてしまった。",
+   "en": "A full-fledged anti-aircraft Beast, sent in to seize command of the Earth's skies. In speed and firepower it ranks among the very best of the small Beasts. However, it was deployed far too late, and Geppy-XX had already escaped the atmosphere."
+  },
+  {
+   "id": "BG_B_807",
+   "kind": "page",
+   "jp": "今回、惜しくも没キャラ。まぁ、当時の流行りであることだし。いいかな、なんて。",
+   "en": "Sadly, a character that got cut this time. Well, it was all the rage back then, so we thought, oh, why not."
+  },
+  {
+   "id": "BG_B_808",
+   "kind": "page",
+   "jp": "再生なのに、色も変えてあるし、外見もへぼくなっていません。",
+   "en": "It is only a revival, yet they have changed its colors, and it does not even look any shabbier."
+  },
+  {
+   "id": "BG_B_809",
+   "kind": "page",
+   "jp": "侵略初期において、市街地での対人攻げきに大きくこうけんしたビースト。当時、荒川区にお住まいの深山源三さん（67）の談によると、当ビーストの大量投入によって荒らされた田畑は実に2000ヘクタールにも及ぶという…。",
+   "en": "A Beast that contributed greatly to attacks on people in the city streets early in the invasion. According to Mr. Genzo Miyama (67), then a resident of Arakawa Ward, the fields laid waste by these Beasts, deployed in great numbers, came to no less than 2,000 hectares..."
+  },
+  {
+   "id": "BG_B_810",
+   "kind": "page",
+   "jp": "息子までもが改造されてしまったようだ。右腕にはMkⅡと書いてあるはずだ。",
+   "en": "It seems that even his son has now been remodeled. You should find \"Mk-II\" written on his right arm."
+  },
+  {
+   "id": "BG_B_811",
+   "kind": "page",
+   "jp": "本体色以外は外見からはそうと分からないように周到に改造されたセイウチビーストの後継機。確かに本体色以外は、よく似ている。",
+   "en": "Successor to the Walrus Beast, so cunningly remodeled that, body color aside, you would never tell from looking at it. Indeed, body color aside, they are very much alike."
+  },
+  {
+   "id": "BG_B_812",
+   "kind": "page",
+   "jp": "自爆するだけの人生なんて……。",
+   "en": "A whole life spent doing nothing but blowing itself up..."
+  },
+  {
+   "id": "BG_B_813",
+   "kind": "page",
+   "jp": "船に対する攻げきに特化したビースト。背甲のトゲで、数多くのタンカーに石油流出事故を起こさせた。",
+   "en": "A Beast made to attack ships. Its shell spikes gave many a tanker an oil spill."
+  },
+  {
+   "id": "BG_B_814",
+   "kind": "page",
+   "jp": "先の日本氷河期作戦のために開発されたマンモスビーストを改造強化したビースト。「続」とつくとなんだかわくわくするのは西部劇ファンだからかもしれない。",
+   "en": "A beefed-up remodel of the Mammoth Beast built earlier for Operation Japan Ice Age. If \"The Sequel\" in a title gets your heart racing, perhaps you love westerns."
+  },
+  {
+   "id": "BG_B_815",
+   "kind": "page",
+   "jp": "「小型安価で大攻撃力」というコンセプトを「使い捨て」というアイデアで究極にまで高めた、けっさくビースト。",
+   "en": "The Beast that perfected \"small, cheap, hard-hitting\" with one idea: \"disposable.\" A masterpiece."
+  },
+  {
+   "id": "BG_B_816",
+   "kind": "page",
+   "jp": "「2001」の次と言えば、やはり「2010」ですね。本体色も「やはりそう来たか」って感じです。2001に比べると多少使い古されていたりします。",
+   "en": "What comes after \"2001\"? Why, \"2010\", naturally. Its body color, too, makes you say, \"I knew they'd go that way.\" Compared with 2001, it is also a little the worse for wear."
+  },
+  {
+   "id": "BG_B_817",
+   "kind": "page",
+   "jp": "水中戦闘用に製造された多目的中型ビースト。敵の弾をくい止めるあぶく弾と、高出力レーザーによって武装。",
+   "en": "A medium all-purpose Beast for undersea battle. Armed with a strong laser and fire-stopping bubbles."
+  },
+  {
+   "id": "BG_B_818",
+   "kind": "page",
+   "jp": "侵略初期においての対空戦で大活躍したビースト。先端部から放出される高出力レーザーは迎え撃つ側にとって驚異であったが、搭載されている人工頭脳の能力が低く、侵略後期では第二線配備となった。",
+   "en": "A Beast that starred in the air battles early in the invasion. The strong laser from its tip was a menace to defenders, but its electronic brain was dim, and later on it was moved to the second line."
+  },
+  {
+   "id": "BG_B_819",
+   "kind": "page",
+   "jp": "パート2というフレーズも流行りましたね。しかもこいつはV4です。だから偉いという訳ではありませんが。",
+   "en": "\"Part 2\" was a big phrase too, wasn't it? And this one's a V4. Not that it's any better for it."
+  },
+  {
+   "id": "BG_B_820",
+   "kind": "page",
+   "jp": "メテヲボーグという幹部クラスの宇宙ビースト投入にあたり、それを記念して製造されたビースト。材質は世界中から強奪した金貨でできており、裏と表で男と女の顔が入れ替わるなど、宇宙悪魔帝国にしては粋な意匠がほどこしてある。",
+   "en": "A Beast made to commemorate the deployment of Meteoborg, a Space Beast of officer rank. It is made of gold coins plundered from all over the world, and shows a man's face on one side and a woman's on the other: a remarkably stylish design, by the standards of the Space Demon Empire."
+  },
+  {
+   "id": "BG_B_821",
+   "kind": "page",
+   "jp": "漁船など、小型船舶の破壊のために投入されたビースト。",
+   "en": "A Beast sent in to destroy fishing boats and other small vessels."
+  },
+  {
+   "id": "BG_B_822",
+   "kind": "page",
+   "jp": "魔界から転生してきたクジャクビースト。",
+   "en": "A Peacock Beast, reincarnated straight from the demon world."
+  },
+  {
+   "id": "BG_B_823",
+   "kind": "page",
+   "jp": "めでたく二代目を襲名した、ラプラーズⅢGの一番弟子。宇宙悪魔帝国の平和のために、日夜ゲッPと戦うのだ。",
+   "en": "Rapulase III G's top pupil, now proudly the Second. It fights Geppy day and night for Space Demon Empire peace!"
+  },
+  {
+   "id": "BG_B_824",
+   "kind": "page",
+   "jp": "洞窟内など、特殊な環境下での待ち伏せ用に開発されたビースト。希に人の生き血を吸う。",
+   "en": "A Beast built for ambushes in special places, such as caves. On rare occasions it sucks human blood."
+  },
+  {
+   "id": "BG_B_825",
+   "kind": "page",
+   "jp": "戦とう力よりも、見た目の威圧力を重視して作られたビースト。",
+   "en": "A Beast made with more care for how frightening it looks than for how well it fights."
+  },
+  {
+   "id": "BG_B_826",
+   "kind": "page",
+   "jp": "単機で都市一つを壊滅させられるだけの火力を秘めたビースト。北海道は大雪山で展開された日本氷河期作戦に従事したが、市民からの電話で呼び出されたゲッPエックスに撃破された。",
+   "en": "A Beast with the firepower to wipe out a city by itself. It served in Operation Japan Ice Age on Mount Daisetsu, Hokkaido, but a citizen phoned Geppy-X, which came and destroyed it."
+  },
+  {
+   "id": "BG_B_827",
+   "kind": "page",
+   "jp": "陸上戦闘用の小型ビーストを運ぱんする目的で開発された、フライング・プラットホーム。低出力だが、汎用性の高いビーム発射装置を備え、侵略初期でのビースト大量投入に貢献した。",
+   "en": "A flying platform developed to carry small land-combat Beasts. Its beam projector is weak but versatile, and it helped pour Beasts into the field early in the invasion."
+  },
+  {
+   "id": "BG_B_828",
+   "kind": "page",
+   "jp": "ミサイルによる対空／対地攻撃を意識したビースト。機体の格とう性能自体は低いが、コンテナに格納された無数のミサイルは脅威であった。",
+   "en": "A Beast designed for missile attacks on air and ground targets. It is a poor hand-to-hand fighter, but the countless missiles stored in its containers were a real menace."
+  },
+  {
+   "id": "BG_B_829",
+   "kind": "page",
+   "jp": "今回、超核子爆弾は搭載されておらず、どちらかと言えばこちらがオリジナルであると言える。",
+   "en": "This time it carries no super nucleon bomb. If anything, you could say this one is the original."
+  },
+  {
+   "id": "BG_B_830",
+   "kind": "page",
+   "jp": "中型ながらも大型ビーストなみの火力と汎用性を実現したけっさく機。だが、生産効率の悪さから、一機のみが侵略初期に投入されただけであった。",
+   "en": "A masterpiece: a medium machine with the firepower and versatility of a large Beast. But it was so hard to produce that only one was ever sent in, early in the invasion."
+  },
+  {
+   "id": "BG_B_831",
+   "kind": "page",
+   "jp": "一般に「秘密基地銀座」と呼ばれる富士のすそ野にある。無論だが、バリアーも装備している。",
+   "en": "Stands at the foot of Mount Fuji, known as \"Secret Base Row.\" Naturally, it has a barrier too."
+  },
+  {
+   "id": "BG_B_832",
+   "kind": "page",
+   "jp": "対空／対地攻撃においてかなりの有用性を見せつけた鳥型ビースト。",
+   "en": "A bird-type Beast that proved highly useful in attacks on air and ground targets."
+  },
+  {
+   "id": "BG_B_833",
+   "kind": "page",
+   "jp": "Ⅱ世はどこへ行ったのだろう？",
+   "en": "Whatever happened to the Second?"
+  },
+  {
+   "id": "BG_B_834",
+   "kind": "page",
+   "jp": "都市制圧後の地対空戦闘用に開発されたビースト。機体ネーミングが何故に「おやじミサイル」なのかは、今となっては永遠の謎であるが、確かにおやじの暖かく激しい愛情をひしひしと感じるビーストである。",
+   "en": "A Beast built for ground-to-air battle in conquered cities. Why it was named \"Old Man Missile\" must now remain a mystery forever, yet one can surely feel in it an old man's warm and fierce love."
+  },
+  {
+   "id": "BG_B_835",
+   "kind": "page",
+   "jp": "宇宙悪魔帝国本部内の重要部を防衛するために配備されたビースト。見た目の不気味さとはうらはらに本人はいたってまじめないいヤツらしい。",
+   "en": "A Beast posted to guard key areas inside the headquarters of the Space Demon Empire. Creepy as he looks, the fellow himself is said to be a very earnest, decent sort."
+  },
+  {
+   "id": "BG_B_836",
+   "kind": "page",
+   "jp": "侵略開始にあたって、宇宙悪魔帝国に地球人類の科学、文化について重要な情報をもたらした、ゲルゲ博士の功績をたたえるために製造されたビースト。",
+   "en": "A Beast built to honor the services of Dr. Gelge, who brought the Space Demon Empire vital information on the science and culture of Earth's people as the invasion began."
+  },
+  {
+   "id": "BG_B_837",
+   "kind": "page",
+   "jp": "頭に「真」とつくことでより一層グレードアップしたように感じる。",
+   "en": "Put \"TRUE\" in front, and it feels like an even greater upgrade."
+  },
+  {
+   "id": "BG_B_838",
+   "kind": "page",
+   "jp": "小型ビーストながらも素晴らしい戦とう能力と汎用性をもった高級ビースト。こういうザコを企画すると、プログラマーさんには嫌われますので、注意しましょう。という訳で、没キャラです。すいません。",
+   "en": "A small but high-class Beast, superbly able and versatile in battle. Plan a minor enemy like this and the programmers will hate you, so do be careful. And so it got cut. Sorry."
+  },
+  {
+   "id": "BG_B_839",
+   "kind": "page",
+   "jp": "ガスタンクにぎたいして猛毒のスモッグを吐き、市民を恐怖のどん底におとしいれるべく開発された。",
+   "en": "Built to pose as a gas tank, belch deadly smog and plunge the citizens into the depths of terror."
+  },
+  {
+   "id": "BG_B_840",
+   "kind": "page",
+   "jp": "やらしい動き、形状からして、なんらかの呪術的意図があったのでは…と、多くの兵器アナリストの頭を悩ませた。",
+   "en": "Its lewd motions and shape had many arms analysts puzzling over some occult purpose..."
+  },
+  {
+   "id": "BG_B_841",
+   "kind": "page",
+   "jp": "飼育する際は広めのケージにシェルターとなる筒を埋め込み、局所的に30度以上になるようにスポットライトを当てると良いらしい。",
+   "en": "To keep one as a pet, we are told, bury a tube for shelter in a roomy cage and aim a spotlight so that one spot reaches 30 degrees or more."
+  },
+  {
+   "id": "BG_B_842",
+   "kind": "page",
+   "jp": "没キャラ。アイデアは悪くなかったがもとのデザインが悪く、でかすぎた…。",
+   "en": "Cut character. Not a bad idea, but the first design was poor, and it was too big..."
+  },
+  {
+   "id": "BG_B_843",
+   "kind": "page",
+   "jp": "没キャラ。こちらも、元のデザインの悪さから没になったザコキャラである。",
+   "en": "Cut character. Another minor enemy that was dropped because its first design was poor."
+  },
+  {
+   "id": "BG_B_844",
+   "kind": "page",
+   "jp": "地上を走る戦艦とも言うべき、巨大な戦車型のビースト。攻撃力はそれなりに高いが、パイロットの搭乗には実に複雑な手順が必要であり、本格的な戦闘態勢に入るためにはいちいち崖からダイビングしなければならないなど、多くの問題のあるビースト。",
+   "en": "A giant tank Beast, a veritable land battleship. It hits fairly hard, but boarding it takes a truly complicated procedure, and the pilot must dive off a cliff every time to get it battle-ready. A Beast with many problems."
+  },
+  {
+   "id": "BG_B_845",
+   "kind": "page",
+   "jp": "高高度での戦いのために開発された、ビースト。巨大な羽いっぱいに風と太陽光を受けて大空を優雅に遊弋するさまは、当時の航空機ファンにとって、あこがれの的だったという。",
+   "en": "A Beast built for high-altitude war. The sight of it cruising gracefully, huge wings full of wind and sunlight, is said to have thrilled airplane fans of the day."
+  },
+  {
+   "id": "BG_B_846",
+   "kind": "page",
+   "jp": "先端部のドリルは直流電流によって動作するため、中に入り込まれて＋と－を逆にされると逆回転をはじめ、何故か後方の味方のところまで戻って爆発してしまうという、非常に困った特性をもつ。",
+   "en": "Its nose drill runs on direct current. If someone gets inside and swaps + and -, it spins backwards, and for some reason the Beast goes back to its own side and blows up. A most awkward trait."
+  },
+  {
+   "id": "BG_B_847",
+   "kind": "page",
+   "jp": "性能的に問題のあったグリーンボカーンの色を全面的に塗り替え、月防衛ラインの一翼をになった戦艦。",
+   "en": "The Green Kaboom had problems, so it got all new paint. This battleship helped hold the Moon defense line."
+  },
+  {
+   "id": "BG_B_848",
+   "kind": "page",
+   "jp": "先のグリーン、レッドと並んで月～地球間の補給／防衛ラインの展開に従事した戦艦。この三色の艦隊の撃滅によって、宇宙悪魔帝国の地球圏攻撃は、大幅に後退することとなった。",
+   "en": "A battleship that, with the Green and Red before it, set up the Moon-to-Earth supply and defense line. When this three-color fleet was destroyed, the Space Demon Empire's assault on Earth was set back badly."
+  },
+  {
+   "id": "BG_B_849",
+   "kind": "page",
+   "jp": "制圧地域での橋頭堡確保のために開発された、ミサイル発射砲台。",
+   "en": "A missile battery developed to secure beachheads in conquered territory."
+  },
+  {
+   "id": "BG_B_850",
+   "kind": "page",
+   "jp": "大気圏外から地上に種子を打ち込むことにより発芽する自動砲台。うれしそうな動きが思わずほほえみをさそう。",
+   "en": "A self-firing turret that sprouts from seeds shot down from space. Its happy wiggle makes you smile."
+  },
+  {
+   "id": "BG_B_851",
+   "kind": "page",
+   "jp": "レーザー発射砲台。こういう水晶状のかたちって、なんか好き。",
+   "en": "A laser turret. Crystal shapes like this... we just sort of like them."
+  },
+  {
+   "id": "BG_B_852",
+   "kind": "page",
+   "jp": "もはや説明は不用であろう。腐りきった（？）を粛正するために帰ってきた。しかし今回の彼は、赤くないぞ。",
+   "en": "He surely needs no introduction. He is back to purge the utterly rotten (?). But this time, he is not red!"
+  },
+  {
+   "id": "BG_B_853",
+   "kind": "page",
+   "jp": "土曜日の8時は家族そろって、メカデービンの時間です。",
+   "en": "Saturday, 8 o'clock: gather the whole family, because it's Mecha-Devin time!"
+  },
+  {
+   "id": "BG_B_854",
+   "kind": "page",
+   "jp": "後半行ってみよう。",
+   "en": "And now, on to the second half!"
+  },
+  {
+   "id": "BG_B_855",
+   "kind": "page",
+   "jp": "’70年代の暗さを再現しようとした曲。ゲッPが腰かけているのは、大阪にある、有名なアレである。",
+   "en": "A song that tries to recapture the gloom of the '70s. Geppy is sitting on that famous thing in Osaka."
+  },
+  {
+   "id": "BG_B_856",
+   "kind": "page",
+   "jp": "「X編」のテーマソングが気に入っていたので、あえて2コーラスめを使用することにした。",
+   "en": "We liked the theme song of the \"X\" story so much that we chose to use its second verse."
+  },
+  {
+   "id": "BG_B_857",
+   "kind": "page",
+   "jp": "前半はアニメーションによる構成であったが、後半はあえて止め絵を使用することで、落ち着いた雰囲気に仕上がったと思う。",
+   "en": "The first half is animated, but we chose still art for the second. We think it gave a calm mood."
+  },
+  {
+   "id": "BG_B_858",
+   "kind": "page",
+   "jp": "ジンと夕子（ヒッサー1）との悲恋を描いたシナリオの最終回。ロボットアニメで、あえてメロドラマを作ってみた。",
+   "en": "Finale of the tragic love of Jin and Yuko (Hisser 1). We dared to make a melodrama in a robot anime."
+  },
+  {
+   "id": "BG_B_859",
+   "kind": "page",
+   "jp": "宇宙悪魔帝国一般兵用の小型ビースト。汎用性に優れ、様々なバリエーションが存在した、宇宙悪魔帝国の国民的名機。型式番号、SM-60ⅡF。",
+   "en": "A small Beast for Space Demon Empire troops. Very versatile and made in many variations, it was the Empire's beloved national machine. Model number: SM-60IIF."
+  },
+  {
+   "id": "BG_B_860",
+   "kind": "page",
+   "jp": "砂漠などの局地戦闘を得意とする、ザッキュンの強化版。型式番号、SM-B70。ザッキュンとは違うのだよ。",
+   "en": "A beefed-up Zakkyun for deserts and such. Model SM-B70. This is no Zakkyun, boy!"
+  },
+  {
+   "id": "BG_B_861",
+   "kind": "page",
+   "jp": "夜間の高速戦闘を得意とするビースト。当時、3機編隊でコンビネーション攻撃するチームは、「帝国の黒い三羽ガラス」と呼ばれ、恐れられたという…。形式番号、SM-80。",
+   "en": "A Beast that excels at fast night combat. The team that flew them in threes, making combination attacks, was feared as \"the Empire's Three Black Crows\"... Model number: SM-80."
+  },
+  {
+   "id": "BG_B_862",
+   "kind": "page",
+   "jp": "侵略後期に活躍した、一般兵用のビースト。トータルバランスに優れたビーストではあるが、戦線投入が遅れ、パイロットの育成も間に合わず、戦果は微々たるものであった。型式番号、SM-41。",
+   "en": "A troopers' Beast of the late invasion. It was well balanced all round, but reached the front late, pilots could not be trained in time, and it achieved very little. Model number: SM-41."
+  },
+  {
+   "id": "BG_B_863",
+   "kind": "page",
+   "jp": "すべてを指揮官用に改良された、中隊指揮用のザッキュン。通常の3倍のスピードで動くのは、ほとんどもうお約束の世界であろう。SM-S60、通称「ジャーザキュ」",
+   "en": "A company leader's Zakkyun, improved all over for officers. That it moves at three times normal speed practically goes without saying by now. SM-S60, known as the \"Jar-Zakyu.\""
+  },
+  {
+   "id": "BG_B_864",
+   "kind": "page",
+   "jp": "ゲル・グルグルの指揮官機バージョン。汎用性、トータルバランスに優れている。型式番号、SM-B41。",
+   "en": "Commander's version of the Gelguruguru. Versatile and well balanced all round. Model number: SM-B41."
+  },
+  {
+   "id": "BG_B_865",
+   "kind": "page",
+   "jp": "先のおやじミサイル1号の強化版。色も変えました。もってけ泥棒！",
+   "en": "A beefed-up Old Man Missile No. 1. We changed the color too. It's a steal, you thief!"
+  },
+  {
+   "id": "BG_B_866",
+   "kind": "page",
+   "jp": "火炎放射能力を備え、近接攻撃用に改良されたラプラドン。",
+   "en": "A Rapladon that can breathe fire, improved for close-range attacks."
+  },
+  {
+   "id": "BG_B_867",
+   "kind": "page",
+   "jp": "基地内防衛用に、インテリア的意味も含めて、塗装色を変えたルーゼット。",
+   "en": "A Rouzette for guarding inside the base, repainted partly with the interior decor in mind."
+  },
+  {
+   "id": "BG_B_868",
+   "kind": "page",
+   "jp": "驚くべきことにゲームにもなった、当社のマスコットキャラクタ。あらゆるところに登場し、ユーザーの失笑を買っている。",
+   "en": "Our mascot, who amazingly got his own game. He pops up everywhere, to players' groans."
+  },
+  {
+   "id": "BG_B_869",
+   "kind": "page",
+   "jp": "玉太郎の兄という設定の、当社マスコットキャラクター。当社スタッフの落書きから始まった妖しい魅力を持つ。",
+   "en": "Our mascot, billed as Tamataro's big brother. Born as a staff doodle, he has a weird charm."
+  },
+  {
+   "id": "BG_B_870",
+   "kind": "page",
+   "jp": "登場した某ゲームでの「んー？」という地声はなかなか聞き応えがある。",
+   "en": "In a certain game he was in, his own voice going\n\n\"Nnn?\"\n\nis really worth a listen."
+  },
+  {
+   "id": "BG_B_871",
+   "kind": "page",
+   "jp": "金閣寺に擬態して、修学旅行に来た生徒をおそう。",
+   "en": "Disguises itself as Kinkaku-ji and attacks pupils on school trips."
+  },
+  {
+   "id": "BG_B_872",
+   "kind": "page",
+   "jp": "銀閣寺に擬態するつもりだったのだろうが、実際の銀閣寺は銀色ではない。ビースト開発者の勘違いによって製造されたという、珍しい例であろう。",
+   "en": "It was presumably meant to disguise itself as Ginkaku-ji, but the real Ginkaku-ji is not silver. A rare case, surely, of a Beast built because its developer got the wrong idea."
+  },
+  {
+   "id": "BG_B_873",
+   "kind": "page",
+   "jp": "正当派を意識したシナリオ。今回のゲッPのオフィシャルストーリーである。",
+   "en": "A scenario meant to be orthodox.\n\nThe official story of Geppy this time."
+  },
+  {
+   "id": "BG_B_874",
+   "kind": "page",
+   "jp": "最後に主人公が特攻して終わるストーリーは数多くあったと思う。だから、女の子に特攻させてみた。",
+   "en": "Many a story has ended with the hero's suicide attack, we believe. So we had a girl do it."
+  },
+  {
+   "id": "BG_B_875",
+   "kind": "page",
+   "jp": "35ミリのフィルムで撮影されたアニメを無理矢理シネスコサイズにして、強引にテレビフレームに収めると、こうなる。",
+   "en": "Force anime shot on 35mm film into CinemaScope, then cram it onto a TV screen, and you get this."
+  },
+  {
+   "id": "BG_B_876",
+   "kind": "page",
+   "jp": "月本部の最終防衛ラインを守りきれなかったことを悔やみ、特攻して散った、男の中の男の船である。宇宙悪魔帝国にも、彼らのような侍の魂を持つ者がいるということを、我々は語り継いで行かねばならないだろう。",
+   "en": "The ship of a man among men who, grieving that he failed to hold the Moon headquarters' last line, died in a suicide charge. We must tell posterity the Space Demon Empire too had such samurai souls."
+  },
+  {
+   "id": "BG_B_877",
+   "kind": "page",
+   "jp": "むらさき色の方が、「踵白珍丸」。青色の方が、「踵赤黒珍丸」という。マンモスビーストを操縦していたらしい。",
+   "en": "Purple: Shiro Chinmaru Kakato. Blue: Akaguro Chinmaru Kakato. Mammoth Beast pilots, they say."
+  },
+  {
+   "id": "BG_B_878",
+   "kind": "page",
+   "jp": "地球防衛隊の主力戦車。旧式とはいえ信頼性の高い名機である。",
+   "en": "Main battle tank of the Earth Defense Force. Old, but a fine and reliable machine."
+  },
+  {
+   "id": "BG_B_879",
+   "kind": "page",
+   "jp": "宇宙悪魔帝国の崩壊から生き延びた量産型のヒッサー将軍が乗り込んでいる。今思うに、同じ将軍を何体も生産して、宇宙悪魔帝国は何をするつもりだったのだろうか？",
+   "en": "Aboard is a General Hisser of the mass production model who survived the fall of the Space Demon Empire. Come to think of it, what did the Empire mean to do, making all those copies of one general?"
+  },
+  {
+   "id": "BG_B_880",
+   "kind": "page",
+   "jp": "新生である。新しく生まれ変わった…という意味らしい。サメには生まれ変わりたくないな。",
+   "en": "It is \"reborn.\" As in born anew, apparently... I wouldn't care to be reborn as a shark."
+  },
+  {
+   "id": "BG_B_881",
+   "kind": "page",
+   "jp": "隠しキャラ。アオシマの合体ロボットシリーズ後期に登場した。ニューアトランジャーとセット販売もされた。",
+   "en": "Hidden character. A late entry in Aoshima's combining robot line, also sold in a set with New Atlanger."
+  },
+  {
+   "id": "BG_B_882",
+   "kind": "page",
+   "jp": "隠しキャラ。アオシマの合体ロボットシリーズのひとつ。なかなか読み応えのあるコミックも存在した。",
+   "en": "Hidden character. From Aoshima's combining robot line. It even had a pretty good comic."
+  }
+ ]
+}

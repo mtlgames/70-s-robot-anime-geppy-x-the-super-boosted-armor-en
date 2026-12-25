@@ -15,6 +15,7 @@ from pathlib import Path
 from xml.etree import ElementTree
 
 import engine
+import gfx
 import subs
 from check_rom import check as check_rom, listed
 
@@ -200,12 +201,15 @@ def build(discs=(1, 2, 3, 4), out_dir=DEFAULT_OUT, ex_dir=EX_DIR, prefix=PREFIX,
     return built
 
 
-def build_english(discs, out_dir=DEFAULT_OUT, marker=False):
+def build_english(discs, out_dir=DEFAULT_OUT, marker=False, draft=False):
     """The translated discs: patched executable, ENG.BIN and movie cues; every other file as it is in the dump."""
     check_rom()
     with ThreadPoolExecutor(len(discs)) as pool:
         list(pool.map(ensure_extracted, discs))
     movies = stage_movies(discs, marker)
+    if not marker:
+        for disc, files in gfx.stage_files(discs, STAGE / "pictures", draft).items():
+            movies[disc].update(files)
     with ThreadPoolExecutor(len(discs)) as pool:
         def one(disc):
             return build_disc(disc, out_dir, layout=stage_disc(disc, movies[disc], marker))
@@ -220,13 +224,14 @@ def main():
                     help="no patches: rebuild the originals and check their SHA-1 (default --out: build/identity)")
     ap.add_argument("--marker", action="store_true",
                     help="every text replaced by [its id] (default --out: build/marker)")
+    ap.add_argument("--draft", action="store_true", help="leave pictures that can't be drawn yet in Japanese")
     a = ap.parse_args()
     discs = a.disc or [1, 2, 3, 4]
     out = a.out or DEFAULT_OUT / ("identity" if a.verify else "marker" if a.marker else ".")
     if a.verify:
         built = build(discs=discs, out_dir=out, verify=True)
     else:
-        built = build_english(discs, out, a.marker)
+        built = build_english(discs, out, a.marker, a.draft)
     for disc, bin_path, _ in built:
         tag = "identical" if a.verify else "built"
         print(f"disc {disc}: {tag} -> {bin_path}")
