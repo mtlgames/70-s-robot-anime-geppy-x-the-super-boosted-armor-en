@@ -1,10 +1,10 @@
 # 70's Robot Anime: Geppy-X - The Super Boosted Armor English translation
 
-Unofficial English fan translation of **70's Robot Anime: Geppy-X - The Super Boosted Armor** (PlayStation, 4 discs, Aroma, 1999): the source text and tools
-that build the patch.
+Unofficial English fan translation of **70's Robot Anime: Geppy-X - The Super Boosted Armor** (PlayStation, 4 discs,
+Aroma, 1999): the source text and tools that build the patch. **Work in progress: there is no patch to download yet.**
 
-**Just want to play?** Download the patch from [Releases](../../releases) and follow its README. This repository holds
-no game data you can play; you need your own dump of the Japanese game.
+**Just want to play?** When it is finished, download the patch from [Releases](../../releases) and follow its README.
+This repository holds no game data you can play; you need your own dump of the Japanese game.
 
 **Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, crashes. Attaching a savestate
 helps most.
@@ -13,21 +13,18 @@ helps most.
 
 | Part | Status |
 |---|---|
-| <Dialogue / story> | <Translated> |
-| <Menus, items, skills, system messages> | <Translated> |
-| <Title screen, logos, graphics with text> | <Translated / Left in Japanese> |
-| <Name entry> | <Translated / Japanese kana only> |
-| <Songs, voiced lines, credits roll> | <Left in Japanese> |
-
-Known issues: <none known / see [Issues](../../issues)>.
+| Story crawls, tutorial subtitles, library | Not started |
+| Menus and memory card messages | Not started |
+| Title cards, boss names and other graphics with text | Not started (the title screen is already in English) |
+| Movie subtitles and credits | Not started |
 
 ## What's here
 
 | Path | What it is |
 |---|---|
-| `script/` | Every text block: original Japanese and English. Translation fixes go here. |
+| `script/` | Every text block: original Japanese and English. Translation fixes go here. (Not there yet.) |
 | `glossary.md` | Binding names, terms and style rules. |
-| `tools/` | Python build chain: extract, insert, lint, release. |
+| `tools/` | Python tools: disc archives, images, movies, checks. |
 | `tests/` | pytest suite (ROM-dependent tests skip when the ROM is absent). |
 | `docs/re/` | Reverse-engineering notes. |
 | `docs/decisions.md`, `docs/status.md`, `docs/status.json` | Rulings with their reasons; current progress and open bugs; each phase's check and whether it passed. |
@@ -35,18 +32,10 @@ Known issues: <none known / see [Issues](../../issues)>.
 | `AGENTS.md` | Instructions for coding agents (`CLAUDE.md` points to it). |
 | `.codex/agents/`, `.opencode/agents/` | Subagent types (translator, reviewer, visual QA, playtester, graphics) for Codex and opencode; Claude Code gets them from the plugin. |
 
-## Build your own patched ROM
+## Supported dump
 
-Needs Python 3.12+ and your own dump of the Japanese game.
-
-```sh
-git clone https://github.com/minhnhattonthat/<repo>
-cd <repo>
-# copy your dump to: rom/<file>
-#   (<size> bytes, SHA-1 <sha1>; the build refuses any other dump, see rom.sha1)
-python -X utf8 tools/build.py                          # -> build/<game>_en.<ext>
-python -X utf8 tools/check.py                          # tests + text lint
-```
+The Japanese release, four discs, raw `.bin` + `.cue`. The SHA-1 of each disc is in `rom.sha1`; the tools refuse
+any other dump. Building the patch is not possible yet; `python -X utf8 tools/check.py` runs the tests.
 
 ## Support
 
@@ -56,8 +45,8 @@ If you enjoy this translation, you can support my work on Ko-fi:
 
 ## Licence
 
-Tools and English translation: MIT. The original Japanese text in `script/` is <publisher>'s and is included only so
-the translation can be checked against it. <Game title> is (c) <publisher>; this project is not affiliated with them.
-Do not share patched ROMs.
+Tools and English translation: MIT. The original Japanese text quoted here belongs to Aroma and the game's
+rights holders and is included only so the translation can be checked against it. 70's Robot Anime: Geppy-X is
+their property; this project is not affiliated with them. Do not share patched discs.
 
-The translation was made with extensive AI assistance (Claude by Anthropic). Corrections are very welcome.
+The translation is made with extensive AI assistance (Claude by Anthropic). Corrections are very welcome.

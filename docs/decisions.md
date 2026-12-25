@@ -15,3 +15,5 @@ decision replaces one, mark the old one "replaced by D<n>" instead of deleting i
 | D7 | 2026-12-25 | Review agent | agent[:model[:effort]] | `antigravity:gemini-4-neon-high` (the harness's setting; it wins over this file) |
 | D8 | 2026-12-25 | Existing saves or savestates | provide, none | None provided: build the debug tool as usual |
 | D9 | 2026-12-25 | Publishing | - | Pushing commits to main is approved. Never run `gh release create` or change the repo's visibility; the run ends at a built, verified release zip |
+| D10 | 2026-12-25 | Official names | - | Under D2: the 2026 remaster "70s-style Robot Anime Geppy-X" is the official English release; use its spellings (`docs/re/prior-work.md`). Its files and translation text are not copied |
+| D11 | 2026-12-25 | In-stage voice lines (XA) | subtitle, leave | Not asked: skill default covers voiced movies; look at XA lines in phase 4 and subtitle them if the game can draw text over play |

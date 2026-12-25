@@ -2,11 +2,19 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 1. Research and recon (not started). Phase 0 (setup) passed 2026-12-25. Last build: none yet.
-- **Done:** repo wired (hooks, `rom.sha1` for 4 discs, `tools/check.py`, `tools/smoke.py`, `tools/setup_check.py`), tools fetched, and all 4 original discs pass `emu.py --selfcheck --frames 1900` (boot, injected input, Lua) with the SCPH-5500 BIOS.
-- **Seen so far (cold boots, no input):**
-  - Disc 1 plays logos and an opening movie from frame ~1500, including large ゲッ... katakana title text inside the movie.
-  - Disc 2 goes straight to the title screen by frame 1500, then a "HISCORE RANKING" attract screen. Both are already in English. Contact sheets for all discs: `work/qa/long1..4/` (discs 3-4 not looked at yet).
-- **Next:** phase 1. Unpack the 4 discs with dumpsxiso (relative `-x` paths, all four at once), compare which files are shared between discs, then find the text encoding, archives, movies (voiced FMV needs English subtitles) and graphics text; record it in `docs/re/`. Look for an earlier patch and official English names. Set the register lines in `glossary.md` and the remaining README placeholders.
+- **Phase:** 2. Debug tool (not started). Phases 0 (setup) and 1 (research and recon) passed 2026-12-25. Last build: none yet.
+- **Done:** discs unpacked, containers, TIZ compression, text, graphics and movies recorded in `docs/re/` (index:
+  `docs/re/README.md`). Tools: `tools/arc.py`, `tools/tim.py`, `tools/survey.py`, `tools/movies.py`,
+  `tools/sjis_strings.py`. `work/ex/d1..d4` (dumpsxiso output) and `work/survey/`, `work/str/` are rebuildable.
+- **Scope in short:** almost no font text (memory card messages and save titles, Shift-JIS in the EXE); about 700
+  images with Japanese, the largest set 164 library description pages; 133 movies (73 minutes), many voiced; a 2026
+  official English remaster gives the name spellings.
+- **Next:** phase 2. The EXE still holds a stage-select and player-select debug menu (strings at 0x2090, handler
+  code from 0x11CEC): find how to enter it (a flag or branch), then add warps for the screens in `graphics.md`
+  (library, story crawls, tutorial, boss cards, endings). Write `tools/debug/scenes.tsv` and set the phase-2 check.
+- **Later:** a TIZ compressor (phase 3/4); `faster-whisper` for movie transcripts (phase 4); subtitle method
+  (phase 5, `movies.md`).
 - **Open bugs:** none.
 - **Waiting on the user:** (not blocking) physical keyboard input in the PCSX-Redux window is unconfirmed: keys posted to the unfocused window did not register, and taking focus on the desktop unattended was avoided. The default bindings are present (Start = Enter, Cross = X, Circle = D). Start `tools/pcsx/pcsx-redux.exe -portable`, load a disc and press Enter at the title to confirm.
+  (not blocking) Movie subtitles may mean re-encoded footage in the patch (`docs/re/movies.md`); the default is to
+  try run-time subtitles first.
