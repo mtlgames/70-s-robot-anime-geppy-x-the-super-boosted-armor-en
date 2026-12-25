@@ -8,7 +8,7 @@
    "0x016628"
   ],
   "jp": "メモリーカードがメモリーカー{nl}{end}",
-  "en": " There is no memory card in{nl}",
+  "en": "  There is no memory card in{nl}",
   "raw_len": 30,
   "max": 32,
   "status": "done",
@@ -46,7 +46,7 @@
    "0x016A08"
   ],
   "jp": "　○ボタンを押してください。{nl}{end}",
-  "en": "  Press the Circle button.{nl}",
+  "en": "   Press the Circle button.{nl}",
   "raw_len": 30,
   "max": 32,
   "status": "done",
@@ -91,7 +91,7 @@
    "0x0166B0"
   ],
   "jp": "　　　デ－タのセ－ブに{nl}{end}",
-  "en": "     The data could not{nl}",
+  "en": "      The data could not{nl}",
   "raw_len": 24,
   "max": 24,
   "status": "done",
@@ -121,7 +121,7 @@
    "0x0166F4"
   ],
   "jp": "　　初期化できませんでした。{nl}{end}",
-  "en": " Could not format the card.{nl}",
+  "en": "  Could not format the card.{nl}",
   "raw_len": 30,
   "max": 32,
   "status": "done",
@@ -166,7 +166,7 @@
    "0x01677C"
   ],
   "jp": "　　　　デ－タのロードに{nl}{end}",
-  "en": "     The data could not{nl}",
+  "en": "      The data could not{nl}",
   "raw_len": 26,
   "max": 28,
   "status": "done",
@@ -181,7 +181,7 @@
    "0x016790"
   ],
   "jp": "　　　　　失敗しました。{nl}{end}",
-  "en": "         be loaded.{nl}",
+  "en": "          be loaded.{nl}",
   "raw_len": 26,
   "max": 28,
   "status": "done",
@@ -213,7 +213,7 @@
    "0x01685C"
   ],
   "jp": "をメモリーカード差込口１から{nl}{end}",
-  "en": "    the memory card from{nl}",
+  "en": "     the memory card from{nl}",
   "raw_len": 30,
   "max": 32,
   "status": "done",
@@ -245,7 +245,7 @@
    "0x016804"
   ],
   "jp": "ロード中です。メモリーカード{nl}{end}",
-  "en": "   Loading. Do not remove{nl}",
+  "en": "    Loading. Do not remove{nl}",
   "raw_len": 30,
   "max": 32,
   "status": "done",
@@ -276,7 +276,7 @@
    "0x0168D0"
   ],
   "jp": "メモリーカードが初期化されてい{nl}{end}",
-  "en": "   The memory card is not{nl}",
+  "en": "    The memory card is not{nl}",
   "raw_len": 32,
   "max": 32,
   "status": "done",
@@ -311,7 +311,7 @@
    "0x016C28"
   ],
   "jp": "　　はい　　　　⇒いいえ{nl}{end}",
-  "en": "        Yes      >No{nl}",
+  "en": "         Yes      >No{nl}",
   "raw_len": 26,
   "max": 28,
   "status": "done",
@@ -330,7 +330,7 @@
    "0x016C6C"
   ],
   "jp": "　⇒はい　　　　　いいえ{nl}{end}",
-  "en": "       >Yes       No{nl}",
+  "en": "        >Yes       No{nl}",
   "raw_len": 26,
   "max": 28,
   "status": "done",
@@ -345,7 +345,7 @@
    "0x016928"
   ],
   "jp": "　　　　　セ－ブ完了{nl}{end}",
-  "en": "       Save complete.{nl}",
+  "en": "        Save complete.{nl}",
   "raw_len": 22,
   "max": 24,
   "status": "done",
@@ -360,7 +360,7 @@
    "0x01696C"
   ],
   "jp": "　　　　　ロード完了{nl}{end}",
-  "en": "       Load complete.{nl}",
+  "en": "        Load complete.{nl}",
   "raw_len": 22,
   "max": 24,
   "status": "done",
@@ -375,7 +375,7 @@
    "0x01699C"
   ],
   "jp": "　　　メモリーカードを{nl}{end}",
-  "en": "        Checking the{nl}",
+  "en": "         Checking the{nl}",
   "raw_len": 24,
   "max": 24,
   "status": "done",
@@ -390,7 +390,7 @@
    "0x0169B0"
   ],
   "jp": "　　　　チェック中．．．{nl}{end}",
-  "en": "       memory card...{nl}",
+  "en": "        memory card...{nl}",
   "raw_len": 26,
   "max": 28,
   "status": "done",
@@ -405,7 +405,7 @@
    "0x0169F4"
   ],
   "jp": "　　　　　初期化完了{nl}{end}",
-  "en": "      Format complete.{nl}",
+  "en": "       Format complete.{nl}",
   "raw_len": 22,
   "max": 24,
   "status": "done",
@@ -436,7 +436,7 @@
    "0x016AAC"
   ],
   "jp": "　ここにセーブしますか？{nl}{end}",
-  "en": "         Save here?{nl}",
+  "en": "          Save here?{nl}",
   "raw_len": 26,
   "max": 28,
   "status": "done",
@@ -468,7 +468,7 @@
    "0x016BBC"
   ],
   "jp": "　上書きでセーブしますか？{nl}{end}",
-  "en": "    Overwrite this data?{nl}",
+  "en": "     Overwrite this data?{nl}",
   "raw_len": 28,
   "max": 28,
   "status": "done",
@@ -484,7 +484,7 @@
    "0x016C44"
   ],
   "jp": "　すぐにゲームを始めますか？{nl}{end}",
-  "en": " Start the game right away?{nl}",
+  "en": "  Start the game right away?{nl}",
   "raw_len": 30,
   "max": 36,
   "status": "done",

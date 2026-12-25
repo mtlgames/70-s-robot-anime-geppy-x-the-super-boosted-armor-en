@@ -137,7 +137,7 @@ DEV_X21S.STR:2	2.16	7.70	わたしの真の威力を、とくと思い知るが�
 DRES_CMS.STR:1	0.00	1.66	野菜嫌だよー!	I don't wanna eat veggies!
 DRES_CMS.STR:2	2.48	6.50	そんな時はゲッP-Xドレッシング。	That's when you need|Geppy-X Dressing!
 DRES_CMS.STR:3	6.50	10.88	人影でオシャレなサラダに大変身!	One splash, and it's|a salad with style!
-DRES_CMS.STR:4	11.24	12.60	本当だー!	^Hey, it's true!
+DRES_CMS.STR:4	11.24	12.90	本当だー! (ドレッシングは目に入れないようにしましょう。)	^Hey, it's true!|(Keep out of eyes.)
 DRES_CMS.STR:5	13.06	15.98	これならお野菜も大好きやね。	Now you're sure to love|your veggies!
 DRES_CMS.STR:6	15.98	18.64	バニラ味も新発売だね。	^Now in vanilla|flavor, too!
 EARQ_CMS.STR:1	0.00	1.86	予算やだよー。	I don't wanna eat veggies!
@@ -554,10 +554,7 @@ OPNG_XS.STR:13	76.10	78.60	ユッピー!	^Geppy...
 OPNG_XS.STR:14	78.60	80.40	ヘイ!	^...X!
 OPNG_XXS.STR:1	17.50	21.34	燃え上がる 闘志を胸に	^Burn bright now, with|fighting spirit in your heart!
 OPNG_XXS.STR:2	23.12	24.86	宇宙戦略	^Have no fear!
-OPNG_XXS.STR:3	26.06	26.60	宇宙戦略	-
-OPNG_XXS.STR:4	26.60	27.34	宇宙戦略	^Smite the Demons!
-OPNG_XXS.STR:5	27.34	28.10	宇宙戦略	^Smite the Demons!
-OPNG_XXS.STR:6	28.10	29.18	宇宙戦略	^Smite the Demons!
+OPNG_XXS.STR:3	26.06	29.18	叩け悪魔を	^Smite the Demons!
 OPNG_XXS.STR:7	29.18	32.92	愛する者を守るために	^To protect the ones I love,
 OPNG_XXS.STR:8	32.92	36.00	ためらいを 涙も捨て	^I cast off doubt and tears alike
 OPNG_XXS.STR:9	36.00	40.28	命を 懸ける	^and stake my life on it!
@@ -570,6 +567,9 @@ OPNG_XXS.STR:15	68.58	73.14	輝く未来 その手で掴め現実を	^Seize the 
 OPNG_XXS.STR:16	74.56	75.94	ゲッピー	^Geppy...
 OPNG_XXS.STR:17	75.94	78.70	ギュッピー!	^Geppy...
 OPNG_XXS.STR:18	78.70	80.20	ギュッ!	^...X!
+PROLOGS.STR:4	0.30	3.90	70年代の少年達すべてに…	To all the boys|of the '70s...
+PROLOGS.STR:5	4.20	7.80	この作品を捧げる。	we dedicate this work.
+PROLOGS.STR:6	16.00	18.80	197X年 東京	^Tokyo, 197X
 PROLOGS.STR:3	27.90	29.90	愚かな地球人どもよ	Foolish Earthlings!
 PROLOGS.STR:1	29.98	33.54	宇宙悪魔帝国のビースト軍団の威力の前に	Before the might of the Space|Demon Empire's Beast army,
 PROLOGS.STR:2	33.54	35.04	ひれ伏すがいい	you shall grovel!
@@ -598,7 +598,7 @@ S51NM3S.STR:7	38.00	39.92	な、なに!?	Wh-What!?
 SHAP_CMS.STR:1	0.00	1.84	シャンプー嫌だよー!	I don't wanna use shampoo!
 SHAP_CMS.STR:2	2.50	6.94	そんな時はゲッP-Xシャンプー!	That's when you need|Geppy-X Shampoo!
 SHAP_CMS.STR:3	7.40	10.46	目に入っても痛くないのよ!	^It doesn't even hurt|when it gets in your eyes!
-SHAP_CMS.STR:4	11.12	12.76	ほんとだー!	^Hey, it's true!
+SHAP_CMS.STR:4	11.12	12.95	ほんとだー! (シャンプーを目に入れないでください。)	^Hey, it's true!|(Keep out of eyes.)
 SHAP_CMS.STR:5	13.12	16.30	これならシャンプーも大好きやね!	Now you're sure to love|your shampoo!
 SHAP_CMS.STR:6	16.30	18.90	ソース味も新発売だねー!	^Now in Worcester sauce|flavor, too!
 ST3_EPS.STR:1	2.62	5.56	んもう、ゲッP-Xめ。	Ooh, that darn Geppy-X!
@@ -609,6 +609,7 @@ ST3_EPS.STR:5	19.28	21.46	おいさーっと	Ho!
 ST3_EPS.STR:6	21.50	28.00	尊い犠牲を払って、宇宙悪魔帝国の日本氷河期作戦は阻止	At the cost of a noble sacrifice, the Space|Demon Empire's Operation Japan Ice Age
 ST3_EPS.STR:7	28.00	29.00	された。	was foiled.
 ST3_EPS.STR:8	29.14	36.18	太郎くんは大自然から使わされた山の妖精だったのかもしれない	Perhaps Taro-kun was a mountain sprite,|sent to us by Mother Nature herself...
+ST3_EPS.STR:9	36.30	39.40	つづく	To Be Continued
 TORIS.STR:1	29.70	30.70	エンジン音	-
 TORIS.STR:2	30.70	32.00	ありがとうございました	-
 USI_X1S.STR:1	0.00	1.60	とろっとろ!	-
@@ -666,7 +667,7 @@ YK_2_1S.STR:4	11.52	15.44	次週のゲッP-Xは深海悪魔作戦を叩け、	Ne
 YK_2_1S.STR:5	15.44	18.66	日本の経済は俺たちが守る!	^We'll protect|Japan's economy!
 YK_3_1S.STR:1	0.74	3.00	北海道に氷河期がやってきたんや。	An ice age just hit|Hokkaido!
 YK_3_1S.STR:2	3.00	6.98	街は凍り、カップ麺は出来上がる前にカチンコチンや。	The town's froze! Cup noodles|turn to ice before they're done!
-YK_3_1S.STR:3	7.02	10.66	うひゃー、寒いのは苦手や。	Brrr! I can't stand the cold!
+YK_3_1S.STR:3	7.02	10.66	うひゃー、寒いのは苦手や。	Brrr! Cold weather|ain't my thing!
 YK_3_1S.STR:4	10.66	13.46	次回のゲッP-Xは、うなれ!	Next time on Geppy-X: Roar!
 YK_3_1S.STR:5	13.46	15.80	必殺六甲山卸。	Deadly Rokko Oroshi!
 YK_3_1S.STR:6	15.88	17.56	見たってやー。	^Ya gotta watch it!
