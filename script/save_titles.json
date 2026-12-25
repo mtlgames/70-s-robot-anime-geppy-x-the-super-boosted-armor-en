@@ -115,7 +115,7 @@
    "0x013E28"
   ],
   "jp": "ゲッＰＸ．００　スターＧＰ　ＥＰＩＳＯＤＥ．　　図鑑　　　％{end}",
-  "en": "GEPPY-X.{no} Stars {clear} Ep.{ep}    {lib}%",
+  "en": "GEPPY-X.{no} StarGP{clear} Ep.{ep}    {lib}%",
   "raw_len": 61,
   "max": 64,
   "status": "done",

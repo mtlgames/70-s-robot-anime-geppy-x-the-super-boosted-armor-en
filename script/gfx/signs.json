@@ -3,7 +3,7 @@
   {
    "id": "EYE_K_002",
    "jp": "設定|デフォルト",
-   "en": "SETTING|DEFAULT",
+   "en": "SETTINGS|DEFAULT",
    "clear": [
     [
      149,
@@ -242,7 +242,7 @@
   {
    "id": "EYE_K_007",
    "jp": "難易度|自機反転|サウンド|超必殺技|音量 (BGM SE kept)|バイブレーション|コントローラセッティング|メインウェポン|サブウェポン|1→2→3→変形|3→2→1→変形 (EXIT kept)",
-   "en": "Difficulty|Ship Flip|Sound|Super Attack|Volume|Vibration|Controller Settings|Main Weapon|Sub Weapon|Transform 1→2→3|Transform 3→2→1",
+   "en": "Difficulty|Turn Around|Sound|Super Attack|Volume|Vibration|Controller Settings|Main Weapon|Sub Weapon|Transform 1→2→3|Transform 3→2→1",
    "clear": [
     [
      0,

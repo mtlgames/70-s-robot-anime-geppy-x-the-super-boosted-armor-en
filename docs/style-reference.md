@@ -29,7 +29,7 @@ The joke is that everyone means it. Write each line as if the show were real; ne
 | R-64 Captain | バッキャロー, 野郎ども, しとけ | War-film sergeant: "You idiot!", "Move out, men!", fragments, dry last words |
 | R-64 crew | であります, 了解, 報告します | "Sir!", "Reporting, sir!", times and numbers read out as in a report |
 | Admiral Yamamoto | 諸君ら, 命令だ | Cold official English: "That is an order." |
-| Villagers | だ, だべ, ねえだ, じさま | Rustic and slow: "ain't never", "Gramps", "I'll go telephone 'em." Keep "reckon" for them alone |
+| Villagers | だ, だべ, ねえだ, じさま | Rustic and slow: "ain't never", "Gramps", "I'll go telephone 'em." Keep "reckon" for them alone. だども is "but" (transcribed だとも): "But Gramps, that's..." |
 | Star Geppies | dubbed-film hipness, ゲイシャガール, おう! | 1970s American TV hero talk: "Let's go!", "punks", "made in Japan". The team reply is always "Oh! Star Geppies!" |
 | Commercials | 大変身, 新発売だよ, 発売中 | Period ad copy: "Now on sale!", "And it's a salad with style!" Children whine: "I don't wanna!" |
 | Newsreader | 申し上げます, 当選されました | Flawless news English, however silly the news |

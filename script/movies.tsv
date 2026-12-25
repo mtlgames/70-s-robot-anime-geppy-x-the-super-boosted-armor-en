@@ -235,7 +235,7 @@ FINALE1S.STR:19	89.68	90.84	そうさせんのか	You'd make it overload?!
 FINALE1S.STR:20	90.84	95.26	そうか、即席の爆弾ちゅうわけやな	I get it! Ya mean turn it into|a makeshift bomb!
 FINALE1S.STR:21	95.44	98.36	しかしそんなことして、ゆう子お前	But if you do that...|Yuko, you'll...
 FINALE1S.STR:22	99.52	105.26	大丈夫だ、それにもうそうするしか、ない	It is all right. And besides,|there is no other way left.
-FINALE1S.STR:23	106.56	108.14	おしばかりだ	Okay. I understand.
+FINALE1S.STR:23	106.56	108.14	おしばかりだ	...I understand.
 FINALE1S.STR:24	108.14	111.26	私のエネルギーを解放する	-
 FINALE1S.STR:25	111.26	114.88	私のエネルギーを解放する、受け止めてくれ	I will release my energy.|Take it.
 FINALE1S.STR:26	115.10	116.10	ああ	Yeah!
@@ -266,9 +266,9 @@ FINALE1S.STR:50	221.10	222.16	ユコ!	Yuko...
 FINALE1S.STR:51	223.44	225.44	ヒューカー	Yukooo!
 FINALE1S.STR:52	231.34	232.64	おっと!	Whoa there!
 FINALE1S.STR:53	232.64	235.42	みーたちを忘れてもらっちゃ困るね!	Don't you go|forgetting about us!
-FINALE1S.STR:54	235.50	237.68	みんな生きとったのか	You guys are all alive?!
+FINALE1S.STR:54	235.50	237.68	みんな生きとったのか	All of ya are alive?!
 FINALE1S.STR:55	237.72	242.14	この先も未熟なお前たちだけに地球を任せてはおけんからな	I could hardly leave the Earth to you|alone, green as you still are.
-FINALE1S.STR:56	242.14	244.76	さあ最後のエネルギー補給よ	Now, here is our|last energy resupply!
+FINALE1S.STR:56	242.14	244.76	さあ最後のエネルギー補給よ	Now, here is one last|energy resupply!
 FINALE1S.STR:57	245.00	247.08	これでみんなで帰りましょう	With this, we can all|go home together,
 FINALE1S.STR:58	247.34	250.68	地球にエネルギーが入ってくるでいい	-to Earth.|-The energy's comin' in!
 FINALE1S.STR:59	250.68	253.30	これで地球に帰れるんや	We're gonna make it|back to Earth now!
@@ -277,7 +277,7 @@ FINALE1S.STR:61	255.74	256.54	ユコ	Yuko.
 FINALE1S.STR:62	256.54	259.56	ユコ地球に帰ろう	Let's go home to Earth.
 FINALE1S.STR:63	260.68	262.22	地球に帰ったら	Once we're home,
 FINALE1S.STR:64	262.52	265.48	そこでゆっくり眠るんだジン	-you can sleep there in peace.|-Jin...
-FINALE1S.STR:65	265.48	267.32	ジンハン	Jin...
+FINALE1S.STR:65	265.48	267.32	ジンハン	Jin-han...
 FINALE1S.STR:66	269.08	272.70	さあ行こうよーし	-Come on. Let's go.|-All right!
 FINALE1S.STR:67	273.16	277.54	ゲッピーXX 地球に向けて発進	Geppy-XX,|set course for Earth!
 FINALE2S.STR:1	0.00	2.00	第1回 シャイニングクラッシュ	-
@@ -346,7 +346,7 @@ FINALE2S.STR:63	217.38	218.86	生きとったんか	Ya made it out alive?!
 FINALE2S.STR:64	218.94	223.42	この先も未熟なお前たちだけに地球を任せたらおけんからな	I could hardly leave the Earth to you|alone, green as you still are.
 FINALE2S.STR:65	223.42	226.10	さあ、最後のエネルギー補給よ	Here is the final|energy resupply!
 FINALE2S.STR:66	226.94	228.58	これでみんなで帰りましょう	Now we can all|go home together.
-FINALE2S.STR:67	228.58	230.46	さあ、地球に	Come on, back to Earth!
+FINALE2S.STR:67	228.58	230.46	さあ、地球に	Now, back to Earth!
 FINALE2S.STR:68	235.26	238.36	結局、最後まで言えなかった	Right up to the end,|I could not say it.
 FINALE2S.STR:69	238.98	241.12	ん?何を言えなかったんだ?	Hm? What couldn't you say?
 FINALE2S.STR:70	241.40	243.38	え?あ、何でもない	Oh, um... nothing.
@@ -403,14 +403,14 @@ FINALE3S.STR:46	233.18	235.10	チンちゃん	Jin-chan...
 FINALE3S.STR:47	235.10	239.78	そうそうロミンお前にはまだ命があるじゃないか命	-Romi-chan, you still have your life.|-My life?
 FINALE3S.STR:48	240.40	244.96	そうや人の命は最大最強の武器なんや	Yeah. There ain't no weapon greater|or stronger than a human life.
 FINALE3S.STR:49	244.96	247.40	MPXXの心だよ心	-And there's Geppy-XX's heart.|-Heart?
-FINALE3S.STR:50	247.40	252.36	わいらは死んでXXの心になったんや	We died and became|Double X's heart, ya know.
+FINALE3S.STR:50	247.40	252.36	わいらは死んでXXの心になったんや	We died and became|Double X's heart.
 FINALE3S.STR:51	252.52	256.20	XXには俺たちの心がある	Double X has our hearts.
 FINALE3S.STR:52	257.80	259.92	そして、君という命が	And the life that is you.
 FINALE3S.STR:53	259.92	262.82	それが最後の武器だ	That is the final weapon.
-FINALE3S.STR:54	263.08	265.24	見てみろよ、外	Take a look. Outside.
+FINALE3S.STR:54	263.08	265.24	見てみろよ、外	Take a look outside.
 FINALE3S.STR:55	265.24	269.76	見える、見えるよ	I can see them...|I can see them!
 FINALE3S.STR:56	270.18	272.50	みんなの心が	Everyone's hearts...
-FINALE3S.STR:57	281.88	285.70	分かったよ、このままじっとしてても	I understand now.|If I just sit here,
+FINALE3S.STR:57	281.88	285.70	分かったよ、このままじっとしてても	I get it now.|If I just sit here,
 FINALE3S.STR:58	285.78	287.52	何も始まんないもんね	nothing will ever change.
 FINALE3S.STR:59	287.52	291.40	一緒に帰ろう地球へ	Let's go home together.|To Earth.
 JARG_X1S.STR:1	30.00	33.75	ゲッピーダブルXよ	-
@@ -433,7 +433,7 @@ M01_1_1S.STR:1	0.00	2.86	エックスブレイド	-
 M01_1_1S.STR:2	2.86	7.06	エックスブーメラン!	X Boomerang!
 M01_1_2S.STR:1	1.06	2.46	一発で決めるぜ。	One shot will do it.
 M01_1_2S.STR:2	2.66	4.96	エックスミサイル!	X Missile!
-M01_1_3S.STR:1	0.00	1.64	特大!	Extra-large...
+M01_1_3S.STR:1	0.00	1.64	特大!	Extra-large!
 M01_1_3S.STR:2	1.64	4.62	エックスキャノン砲じゃ!	X Cannon, comin' at ya!
 M01_2_1S.STR:1	0.00	5.06	シャイニングバードクラッシュ!	Shining Bird Crash!
 M02_1_1S.STR:1	0.00	5.08	シャイニングバードクラッシュ!	Shining Bird Crash!
@@ -635,7 +635,7 @@ YK2_1EXS.STR:3	4.20	6.50	魚屋の魚がみんな売り切れちまった。	The
 YK2_1EXS.STR:4	6.94	10.52	海で宇宙ビーストが暴れて魚が獲れないらしいんだ。	They say a Space Beast's running wild|at sea, so nobody can catch any.
 YK2_1EXS.STR:5	10.52	13.98	てなわけで次回、深海悪魔作戦をたたけ。	And so, next time: Smash|Operation Deep-Sea Demon!
 YK2_1EXS.STR:6	14.44	17.36	君たちの食卓はゲッPが守るぜ。	Geppy will protect|your dinner table!
-YK3_1EXS.STR:1	0.00	5.24	立ち上がれ、勇気を胸に、と。	"Stand up, with courage|in your heart..." There.
+YK3_1EXS.STR:1	0.00	5.24	立ち上がれ、勇気を胸に、と。	"Rise up now, with courage|in your heart..." There.
 YK3_1EXS.STR:2	5.60	8.60	公園で俺様のリサイタルをするからな。	I'm givin' a recital in the park!
 YK3_1EXS.STR:3	8.60	12.50	絶対来いよな。来なかったらぶーっとばすぞ。	Ya better be there!|If ya ain't, I'll clobber ya!
 YK3_1EXS.STR:4	12.92	16.62	次回、うなれ必殺、六甲山卸。	Next time: Roar!|Deadly Rokko Oroshi!

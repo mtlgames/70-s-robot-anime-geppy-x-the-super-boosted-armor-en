@@ -24,3 +24,4 @@ One line each: the reference file it belongs in, then the fact.
 - translation.md: a second, better speech pass still loses lines the first one heard: fill its gaps from the first pass, then listen to every gap between cues (`tools/gapscan.py`).
 - translation.md: laughs and cries in passing: write one rule for them (cue or `-`) in the translator brief before the batches start, or every batch decides for itself.
 - translation.md: the story reviewer finds new Minors every round; after two rounds rule on each (applied, or kept with the reason) in `docs/polish.md` so the next reviewer and phase 7 see it.
+- translation.md: whisper can invent a whole clip (a count from 1 to 56 over a spoken scene): list clips whose cues are all left out or full of digits and hear them again in 3 to 10 s pieces before calling them silent.
