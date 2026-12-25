@@ -1,0 +1,36 @@
+"""check.py: the repo's one-command check (the pre-commit hook runs it). Exit 1 when any part fails.
+
+Parts run at the same time: pytest over tests/, and the text lint once tools/batches.py and script/ exist."""
+import subprocess
+import sys
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+PY = [sys.executable, "-X", "utf8"]
+
+
+def parts():
+    jobs = [("tests", PY + ["-m", "pytest", "-q", "tests"])]
+    if (ROOT / "tools/batches.py").exists() and (ROOT / "script").is_dir():
+        jobs.append(("text lint", PY + ["tools/batches.py", "check"]))
+    return jobs
+
+
+def run(job):
+    name, cmd = job
+    r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
+    return name, r.returncode, (r.stdout + r.stderr).strip()
+
+
+def main():
+    jobs = parts()
+    with ThreadPoolExecutor(len(jobs)) as pool:
+        results = list(pool.map(run, jobs))
+    for name, code, out in results:
+        print(f"== {name}: {'ok' if code == 0 else f'FAIL (exit {code})'}\n{out}")
+    sys.exit(any(code for _, code, _ in results))
+
+
+if __name__ == "__main__":
+    main()

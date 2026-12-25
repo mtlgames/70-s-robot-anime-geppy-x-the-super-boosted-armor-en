@@ -1,0 +1,2 @@
+# Cold boot, no input: discs 2-4 reach the title at ~1500, disc 1 the opening logos (red "aroma" card at 1800).
+1800 -

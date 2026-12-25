@@ -1,2 +1,5 @@
 # SHA-1 of the supported dump, in sha1sum format (`sha1sum -c rom.sha1` works too). One line per file for discs.
-<sha1>  rom/<file>
+09af4611392f035c3a770f820e8e66781743d193  rom/70's Robot Anime - Geppy-X - The Super Boosted Armor (Japan) (Disc 1).bin
+8b3ae82778b89b571969d0b158be1a6f416d61b5  rom/70's Robot Anime - Geppy-X - The Super Boosted Armor (Japan) (Disc 2).bin
+46571809430ba6a25051191c44752f139af7448c  rom/70's Robot Anime - Geppy-X - The Super Boosted Armor (Japan) (Disc 3).bin
+a871ba1998501c164d4d7125120f156cc41fafae  rom/70's Robot Anime - Geppy-X - The Super Boosted Armor (Japan) (Disc 4).bin
