@@ -11,3 +11,8 @@ One line each: the reference file it belongs in, then the fact.
 - setup.md: an unattended harness on Windows can start a check with an invalid stdin handle, and `subprocess.run(capture_output=True)` then dies with `WinError 6`: pass `stdin=subprocess.DEVNULL` in every repo script that starts a child (`doctor.py` and `emu.py` do not; ours shield them by passing it on).
 - platform-ps1.md: `faster-whisper` 1.2.1 with `av` 19.1.0 crashes with `TypeError: open() got an unexpected keyword argument 'metadata_errors'`; decode audio to 16 kHz mono WAV with ffmpeg and pass a float32 numpy array loaded via stdlib `wave` instead.
 - pipeline.md: `jp_left.py --sjis --kanji-runs` skips short katakana-only strings in the data section (`0x068E88` `クリア` in Geppy-X); scan the whole EXE for Shift-JIS kana runs and cross-check `lui`/`addiu` refs too.
+- platform-ps1.md: STR movies often have zero padding after each frame's data (StHEADER size vs chunks x 2016): subtitle text fits there, read by a hook on the frame fetch, so no re-encoding and no timing table.
+- platform-ps1.md: mkpsxiso 2.30 recomputes EDC/ECC for `type="mixed"` files, so 2336-byte STR sectors can be edited in place.
+- pipeline.md: armips `-strequ` names are case-insensitive and replace labels too: a constant FONT_ROWS breaks a label font_rows.
+- emulator-qa.md: with `emu.py --state-in` on PCSX-Redux, `L.on_frame` frame 1 runs before the state is loaded: RAM patches must wait some frames.
+- emulator-qa.md: a PS1 game may overwrite a save by writing a new block and freeing the old one: find the file through the card directory (state byte 0x51), not at the first block.

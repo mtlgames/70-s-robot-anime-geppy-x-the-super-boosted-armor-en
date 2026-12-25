@@ -28,12 +28,13 @@ grouped into `_A` (longest) down to `_D`/`_E` (shortest):
   callouts (e.g., `DISK1_B ch0` Riki ejection scene, `DISK1_C ch0` villagers, `DISK1_D ch0/3/6` battle callouts,
   `DISK4_E ch0` boss line, `EXTRA5_B ch0` launch dialogue).
 - Filename table in `SLPS_019.95`: file `0x04BCD4` (RAM `0x8005B4D4`, 21-byte stride). Playback starts at one clean
-  entry point: `xa_ini(filename, ch, loop)` at `0x80026B40` (reads `0x8001A388` pos / `0x8001A3DC` size). Hooking
-  `0x80026B40` uniquely identifies the active `(file_idx, ch)` and enables runtime subtitles over gameplay (decide
-  exact renderer in phase 5).
+  entry point: `xa_ini(filename, ch, loop)` at `0x80026B30`. The subtitles read the current track from RAM instead
+  (`engine.md` §Voice cues).
+- Not every `_A` track is a song: DISK1_A ch6-7, DISK2_A ch2-4 and 6, DISK3_A ch2 and 4-7, DISK4_A ch4-7 and
+  `EXTRA*_A` are story dialogue.
 - Full transcripts for all 180 unique tracks: `work/xa/transcripts/<digest>.tsv` and `work/xa/transcripts.tsv`
   (`tools/transcribe.py --xa-all`, 1,339 segments across 188 `file:ch` slots, 152.9 s on RTX 5060; 40 likely
   silence/music hallucinations flagged).
 
-Subtitling options (decide in phase 5): burn into the STR frames (jPSXdec `-replaceframes`, needs Java; the patch
-then carries re-encoded footage, `platform-ps1.md` §FMV) or draw at run time from a hook in the movie/XA players.
+Subtitles are drawn at run time over untouched footage: `engine.md`. Lyrics and staff credits burned into a movie sit
+at the bottom: put a cue that would cover them at the top (`^`).

@@ -17,3 +17,5 @@ decision replaces one, mark the old one "replaced by D<n>" instead of deleting i
 | D9 | 2026-12-25 | Publishing | - | Pushing commits to main is approved. Never run `gh release create` or change the repo's visibility; the run ends at a built, verified release zip |
 | D10 | 2026-12-25 | Official names | - | Under D2: the 2026 remaster "70s-style Robot Anime Geppy-X" is the official English release; use its spellings (`docs/re/prior-work.md`). Its files and translation text are not copied |
 | D11 | 2026-12-25 | In-stage voice lines (XA) | subtitle, leave | Not asked: skill default covers voiced movies; look at XA lines in phase 4 and subtitle them if the game can draw text over play |
+| D12 | 2026-12-25 | Subtitle method (phase 5) | burned into re-encoded footage, drawn at run time | Not asked, follows D11 and the stated default: drawn at run time, movies and stages both. The footage stays untouched and the patch small (`docs/re/engine.md`) |
+| D13 | 2026-12-25 | Theme songs playing during a stage | subtitle, leave | Not asked: left without subtitles, a line of lyrics over play for minutes hides the game. Songs in movies and story dialogue in stages get them |

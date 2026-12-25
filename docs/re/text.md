@@ -26,15 +26,14 @@ memory card filename format/fallback tags marked `status: "data"`.
 `tbl/jp.tbl` maps ASCII (`20=\s` for ASCII space), `00={end}`, `0A={nl}`, and every 2-byte cp932 glyph present in
 the extracted ranges (280 lines, collision-free). `8140` (full-width ideographic space `　`) is kept distinct from
 ASCII space `20`; `815B` (`ー`) and `817C` (`－`) are kept distinct for exact roundtrip. Non-text EXE regions that
-contain Shift-JIS-like bytes: `0x00327C..0x0034A8` (charset table), `0x04DF00..0x04F300` (1bpp bitmap font/sprites),
+contain Shift-JIS-like bytes: `0x00327C..0x0034A8` (charset table), `0x04E19C..0x04F1E6` (the 8x15 font),
 `0x057A00..0x057C00` (Sony library punctuation table). No real Japanese text exists in overlays, `.EVT`, `.DAT`,
 `.ANM`, or `.MIM` files (verified by Shift-JIS/hiragana scan across all 4 discs).
 
 ## Font
-`Krom2RawAdd` (BIOS B0:51, stub at 0x80057164) is called from 0x80054C04, 0x80054C24, 0x80054C54. So font text is
-drawn with the BIOS kanji font (guess until hooked in the emulator, phase 5). The BIOS has full-width Latin, so
-English fits without a new font, at 16 dots a letter; half-width needs a small hook (platform-ps1.md §Text).
-Save titles must stay full-width Shift-JIS, at most 32 characters.
+The card screens draw letters, digits and kana with the executable's own 8x15 font (file 0x4E19C) and only kanji with
+the BIOS font (`Krom2RawAdd`, B0:51, stub at 0x80057164). English is one byte a letter through a hook: `engine.md`.
+Titles in the card's file header stay full-width Shift-JIS, 30 characters.
 
 ## Free space (candidates, unverified)
 Zero runs in the EXE: 0x4F318 (1056 bytes, RAM 0x8005EB18), 0x4FCF5 (4203 bytes, RAM 0x8005F4F5).

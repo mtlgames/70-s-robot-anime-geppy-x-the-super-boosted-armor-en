@@ -1,0 +1,8 @@
+# group	wrap	line_max	shot	note
+# Shots come from the marker build: tools/debug/cards.py and tools/debug/voices.py.
+card_message	none	30	work/qa/cards/00.png	29 cells stay inside the frame (tools/engine.py CELLS); three Japanese rows have 30 and touch it
+save_row	none	30	work/qa/cards/xx_b_again.png	as above, numbers included; 31 bytes stored, a digit takes two
+card_title	none	60	work/qa/cards/xx_a.png	30 full-width characters in the card file header, read back from the written card
+title_part	none	18	work/qa/cards/xx_clear_a.png	copied into titles at its exact length (tools/engine.py checks it)
+movie	px	304	work/qa/boxes/movie.png	2 lines, tools/subs.py lint
+voice	px	304	work/qa/boxes/voice.png	2 lines, tools/subs.py lint
