@@ -6,6 +6,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Setup:    `python -X utf8 tools/setup_check.py` (fresh clone first: `git config core.hooksPath tools/hooks`, then `fetch_emu.py` for each tool under Paths)
 - Build:    `python -X utf8 tools/build.py` -> build/geppyx_en_disc1..4.cue/.bin (planned, phase 3; must call `tools/check_rom.py` first)
 - Check:    `python -X utf8 tools/check.py` (tests + lint; the pre-commit hook runs this)
+- Debug:    `python -X utf8 tools/debug/regen.py` (every scene, state + proof shot; scenes and flags: `docs/re/flow.md`)
 - Smoke:    `python -X utf8 tools/smoke.py` (all 4 built discs in parallel; `--original` boots the dumps, `--disc N` picks one)
 - One run:  `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" "<disc>.cue" --out work/qa/<name> --frames 5400 --shot-every 300 --sheet`
 - Release:  `python -X utf8 tools/release.py --version X.Y` (planned, phase 9; never publish without the user)

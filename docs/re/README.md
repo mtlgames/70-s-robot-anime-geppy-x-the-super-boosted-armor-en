@@ -7,3 +7,4 @@ Reverse-engineering notes. Each finding is marked verified (with how) or guess.
 | `graphics.md` | Survey of Japanese drawn in pictures (the bulk of the work) |
 | `movies.md` | Movies, voice, subtitle options |
 | `prior-work.md` | Official English release, fan project, names |
+| `flow.md` | Module dispatcher, title flow, RAM flags, debug warps |
