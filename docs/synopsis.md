@@ -20,7 +20,7 @@ jokes about ratings, budget and plots running dry. Nobody in it knows it is funn
 | Mio Kureishi | young woman; the Doctor's granddaughter, flies the supply robot Queen Fairy | polite; おじい様 in company, おじいちゃん when she pleads. "Everyone", never bare names |
 | Maya Tezuka | woman; the Doctor's assistant; brisk | です/ます to the Doctor, のよ/わ to pilots: "Keiichi-kun", "Romi-chan". Running gag: nobody knows who she is |
 | Kyoko Takatsuki | woman, pink spiky hair; reserve pilot of X Unit 1 (joins in route A) | 私 with a man's ぜ/だ; "Jin", "Riki" |
-| Suzuka Senri | woman, glasses; reserve pilot of X Unit 2, president of Kei's class (joins in route B) | always です/ます; "Keiichi-san" ("Keiichi-kun" at school). Loves Kei and never says so |
+| Suzuka Senri | woman, glasses; reserve pilot of X Unit 2, president of Kei's class (joins in route B) | always です/ます; "Keiichi-san" ("Keiichi-kun" at school, and once in her scream in Finale 2, `FINALE2S.STR:30`: heard so in the audio). Loves Kei and never says so |
 | Hiromi Sakai (Romi) | girl; famous idol singer (joins in route C) | だよ/だもん; "Kei-chan", "Jin-chan"; everyone says "Romi-chan" |
 | Yuko (夕子) | woman with red hair, no memory; Jin finds her and names her after the sunset (route A) | 私 with a soldier's だ/のだ, oddly stiff. **LATE:** she is General Hisser, the one beaten in Episode 4 ("Hisser 1") |
 | General Hisser | woman in a horned helm; first commander of the invasion. Schemes, fails, is scolded | おのれ, 貴様; ははっ, デービン様 to Devin. **LATE:** one of many copies; a second one ("Hisser 2") guards headquarters |

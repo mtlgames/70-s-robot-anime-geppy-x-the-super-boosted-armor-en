@@ -2,28 +2,25 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate (not started). Phases 0-5 passed 2026-12-25.
-- **Engine (phase 5, `docs/re/engine.md`):** subtitles are drawn at run time over untouched footage, in movies and in
-  stages; card screens take one-byte English. `tools/build.py` builds the English discs to `build/`, `--marker` to
-  `build/marker`, `--verify` the byte-identical originals to `build/identity`. A string with an empty `en` keeps its
-  Japanese; a cue with an empty `en` draws nothing. Module loads and movies take the same time as on the original.
-- **Where the text is:**
-  - `script/movies.tsv` (696 cues), `script/voices.tsv` (1275 cues, by sound digest): fill `en`; `|` breaks the line,
-    `^` puts it at the top (use it over burned-in lyrics and credits), `-` = left out on purpose (mishearings by the
-    speech recogniser, songs in a stage, D13). `jp` comes from the recogniser: correct it by context. 304 px a line
-    (about 46 letters), 2 lines: `python -X utf8 tools/subs.py check`. Voice cues share about 14 KB a disc.
-  - `script/memory_card.json` (31 rows, 29 cells), `script/save_titles.json`, `script/save_parts.json`: rules and
-    `{tags}` in `tools/engine.py`; the build refuses what doesn't fit.
-  - Pictures: about 560 images, `docs/re/graphics.md`. This is most of the work and has no import path yet:
-    `tools/tim.py` packs an image and `tools/arc.py` an archive, but `tools/build.py` doesn't stage archives.
-- **Seeing it:** `tools/debug/cards.py` (all card messages and kinds of save), `tools/debug/voices.py` (cues in stages,
-  `--var NOSKIP=1` for movies, checks that nothing overwrites the engine), `tools/debug/regen.py --dir build/marker`
-  (84 scenes), `tools/width_gate.py [--marker]`.
-- **Next:** phase 6: `docs/translator-brief.md` and `docs/reviewer-brief.md` from the skill's templates,
-  `tools/batches.py` over the cue files and JSON, `docs/synopsis.md`, terms pass; picture import in `tools/build.py`,
-  a typesetting tool and `docs/graphics-brief.md`, then text and pictures side by side.
-- **Later (phase 8):** boss name cards appear late in a stage, and the tutorial (`RL111`) and movie library need their
-  entry point found (`flow.md`).
+- **Phase:** 7. Insert, fit, check (not started). Phases 0-6 passed 2026-12-25.
+- **Everything is in English and reviewed:** 2142 subtitle cues (`script/movies.tsv`, `script/voices.tsv`), the memory card
+  texts, about 620 pictures (`script/gfx/*.json`, drawn by `tools/gfx.py`, whose docstring is the manual). One command
+  proves it: `python -X utf8 tools/phase6.py` (text lint, cue widths and space, every surveyed picture has an entry and
+  draws, every chapter has a current story verdict). `tools/build.py` puts all of it on the discs; all four build and boot.
+- **Changing a text:** rows `id<TAB>English` in a file under `work/tl/`, then `tools/batches.py fix FILE --since none`; a
+  picture also needs `tools/gfx.py make ID`. A changed chapter loses its story verdict: `tools/review.py story` reviews
+  only those again (about 5 minutes a chapter, 4 at a time).
+- **Where the cues come from:** the Japanese is speech recognition (`tools/recue.py`), corrected where it misled;
+  `tools/gapscan.py` listened to every gap between cues. `script/speakers.tsv` says who speaks. A `-` cue is left out on
+  purpose (songs during play, invented text, shouts in passing). Times of cues over loud music are rough: watch them in QA.
+- **Seeing it:** `tools/debug/cards.py` (card messages), `tools/debug/voices.py` (cues in stages), `emu.py` with
+  `tools/debug/warp.lua` and `--var NOSKIP=1` (crawl, opening, story scenes; scene names in `tools/debug/scenes_d*.tsv`),
+  `tools/debug/regen.py` (84 scenes).
+- **Next:** phase 7: a check that the build writes nothing outside the allowed files and ranges, `docs/polish.md` (8 small
+  picture blemishes are open), then phase 8.
+- **Not yet seen in the game (phase 8):** disc change screens (`BG_B_090`-`093`, `600`), the TV apology (`EYE_K_793`/`794`),
+  cast tag `EYE_K_908`, the film cards and pages of the library, boss name cards (late in a stage), the tutorial (`RL111`).
+  `flow.md` has what is known about their entry points.
 - **Open bugs:** none.
 - **Waiting on the user:** (not blocking) physical keyboard input in the PCSX-Redux window is unconfirmed: keys posted
   to the unfocused window did not register, and taking focus unattended was avoided. Start

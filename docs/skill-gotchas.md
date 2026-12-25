@@ -20,3 +20,7 @@ One line each: the reference file it belongs in, then the fact.
 - graphics.md: letters over cel art: averaging the surroundings leaves blotches; fill with whole flat colours by majority vote (`flat` in `tools/gfx.py`), and look for sibling pictures with the same art in other colours first (`twins`).
 - graphics.md: check the survey table by script (every surveyed id has an entry, `tools/phase6.py`), or a missed row shows up in phase 8.
 - translation.md: `batches.py split` follows file order; with a synopsis, split along `story()` so a translator gets one stretch of the plot.
+- translation.md: whisper with a prompt of character names echoes the names over music and swallows the line under it: hear those cues again without a prompt (`mend` in `tools/recue.py`).
+- translation.md: a second, better speech pass still loses lines the first one heard: fill its gaps from the first pass, then listen to every gap between cues (`tools/gapscan.py`).
+- translation.md: laughs and cries in passing: write one rule for them (cue or `-`) in the translator brief before the batches start, or every batch decides for itself.
+- translation.md: the story reviewer finds new Minors every round; after two rounds rule on each (applied, or kept with the reason) in `docs/polish.md` so the next reviewer and phase 7 see it.
