@@ -206,7 +206,7 @@
    "0x013FC0"
   ],
   "jp": "ゲッＰＸ．００　　Ｑ・フェアリー　　第　回　　　図鑑　　　％{end}",
-  "en": "GEPPY-X.{no} Q.Fairy  {clear}No.{ep}  {lib}%",
+  "en": "GEPPY-X.{no} Q.Fairy  {clear}Pt.{ep}  {lib}%",
   "raw_len": 61,
   "max": 64,
   "status": "done",

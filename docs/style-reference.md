@@ -47,7 +47,7 @@ The joke is that everyone means it. Write each line as if the show were real; ne
 ## Parodies: keep the reference recognisable
 | Line or thing | Source | English |
 |---|---|---|
-| ロミちゃん、行きまーす! | Amuro's launch call, Gundam | "Okaaay! Romi, launching!" |
+| ロミちゃん、行きまーす! | Amuro's launch call, Gundam | "Okaaay! Romi-chan, launching!" (she calls herself -chan) |
 | 偉い人は分かってくれない | the mechanic about Zeong's legs, Gundam | "The big shots just don't understand that." |
 | こんなに嬉しいことはない | Amuro's last line, Gundam | "Nothing could make me happier than this." |
 | Jarg: mask, red, three times the speed; アトランジャー, red commander's Beast | Char Aznable, same actor (Shuichi Ikeda) | Char's poise. Quote him only where the Japanese does |
@@ -102,7 +102,7 @@ Where = movie, or voice file/channel (cue numbers change when the transcripts ar
 16. Suzuka, FINALE2S (three cues): このままの軌道だと / 大西洋上空1万メートルぐらいで / 燃え尽きます。
    -> `On our present course,` / `at about 10,000 meters|above the Atlantic,` / `we will burn up.`
 17. Romi, DISK2_A/2: はーい、ロミちゃん、行きまーす!
-   -> `Okaaay! Romi, launching!`
+   -> `Okaaay! Romi-chan, launching!`
 18. Maya, DISK2_A/2: 偉い人は分かってくれないのよ。
    -> `The big shots just|don't understand that.`
 19. Hisser, DISK1_C/2: おのれおのれゲッPX! この借りは、来週必ず返してやるからの!
