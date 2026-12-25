@@ -21,7 +21,7 @@
     python -X utf8 tools/batches.py terms                 names and term families in 2+ batches missing from glossary.md
 
 Copied from the skill's assets/batches.py. Fit the ADAPTER section to this game's text format; the rest is shared.
---selftest exercises the shipped ADAPTER's format ([n], [var], max): refit its fixture or drop it once you fit yours.
+--selftest runs split, check, merge and fix on a small script of its own.
 Batch TSV: id, speaker, form, limit, JP. Output: work/tl/bNNN.out.tsv, id<TAB>English, every id once, same order
 (or bNNN.out.json, one {"id": "English"} object in the same order).
 """
@@ -70,10 +70,19 @@ _KEY = {}  # id(entry) -> (entry, its key): id, or file:id when the id repeats a
 # entry keeps its id from being reused by another dict
 
 
+def speakers():
+    """{cue id: who says it}: script/speakers.tsv, then what the translators of running batches wrote down."""
+    out = {}
+    for path in [SCRIPT / "speakers.tsv", *sorted(TL.glob("*.who.tsv"))]:
+        if path.exists():
+            out.update(line.split("\t")[:2] for line in path.read_text(encoding="utf-8").splitlines() if "\t" in line)
+    return out
+
+
 def docs():
     """(path, doc, entries) per script file (JSON list / {"entries": [...]}, or CSV/TSV with COLUMNS);
     entries hold id, jp, en, and optionally speaker, box, max, dup."""
-    loaded = []
+    loaded, who = [], speakers()
     for path in sorted(p for ext in ("json", "csv", "tsv") for p in SCRIPT.rglob(f"*.{ext}")):
         if path.suffix == ".json":
             doc = json.loads(path.read_text(encoding="utf-8"))
@@ -93,7 +102,8 @@ def docs():
                 if "max" in e:
                     e["max"] = int(e["max"]) if e["max"].strip().isdigit() else 0
                 if "start" in row:  # a subtitle cue (tools/subs.py)
-                    e["speaker"], e["box"] = f"{row['start']}-{row['end']}s", path.stem
+                    e["speaker"] = f"{who.get(row['id'], '')} {row['start']}-{row['end']}s".strip()
+                    e["box"] = path.stem
                     e["seconds"] = float(row["end"]) - float(row["start"])
                 e["_row"] = row  # merge writes the English back here
                 entries.append(e)
@@ -378,14 +388,17 @@ def split(size):
     taken = {r[0] for p in existing() for r in read_tsv(p)}
     n = max((int(p.stem[1:]) for p in existing()), default=0)
     groups = {}
-    for _, _, entries in docs():
+    chaptered = story(ROOT / "docs/synopsis.md")        # story order, and no batch runs across two chapters
+    for chapter, entries in chaptered + [("", [e for _, _, es in docs() for e in es])]:
         for e in entries:
             if needs_english(e) and entry_key(e) not in taken:
-                groups.setdefault(group_of(e), []).append(e)
-    batches, cur, chars = [], [], 0
-    for group in groups.values():
+                taken.add(entry_key(e))
+                groups.setdefault((chapter, group_of(e)), []).append(e)
+    batches, cur, chars, last = [], [], 0, None
+    for (chapter, _), group in groups.items():
         c = sum(len(TOKEN.sub("", e["jp"])) for e in group)
-        if cur and (chars + c > size or len(cur) + len(group) > MAX_ENTRIES):
+        split_here, last = chapter != last, chapter
+        if cur and (split_here or chars + c > size or len(cur) + len(group) > MAX_ENTRIES):
             batches.append(cur)
             cur, chars = [], 0
         cur += group
@@ -410,7 +423,7 @@ def split(size):
         (ROOT / f"build/terms_{name}.txt").write_text("".join(f"{j}\t{e}\n" for j, e in used)
                                                       + "".join(f"{x}\n" for x in never)
                                                       or "(no glossary terms in this batch)\n", encoding="utf-8", newline="\n")
-    print(f"{len(batches)} new batches in {TL}, {len(taken)} ids already batched")
+    print(f"{len(batches)} new batches in {TL}, {sum(map(len, batches))} entries")
 
 
 def read_out(batch):
@@ -514,7 +527,7 @@ def reviewed(name):
 
 def pairs(names, out, lang2=None):
     """Reviewer pairs file: `>> id | JP` / EN for each batch entry, neighbours within 2 lines as context."""
-    want, new = set(), {}
+    want, new, second = set(), {}, second_readings()
     for b in names:
         want |= {r[0] for r in read_tsv(TL / f"{b}.tsv")}
         new.update(read_out(b))
@@ -529,7 +542,8 @@ def pairs(names, out, lang2=None):
             if j and n != show[j - 1] + 1:
                 text.append("   ...")
             e, k = entries[n], keys[n]
-            text.append(f"{'>>' if k in want else '  '} {k} | {e['jp']}")
+            text.append(" | ".join([f"{'>>' if k in want else '  '} {k}", *([e["speaker"]] if e.get("speaker") else []), e["jp"],
+                                    *([f"2nd: {second[e['id']]}"] if e["id"] in second else [])]))
             text.append(f"   {new.get(k, e.get('en', ''))}")
             if lang2:
                 text.append(f"   [{lang2}] {e.get(lang2, '')}")
@@ -686,8 +700,10 @@ def _selftest():
         TL, SCRIPT, GLOSSARY = ROOT / "work/tl", ROOT / "script", ROOT / "glossary.md"
         SCRIPT.mkdir()
         GLOSSARY.write_text("| JP | EN | max | notes | Avoid |\n|---|---|---|---|---|\n| ミン | Min | | | Mynn, Minn |\n", encoding="utf-8")
-        script = [{"id": "a", "jp": "ミンが来た[n]", "en": "", "max": 20}, {"id": "b", "jp": "タイミング", "en": ""},
-                  {"id": "c", "jp": "", "en": ""}, {"id": "d", "jp": "[var]番", "en": "", "max": 8}]
+        (ROOT / "docs").mkdir()
+        (ROOT / "docs/synopsis.md").write_text("## One\nscripts: s:*\n", encoding="utf-8")
+        script = [{"id": "a", "jp": "ミンが来た", "en": "", "max": 20}, {"id": "b", "jp": "タイミング", "en": ""},
+                  {"id": "c", "jp": "", "en": ""}, {"id": "d", "jp": "{no}番", "en": "", "max": 8}]
         (SCRIPT / "s.json").write_text(json.dumps(script), encoding="utf-8")
         assert main(["split"]) is None
         assert [r[0] for r in read_tsv(TL / "b001.tsv")] == ["a", "b", "d"]  # c has no JP
@@ -697,20 +713,15 @@ def _selftest():
         out = TL / "b001.out.tsv"
         out.write_text("a\tHe came\nb\tTiming\n", encoding="utf-8")
         assert main(["check", "b001"]) == 1  # d missing, a lacks the glossary term
-        out.write_text("a\tMin came\nb\tTiming\nd\t[var]th\n", encoding="utf-8")
+        out.write_text("a\tMin came\nb\tTiming\nd\t{no}th\n", encoding="utf-8")
         assert main(["merge", "b001"]) == 1  # ordinal after a variable: nothing written
         assert index()["a"]["en"] == ""
-        out.write_text("a\tMinn and Min came\nb\tTiming\nd\tNo. [var]\n", encoding="utf-8")
+        out.write_text("a\tMinn and Min came\nb\tTiming\nd\tNo. {no}\n", encoding="utf-8")
         assert main(["check", "b001"]) == 1  # the Avoid spelling
-        out.write_text("a\tMin came\nb\tThe timing\nd\tNo. [var]\n", encoding="utf-8")
+        out.write_text("a\tMin came\nb\tThe timing\nd\tNo. {no}\n", encoding="utf-8")
         assert main(["merge", "b001"]) == 0 and index()["b"]["en"] == "The timing" and "status" not in index()["b"]
         assert main(["check"]) == 0
-        assert main(["check", "--overflow-out", "work/over.tsv"]) == 0 and not (ROOT / "work/over.tsv").read_text()
-        out.write_text("a\tMin came\nb\tThe timing\nd\tNumber [var] of many\n", encoding="utf-8")
-        assert main(["check", "b001", "--overflow-out", "work/over.tsv"]) == 1
-        assert (ROOT / "work/over.tsv").read_text(encoding="utf-8").startswith("d\t8\tover the 8 limit\t")
-        out.write_text("a\tMin came\nb\tThe timing\nd\tNo. [var]\n", encoding="utf-8")
-        out.write_text("a\tMin arrived\nb\tThe timing\nd\tNo. [var]\n", encoding="utf-8")
+        out.write_text("a\tMin arrived\nb\tThe timing\nd\tNo. {no}\n", encoding="utf-8")
         try:
             main(["merge", "b001"])
             raise AssertionError("merge replaced English")

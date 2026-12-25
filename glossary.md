@@ -82,7 +82,8 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 反射ビーム砲 | Reflecting Beam Cannon | - | the base is MISDELAN | |
 | 日本氷河期作戦 | Operation Japan Ice Age | - | operations are "Operation X" | Japan Ice Age Operation |
 | 深海悪魔作戦 | Operation Deep-Sea Demon | - | | |
-| 富士山大爆破作戦 | Operation Blow Up Mt. Fuji | - | | |
+| 富士山大爆破作戦 | Operation Blow Up Mount Fuji | - | | |
+| 富士山 | Mount Fuji / Fuji | - | | Mt. Fuji |
 | 超核子爆弾 | super nucleon bomb | - | | |
 | 愛情回路 | Affection Circuit | - | | |
 | 兄弟ビーム | Brother Beam | - | | |

@@ -1,41 +1,3507 @@
-{"entries": [
-{"id": "BG_B_017", "jp": "ゲッP-X", "en": "GEPPY-|X", "clear": [[0, 0, 150, 70]], "text": [{"box": [7, 19, 96, 44], "font": "impact", "size": 70, "squeeze": 0.55, "track": 0.5, "slant": 10, "fill": ["#48b0ff", "#001080"], "stroke": [1, "#301008"], "shadow": [-5, 5, "#ff7810"]}, {"box": [101, 13, 47, 50], "font": "serif", "weight": 700, "size": 90, "squeeze": 0.6, "fill": "#f81830", "stroke": [1, "#301008"], "shadow": [-5, 5, "#ff7810"]}]},
-{"id": "BG_B_019", "jp": "ゲッP-X", "en": "GEPPY-|X", "clear": [[0, 0, 186, 80]], "text": [{"box": [7, 12, 121, 59], "font": "impact", "size": 90, "squeeze": 0.55, "track": 0.5, "slant": 10, "fill": ["#48b0ff", "#001080"], "stroke": [1, "#301008"], "shadow": [-6, 6, "#ff7810"]}, {"box": [125, 3, 59, 68], "font": "serif", "weight": 700, "size": 110, "squeeze": 0.6, "fill": "#f81830", "stroke": [1, "#301008"], "shadow": [-6, 6, "#ff7810"]}]},
-{"id": "BG_B_027", "jp": "ゲッP-X", "en": "GEPPY-|X", "clear": [[0, 0, 160, 74]], "text": [{"box": [7, 20, 104, 47], "font": "impact", "size": 70, "squeeze": 0.55, "track": 0.5, "slant": 10, "fill": ["#48b0ff", "#001080"], "stroke": [1, "#301008"], "shadow": [-5, 5, "#ff7810"]}, {"box": [109, 13, 50, 54], "font": "serif", "weight": 700, "size": 90, "squeeze": 0.6, "fill": "#f81830", "stroke": [1, "#301008"], "shadow": [-5, 5, "#ff7810"]}]},
-{"id": "BG_B_028", "jp": "ゲッP-X", "en": "GEPPY-|X", "clear": [[0, 0, 182, 72]], "text": [{"box": [8, 8, 118, 57], "font": "impact", "size": 90, "squeeze": 0.55, "track": 0.5, "slant": 10, "fill": ["#48b0ff", "#001080"], "stroke": [1, "#301008"], "shadow": [-6, 6, "#ff7810"]}, {"box": [123, 0, 57, 65], "font": "serif", "weight": 700, "size": 110, "squeeze": 0.6, "fill": "#f81830", "stroke": [1, "#301008"], "shadow": [-6, 6, "#ff7810"]}]},
-{"id": "BG_B_037", "jp": "ゲッP-X", "en": "GEPPY-|X", "clear": [[0, 0, 162, 74]], "text": [{"box": [8, 21, 105, 47], "font": "impact", "size": 70, "squeeze": 0.55, "track": 0.5, "slant": 10, "fill": ["#48b0ff", "#001080"], "stroke": [1, "#301008"], "shadow": [-5, 5, "#ff7810"]}, {"box": [110, 14, 51, 54], "font": "serif", "weight": 700, "size": 90, "squeeze": 0.6, "fill": "#f81830", "stroke": [1, "#301008"], "shadow": [-5, 5, "#ff7810"]}]},
-{"id": "BG_B_038", "jp": "ゲッP-X", "en": "GEPPY-|X", "clear": [[0, 0, 180, 72]], "text": [{"box": [7, 8, 118, 57], "font": "impact", "size": 90, "squeeze": 0.55, "track": 0.5, "slant": 10, "fill": ["#48b0ff", "#001080"], "stroke": [1, "#301008"], "shadow": [-6, 6, "#ff7810"]}, {"box": [122, 0, 57, 65], "font": "serif", "weight": 700, "size": 110, "squeeze": 0.6, "fill": "#f81830", "stroke": [1, "#301008"], "shadow": [-6, 6, "#ff7810"]}]},
-{"id": "BG_B_043", "jp": "ゲッP-X", "en": "GEPPY-|X", "clear": [[154, 164, 164, 68, "paint", "#4080c8"], [154, 164, 164, 68, "paint", "#2848a0"], [154, 164, 164, 68, "paint", "#d87838"], [154, 164, 164, 68, "paint", "#c83050"]], "text": [{"box": [162, 176, 104, 47], "font": "impact", "size": 70, "squeeze": 0.55, "track": 0.5, "slant": 10, "fill": ["#48b0ff", "#001080"], "stroke": [1, "#301008"], "shadow": [-5, 5, "#ff7810"]}, {"box": [263, 169, 50, 54], "font": "serif", "weight": 700, "size": 90, "squeeze": 0.6, "fill": "#d83048", "stroke": [1, "#301008"], "shadow": [-5, 5, "#ff7810"]}]},
-{"id": "BG_B_045", "jp": "ゲッP-X", "en": "GEPPY-|X", "clear": [[0, 0, 158, 59]], "text": [{"box": [5, 7, 105, 47], "font": "impact", "size": 70, "squeeze": 0.55, "track": 0.5, "slant": 10, "fill": ["#48b0ff", "#001080"], "stroke": [1, "#301008"], "shadow": [-5, 5, "#ff7810"]}, {"box": [107, 0, 51, 54], "font": "serif", "weight": 700, "size": 90, "squeeze": 0.6, "fill": "#f81830", "stroke": [1, "#301008"], "shadow": [-5, 5, "#ff7810"]}]},
-{"id": "BG_B_046", "jp": "ゲッP-X", "en": "GEPPY-|X", "clear": [[0, 0, 144, 60]], "text": [{"box": [6, 8, 93, 45], "font": "impact", "size": 70, "squeeze": 0.55, "track": 0.5, "slant": 10, "fill": ["#48b0ff", "#001080"], "stroke": [1, "#301008"], "shadow": [-5, 5, "#ff7810"]}, {"box": [97, 1, 45, 52], "font": "serif", "weight": 700, "size": 90, "squeeze": 0.6, "fill": "#f81830", "stroke": [1, "#301008"], "shadow": [-5, 5, "#ff7810"]}]},
-{"id": "BG_B_055", "jp": "ゲッP-X", "en": "GEPPY-|X", "clear": [[0, 0, 186, 69]], "text": [{"box": [6, 8, 123, 55], "font": "impact", "size": 90, "squeeze": 0.55, "track": 0.5, "slant": 10, "fill": ["#48b0ff", "#001080"], "stroke": [1, "#301008"], "shadow": [-6, 6, "#ff7810"]}, {"box": [126, 0, 59, 63], "font": "serif", "weight": 700, "size": 110, "squeeze": 0.6, "fill": "#f81830", "stroke": [1, "#301008"], "shadow": [-6, 6, "#ff7810"]}]},
-{"id": "BG_B_056", "jp": "ゲッP-X", "en": "GEPPY-|X", "clear": [[0, 0, 180, 68]], "text": [{"box": [8, 10, 117, 51], "font": "impact", "size": 80, "squeeze": 0.55, "track": 0.5, "slant": 10, "fill": ["#48b0ff", "#001080"], "stroke": [1, "#301008"], "shadow": [-5, 5, "#ff7810"]}, {"box": [122, 2, 56, 59], "font": "serif", "weight": 700, "size": 100, "squeeze": 0.6, "fill": "#f81830", "stroke": [1, "#301008"], "shadow": [-5, 5, "#ff7810"]}]},
-{"id": "EYE_K_005", "jp": "'70年代風ロボットアニメ|ゲッP-X", "en": "'70s Style Robot Anime|GEPPY-|X", "clear": [[0, 0, 160, 82]], "text": [{"box": [0, 0, 160, 14], "font": "narrow", "weight": 600, "size": 15, "min": 11, "squeeze": 0.8, "fill": "#30b0e0"}, {"box": [5, 24, 106, 52], "font": "impact", "size": 80, "squeeze": 0.55, "track": 0.5, "slant": 10, "fill": ["#48b0ff", "#001080"], "stroke": [1, "#301008"], "shadow": [-5, 5, "#ff7810"]}, {"box": [108, 16, 51, 60], "font": "serif", "weight": 700, "size": 100, "squeeze": 0.6, "fill": "#f81830", "stroke": [1, "#301008"], "shadow": [-5, 5, "#ff7810"]}]},
-{"id": "BG_B_352", "jp": "げっぴーえっくす (ruby)|ゲッP-X", "en": "GEPPY-|X", "clear": [[0, 0, 176, 76]], "text": [{"box": [5, 20, 116, 51], "font": "impact", "size": 80, "squeeze": 0.55, "track": 0.5, "slant": 10, "fill": ["#48b0ff", "#001080"], "stroke": [1, "#301008"], "shadow": [-5, 5, "#ff7810"]}, {"box": [119, 13, 56, 58], "font": "serif", "weight": 700, "size": 100, "squeeze": 0.6, "fill": "#f81830", "stroke": [1, "#301008"], "shadow": [-5, 5, "#ff7810"]}]},
-{"id": "BG_B_355", "jp": "げっぴーえっくす (ruby)|ゲッP-X", "en": "GEPPY-|X", "clear": [[0, 0, 128, 58]], "text": [{"box": [4, 16, 85, 37], "font": "impact", "size": 60, "squeeze": 0.55, "track": 0.5, "slant": 10, "fill": ["#48b0ff", "#001080"], "stroke": [1, "#301008"], "shadow": [-4, 4, "#ff7810"]}, {"box": [87, 11, 41, 42], "font": "serif", "weight": 700, "size": 70, "squeeze": 0.6, "fill": "#f81830", "stroke": [1, "#301008"], "shadow": [-4, 4, "#ff7810"]}]},
-{"id": "BG_B_358", "jp": "げっぴーえっくす (ruby)|ゲッP-X", "en": "GEPPY-|X", "clear": [[0, 0, 160, 80]], "text": [{"box": [5, 21, 106, 52], "font": "impact", "size": 80, "squeeze": 0.55, "track": 0.5, "slant": 10, "fill": ["#2870e0", "#001070"], "stroke": [1, "#301008"], "shadow": [-5, 5, "#ff7810"]}, {"box": [108, 14, 51, 59], "font": "serif", "weight": 700, "size": 100, "squeeze": 0.6, "fill": "#f81830", "stroke": [1, "#301008"], "shadow": [-5, 5, "#ff7810"]}]},
-{"id": "BG_B_065", "jp": "ゲッP-XX", "en": "GEPPY-|X|X", "clear": [[0, 0, 128, 68]], "text": [{"box": [2, 16, 69, 39], "font": "impact", "size": 60, "squeeze": 0.55, "track": 0.5, "slant": 10, "fill": ["#38a0f8", "#001890"], "stroke": [1, "#302828"]}, {"box": [71, 1, 31, 52], "font": "comic", "size": 90, "squeeze": 0.55, "slant": 10, "fill": "#f80828", "stroke": [1, "#302828"]}, {"box": [95, 14, 31, 52], "font": "comic", "size": 90, "squeeze": 0.55, "slant": 10, "fill": "#f80828", "stroke": [1, "#302828"]}]},
-{"id": "BG_B_066", "jp": "ゲッP-XX", "en": "GEPPY-|X|X", "clear": [[0, 0, 184, 100]], "text": [{"box": [4, 24, 100, 54], "font": "impact", "size": 90, "squeeze": 0.55, "track": 0.5, "slant": 10, "fill": ["#38a0f8", "#001890"], "stroke": [1, "#484038"]}, {"box": [103, 3, 45, 74], "font": "comic", "size": 130, "squeeze": 0.55, "slant": 10, "fill": "#f80828", "stroke": [1, "#484038"]}, {"box": [137, 22, 45, 74], "font": "comic", "size": 130, "squeeze": 0.55, "slant": 10, "fill": "#f80828", "stroke": [1, "#484038"]}]},
-{"id": "BG_B_075", "jp": "ゲッP-XX", "en": "GEPPY-|X|X", "clear": [[0, 0, 128, 70]], "text": [{"box": [2, 18, 69, 39], "font": "impact", "size": 60, "squeeze": 0.55, "track": 0.5, "slant": 10, "fill": ["#38a0f8", "#001890"], "stroke": [1, "#100818"]}, {"box": [71, 3, 31, 52], "font": "comic", "size": 90, "squeeze": 0.55, "slant": 10, "fill": "#f80828", "stroke": [1, "#100818"]}, {"box": [95, 16, 31, 52], "font": "comic", "size": 90, "squeeze": 0.55, "slant": 10, "fill": "#f80828", "stroke": [1, "#100818"]}]},
-{"id": "BG_B_076", "jp": "ゲッP-XX", "en": "GEPPY-|X|X|GEPPY-|X|X", "clear": [[0, 0, 196, 108]], "text": [{"box": [0, 24, 110, 60], "font": "impact", "size": 90, "squeeze": 0.55, "track": 0.5, "slant": 10, "fill": "#285090", "stroke": [4, "#183060"]}, {"box": [108, 1, 50, 86], "font": "comic", "size": 140, "squeeze": 0.55, "slant": 10, "fill": "#803060", "stroke": [4, "#502858"]}, {"box": [146, 21, 50, 86], "font": "comic", "size": 140, "squeeze": 0.55, "slant": 10, "fill": "#803060", "stroke": [4, "#502858"]}, {"box": [3, 27, 104, 54], "font": "impact", "size": 90, "squeeze": 0.55, "track": 0.5, "slant": 10, "fill": ["#38a0f8", "#001890"], "stroke": [1, "#5878a8"]}, {"box": [111, 4, 44, 80], "font": "comic", "size": 140, "squeeze": 0.55, "slant": 10, "fill": "#f80828", "stroke": [1, "#a02040"]}, {"box": [149, 24, 44, 80], "font": "comic", "size": 140, "squeeze": 0.55, "slant": 10, "fill": "#f80828", "stroke": [1, "#a02040"]}]},
-{"id": "BG_B_085", "jp": "ゲッP-XX", "en": "GEPPY-|X|X", "clear": [[0, 0, 176, 84]], "text": [{"box": [1, 20, 99, 48], "font": "impact", "size": 80, "squeeze": 0.55, "track": 0.5, "slant": 10, "fill": ["#38a0f8", "#001890"], "stroke": [1, "#403030"]}, {"box": [100, 0, 42, 67], "font": "comic", "size": 120, "squeeze": 0.55, "slant": 10, "fill": "#f80828", "stroke": [1, "#403030"]}, {"box": [133, 17, 42, 67], "font": "comic", "size": 120, "squeeze": 0.55, "slant": 10, "fill": "#f80828", "stroke": [1, "#403030"]}]},
-{"id": "BG_B_086", "jp": "ゲッP-XX", "en": "GEPPY-|X|X|GEPPY-|X|X", "clear": [[0, 0, 176, 96]], "text": [{"box": [1, 20, 99, 54], "font": "impact", "size": 80, "squeeze": 0.55, "track": 0.5, "slant": 10, "fill": "#585858", "stroke": [3, "#383838"]}, {"box": [97, 1, 43, 76], "font": "comic", "size": 130, "squeeze": 0.55, "slant": 10, "fill": "#383898", "stroke": [3, "#282870"]}, {"box": [132, 19, 43, 76], "font": "comic", "size": 130, "squeeze": 0.55, "slant": 10, "fill": "#383898", "stroke": [3, "#282870"]}, {"box": [3, 22, 95, 50], "font": "impact", "size": 80, "squeeze": 0.55, "track": 0.5, "slant": 10, "fill": ["#38a0f8", "#001890"], "stroke": [1, "#606060"]}, {"box": [99, 3, 39, 72], "font": "comic", "size": 130, "squeeze": 0.55, "slant": 10, "fill": "#f80828", "stroke": [1, "#502060"]}, {"box": [134, 21, 39, 72], "font": "comic", "size": 130, "squeeze": 0.55, "slant": 10, "fill": "#f80828", "stroke": [1, "#502060"]}]},
-{"id": "BG_B_350", "jp": "©アローマ", "en": "(C)Aroma", "clear": [[247, 195, 52, 15, "paint", "#000000"]], "text": [{"box": [247, 196, 52, 12], "font": "narrow", "weight": 600, "size": 11, "min": 9, "fill": "#282820"}]},
-{"id": "BG_B_353", "jp": "©アローマ", "en": "(C)Aroma", "clear": [[57, 200, 46, 14, "paint", "#000000"]], "text": [{"box": [57, 201, 46, 12], "font": "narrow", "weight": 600, "size": 11, "min": 9, "fill": "#082028"}]},
-{"id": "BG_B_356", "jp": "©アローマ", "en": "(C)Aroma", "clear": [[129, 167, 47, 14, "paint", "#000000"]], "text": [{"box": [129, 168, 47, 12], "font": "narrow", "weight": 600, "size": 11, "min": 9, "fill": "#283028"}]},
-{"id": "BG_B_308", "jp": "合体ロボット|アトランジャー", "en": "COMBINING ROBOT|ATLANGER", "clear": [[28, 139, 126, 44]], "text": [{"box": [44, 141, 108, 16], "font": "impact", "size": 15, "squeeze": 0.7, "fill": "#208848", "stroke": [1, "#e8f8e8"], "shadow": [2, 2, "#3888c8"]}, {"box": [28, 157, 124, 25], "font": "impact", "size": 32, "squeeze": 0.6, "track": 1, "slant": 14, "fill": ["#e82808", "#f8f818"], "stroke": [1, "#181060"], "shadow": [-2, 2, "#302090"]}]},
-{"id": "BG_B_310", "jp": "合体ロボット|アトランジャー", "en": "COMBINING ROBOT|ATLANGER", "clear": [[86, 22, 210, 94, "#000008"], [26, 60, 60, 56, "paint", "#f0e818"], [26, 60, 60, 56, "paint", "#ff3000"], [26, 60, 60, 56, "paint", "#282098"]], "text": [{"box": [96, 28, 192, 38], "font": "impact", "size": 32, "squeeze": 0.6, "fill": "#187840", "stroke": [2, "#e8f8e8"], "shadow": [4, 4, "#3078b8"]}, {"box": [88, 65, 210, 50], "font": "impact", "size": 60, "squeeze": 0.6, "track": 3, "slant": 14, "fill": ["#e82808", "#f8f818"], "stroke": [2, "#181060"], "shadow": [-4, 4, "#302090"]}]},
-{"id": "BG_B_328", "jp": "B級ロボット大作戦", "en": "B-GRADE ROBOT GREAT BATTLE", "clear": [[23, 132, 116, 18, "paint", "#ff9800"], [23, 132, 116, 18, "paint", "#201000"]], "text": [{"box": [18, 132, 128, 18], "font": "impact", "size": 15, "min": 10, "squeeze": 0.7, "fill": "#f8a818", "stroke": [1, "#201000"]}]},
-{"id": "BG_B_329", "jp": "B級ロボット大作戦", "en": "B-GRADE ROBOT GREAT BATTLE", "clear": [[171, 143, 106, 17, "paint", "#f8d018"], [171, 143, 106, 17, "paint", "#181008"]], "text": [{"box": [160, 143, 128, 17], "font": "impact", "size": 14, "min": 10, "squeeze": 0.7, "slant": 14, "fill": "#f8e020", "stroke": [1, "#201000"]}]},
-{"id": "BG_B_332", "jp": "B級ロボット大作戦", "en": "B-GRADE ROBOT GREAT BATTLE", "clear": [[84, 26, 147, 21, "#e8e8e8"]], "text": [{"box": [85, 26, 145, 21], "font": "impact", "size": 18, "min": 12, "squeeze": 0.7, "fill": "#e87810", "stroke": [1, "#703000"]}]},
-{"id": "BG_B_333", "jp": "B級ロボット大作戦", "en": "B-GRADE ROBOT GREAT BATTLE", "clear": [[91, 20, 151, 21, "paint", "#ffd000"], [91, 20, 151, 21, "paint", "#282000"]], "text": [{"box": [86, 20, 162, 20], "font": "impact", "size": 18, "min": 12, "squeeze": 0.7, "slant": 14, "fill": "#f8d820", "stroke": [1, "#000000"]}]},
-{"id": "BG_B_340", "jp": "荒野の|ワイルドジョン", "en": "WILD JOHN|OF THE WASTELAND|WILD JOHN|OF THE WASTELAND", "clear": [[18, 17, 170, 73, "paint", "#ffffff"], [18, 17, 170, 73, "paint", "#ffd060"], [18, 17, 170, 73, "paint", "#782808"]], "text": [{"box": [18, 18, 170, 44], "font": "impact", "size": 40, "squeeze": 0.6, "track": 1, "fill": "#ffffff", "stroke": [4, "#ffffff"]}, {"box": [18, 60, 170, 30], "font": "impact", "size": 24, "squeeze": 0.6, "fill": "#ffffff", "stroke": [4, "#ffffff"]}, {"box": [20, 20, 166, 40], "font": "impact", "size": 40, "squeeze": 0.6, "track": 1, "fill": "#f8c868", "stroke": [2, "#782808"]}, {"box": [20, 62, 166, 26], "font": "impact", "size": 24, "squeeze": 0.6, "fill": "#f8c868", "stroke": [2, "#782808"]}]},
-{"id": "BG_B_342", "jp": "荒野の|ワイルドジョン", "en": "WILD JOHN|OF THE WASTELAND|WILD JOHN|OF THE WASTELAND", "clear": [[104, 22, 56, 61, "from", "BG_B_342", 34, 22], [160, 22, 56, 61, "from", "BG_B_342", 232, 22], [24, 22, 274, 116, "paint", "#ffffff"],[24, 22, 274, 116, "paint", "#ffd890"], [24, 22, 274, 116, "paint", "#782808"]], "text": [{"box": [28, 26, 266, 72], "font": "impact", "size": 70, "squeeze": 0.6, "track": 2, "fill": "#ffffff", "stroke": [6, "#ffffff"]}, {"box": [28, 94, 266, 44], "font": "impact", "size": 40, "squeeze": 0.6, "fill": "#ffffff", "stroke": [6, "#ffffff"]}, {"box": [31, 29, 260, 66], "font": "impact", "size": 70, "squeeze": 0.6, "track": 2, "fill": "#e8c078", "stroke": [3, "#782818"]}, {"box": [31, 97, 260, 38], "font": "impact", "size": 40, "squeeze": 0.6, "fill": "#e8c078", "stroke": [3, "#782818"]}]},
-{"id": "BG_B_345", "jp": "マシンのエンジェル|クィーン|フェアリー", "en": "ANGEL OF THE MACHINES|QUEEN|FAIRY", "clear": [[16, 121, 112, 14, "#f6ee29"], [16, 135, 108, 35, "#f6f6f6"], [16, 170, 96, 45, "#f6f6f6"], [16, 215, 112, 11, "#f6ee29"], [96, 181, 58, 36, "flat", "#ff70a0"], [114, 135, 34, 11, "#f6f6f6"], [126, 121, 30, 20, "flat", "#1050e8"], [126, 121, 30, 20, "flat", "#20f860"], [126, 121, 30, 20, "flat", "#c030f8"]], "text": [{"box": [16, 122, 152, 18], "font": "impact", "size": 16, "min": 11, "squeeze": 0.7, "fill": ["#c828f8", "#2038e8"], "stroke": [1, "#ffffff"]}, {"box": [32, 143, 76, 36], "font": "comic", "size": 40, "squeeze": 0.6, "turn": 5, "fill": "#ffb8d0", "stroke": [2, "#f82870"]}, {"box": [20, 180, 98, 40], "font": "comic", "size": 46, "squeeze": 0.6, "turn": 6, "track": 2, "fill": "#ffb8d0", "stroke": [2, "#f82870"]}]},
-{"id": "BG_B_347", "jp": "マシンのエンジェル|クィーン|フェアリー", "en": "ANGEL OF THE MACHINES|QUEEN|FAIRY", "clear": [[58, 20, 188, 31, "paint", "#f0e820"], [58, 20, 188, 31, "paint", "#20e020"], [58, 20, 188, 31, "paint", "#a82870"], [68, 56, 130, 102, "paint", "#f05088"], [68, 56, 130, 102, "paint", "#e8c0d0"], [198, 100, 40, 56, "paint", "#f05088"], [68, 56, 122, 102, "paint", "#1048c0"], [96, 47, 70, 12, "paint", "#f0f0f0"], [60, 140, 28, 20, "paint", "#f0f0f0"], [186, 56, 22, 46, "paint", "#082890"], [204, 112, 38, 42, "paint", "#082890"], [60, 140, 24, 20, "paint", "#082890"], [198, 108, 38, 20, "flat", "#1840c0"], [198, 108, 38, 20, "flat", "#e83878"], [180, 56, 18, 48, "from", "BG_B_347", 110, 170], [198, 56, 8, 30, "from", "BG_B_347", 130, 170], [188, 126, 48, 32, "from", "BG_B_347", 196, 160]], "text": [{"box": [60, 22, 182, 28], "font": "impact", "size": 24, "min": 14, "squeeze": 0.7, "fill": ["#f8f020", "#20d820"], "stroke": [2, "#1038a0"], "shadow": [3, 3, "#a82870"]}, {"box": [84, 56, 100, 48], "font": "comic", "size": 54, "squeeze": 0.6, "turn": 5, "fill": ["#f8d0d8", "#f07098"], "stroke": [3, "#1850c0"], "shadow": [3, 3, "#a82870"]}, {"box": [70, 102, 130, 54], "font": "comic", "size": 60, "squeeze": 0.6, "turn": 6, "track": 3, "fill": ["#f880a0", "#e82868"], "stroke": [3, "#1850c0"], "shadow": [3, 3, "#a82870"]}]},
-{"id": "BG_B_090", "jp": "ディスク|に交換して下さい|ディスクが違います|ディスク1|をセットして下さい", "en": "to Disc|to continue.|Wrong disc. Insert|Disc 1|to continue.", "clear": [[167, 73, 50, 16], [170, 94, 94, 16], [159, 115, 113, 15], [181, 137, 64, 16], [158, 159, 113, 15]], "text": [{"box": [167, 73, 50, 16], "font": "narrow", "weight": 600, "size": 16, "min": 12}, {"box": [170, 94, 94, 16], "font": "narrow", "weight": 600, "size": 14, "min": 11}, {"box": [159, 115, 113, 15], "font": "narrow", "weight": 600, "size": 14, "min": 11}, {"box": [182, 137, 62, 16], "font": "narrow", "weight": 600, "size": 14, "min": 11, "fill": "#000000"}, {"box": [158, 159, 113, 15], "font": "narrow", "weight": 600, "size": 14, "min": 11}]},
-{"id": "BG_B_091", "jp": "ディスク|に交換して下さい|ディスクが違います|ディスク2|をセットして下さい", "en": "to Disc|to continue.|Wrong disc. Insert|Disc 2|to continue.", "clear": [[167, 73, 50, 16], [170, 94, 94, 16], [159, 115, 113, 15], [181, 137, 64, 16], [158, 159, 113, 15]], "text": [{"box": [167, 73, 50, 16], "font": "narrow", "weight": 600, "size": 16, "min": 12}, {"box": [170, 94, 94, 16], "font": "narrow", "weight": 600, "size": 14, "min": 11}, {"box": [159, 115, 113, 15], "font": "narrow", "weight": 600, "size": 14, "min": 11}, {"box": [182, 137, 62, 16], "font": "narrow", "weight": 600, "size": 14, "min": 11, "fill": "#000000"}, {"box": [158, 159, 113, 15], "font": "narrow", "weight": 600, "size": 14, "min": 11}]},
-{"id": "BG_B_092", "jp": "ディスク|に交換して下さい|ディスクが違います|ディスク3|をセットして下さい", "en": "to Disc|to continue.|Wrong disc. Insert|Disc 3|to continue.", "clear": [[167, 73, 50, 16], [170, 94, 94, 16], [159, 115, 113, 15], [181, 137, 64, 16], [158, 159, 113, 15]], "text": [{"box": [167, 73, 50, 16], "font": "narrow", "weight": 600, "size": 16, "min": 12}, {"box": [170, 94, 94, 16], "font": "narrow", "weight": 600, "size": 14, "min": 11}, {"box": [159, 115, 113, 15], "font": "narrow", "weight": 600, "size": 14, "min": 11}, {"box": [182, 137, 62, 16], "font": "narrow", "weight": 600, "size": 14, "min": 11, "fill": "#000000"}, {"box": [158, 159, 113, 15], "font": "narrow", "weight": 600, "size": 14, "min": 11}]},
-{"id": "BG_B_093", "jp": "ディスク|に交換して下さい|ディスクが違います|ディスク4|をセットして下さい", "en": "to Disc|to continue.|Wrong disc. Insert|Disc 4|to continue.", "clear": [[167, 73, 50, 16], [170, 94, 94, 16], [159, 115, 113, 15], [181, 137, 64, 16], [158, 159, 113, 15]], "text": [{"box": [167, 73, 50, 16], "font": "narrow", "weight": 600, "size": 16, "min": 12}, {"box": [170, 94, 94, 16], "font": "narrow", "weight": 600, "size": 14, "min": 11}, {"box": [159, 115, 113, 15], "font": "narrow", "weight": 600, "size": 14, "min": 11}, {"box": [182, 137, 62, 16], "font": "narrow", "weight": 600, "size": 14, "min": 11, "fill": "#000000"}, {"box": [158, 159, 113, 15], "font": "narrow", "weight": 600, "size": 14, "min": 11}]},
-{"id": "BG_B_600", "jp": "おたのしみに！|DISCが|ちがいます|DISC に|入れ替えて|ください", "en": "Don't miss it!|Wrong|DISC|Insert DISC|to continue,|please.", "clear": [[0, 159, 134, 20], [1, 181, 116, 16], [1, 201, 116, 16], [129, 181, 116, 16], [129, 201, 116, 16], [129, 221, 116, 16]], "text": [{"box": [2, 159, 130, 20], "font": "narrow", "weight": 600, "size": 19, "min": 14}, {"box": [2, 181, 114, 16], "font": "narrow", "weight": 600, "size": 16, "min": 12, "fill": "#000000"}, {"box": [2, 201, 114, 16], "font": "narrow", "weight": 600, "size": 16, "min": 12, "fill": "#000000"}, {"box": [131, 181, 62, 16], "font": "narrow", "weight": 600, "size": 15, "min": 11, "squeeze": 0.8, "align": "r", "fill": "#000000"}, {"box": [129, 201, 116, 16], "font": "narrow", "weight": 600, "size": 16, "min": 12, "fill": "#000000"}, {"box": [129, 221, 116, 16], "font": "narrow", "weight": 600, "size": 16, "min": 12, "fill": "#000000"}]}
-]}
+{
+ "entries": [
+  {
+   "id": "BG_B_017",
+   "jp": "ゲッP-X",
+   "en": "GEPPY-|X",
+   "clear": [
+    [
+     0,
+     0,
+     150,
+     70
+    ]
+   ],
+   "text": [
+    {
+     "box": [
+      7,
+      19,
+      96,
+      44
+     ],
+     "font": "impact",
+     "size": 70,
+     "squeeze": 0.55,
+     "track": 0.5,
+     "slant": 10,
+     "fill": [
+      "#48b0ff",
+      "#001080"
+     ],
+     "stroke": [
+      1,
+      "#301008"
+     ],
+     "shadow": [
+      -5,
+      5,
+      "#ff7810"
+     ]
+    },
+    {
+     "box": [
+      101,
+      13,
+      47,
+      50
+     ],
+     "font": "serif",
+     "weight": 700,
+     "size": 90,
+     "squeeze": 0.6,
+     "fill": "#f81830",
+     "stroke": [
+      1,
+      "#301008"
+     ],
+     "shadow": [
+      -5,
+      5,
+      "#ff7810"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BG_B_019",
+   "jp": "ゲッP-X",
+   "en": "GEPPY-|X",
+   "clear": [
+    [
+     0,
+     0,
+     186,
+     80
+    ]
+   ],
+   "text": [
+    {
+     "box": [
+      7,
+      12,
+      121,
+      59
+     ],
+     "font": "impact",
+     "size": 90,
+     "squeeze": 0.55,
+     "track": 0.5,
+     "slant": 10,
+     "fill": [
+      "#48b0ff",
+      "#001080"
+     ],
+     "stroke": [
+      1,
+      "#301008"
+     ],
+     "shadow": [
+      -6,
+      6,
+      "#ff7810"
+     ]
+    },
+    {
+     "box": [
+      125,
+      3,
+      59,
+      68
+     ],
+     "font": "serif",
+     "weight": 700,
+     "size": 110,
+     "squeeze": 0.6,
+     "fill": "#f81830",
+     "stroke": [
+      1,
+      "#301008"
+     ],
+     "shadow": [
+      -6,
+      6,
+      "#ff7810"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BG_B_027",
+   "jp": "ゲッP-X",
+   "en": "GEPPY-|X",
+   "clear": [
+    [
+     0,
+     0,
+     160,
+     74
+    ]
+   ],
+   "text": [
+    {
+     "box": [
+      7,
+      20,
+      104,
+      47
+     ],
+     "font": "impact",
+     "size": 70,
+     "squeeze": 0.55,
+     "track": 0.5,
+     "slant": 10,
+     "fill": [
+      "#48b0ff",
+      "#001080"
+     ],
+     "stroke": [
+      1,
+      "#301008"
+     ],
+     "shadow": [
+      -5,
+      5,
+      "#ff7810"
+     ]
+    },
+    {
+     "box": [
+      109,
+      13,
+      50,
+      54
+     ],
+     "font": "serif",
+     "weight": 700,
+     "size": 90,
+     "squeeze": 0.6,
+     "fill": "#f81830",
+     "stroke": [
+      1,
+      "#301008"
+     ],
+     "shadow": [
+      -5,
+      5,
+      "#ff7810"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BG_B_028",
+   "jp": "ゲッP-X",
+   "en": "GEPPY-|X",
+   "clear": [
+    [
+     0,
+     0,
+     182,
+     72
+    ]
+   ],
+   "text": [
+    {
+     "box": [
+      8,
+      8,
+      118,
+      57
+     ],
+     "font": "impact",
+     "size": 90,
+     "squeeze": 0.55,
+     "track": 0.5,
+     "slant": 10,
+     "fill": [
+      "#48b0ff",
+      "#001080"
+     ],
+     "stroke": [
+      1,
+      "#301008"
+     ],
+     "shadow": [
+      -6,
+      6,
+      "#ff7810"
+     ]
+    },
+    {
+     "box": [
+      123,
+      0,
+      57,
+      65
+     ],
+     "font": "serif",
+     "weight": 700,
+     "size": 110,
+     "squeeze": 0.6,
+     "fill": "#f81830",
+     "stroke": [
+      1,
+      "#301008"
+     ],
+     "shadow": [
+      -6,
+      6,
+      "#ff7810"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BG_B_037",
+   "jp": "ゲッP-X",
+   "en": "GEPPY-|X",
+   "clear": [
+    [
+     0,
+     0,
+     162,
+     74
+    ]
+   ],
+   "text": [
+    {
+     "box": [
+      8,
+      21,
+      105,
+      47
+     ],
+     "font": "impact",
+     "size": 70,
+     "squeeze": 0.55,
+     "track": 0.5,
+     "slant": 10,
+     "fill": [
+      "#48b0ff",
+      "#001080"
+     ],
+     "stroke": [
+      1,
+      "#301008"
+     ],
+     "shadow": [
+      -5,
+      5,
+      "#ff7810"
+     ]
+    },
+    {
+     "box": [
+      110,
+      14,
+      51,
+      54
+     ],
+     "font": "serif",
+     "weight": 700,
+     "size": 90,
+     "squeeze": 0.6,
+     "fill": "#f81830",
+     "stroke": [
+      1,
+      "#301008"
+     ],
+     "shadow": [
+      -5,
+      5,
+      "#ff7810"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BG_B_038",
+   "jp": "ゲッP-X",
+   "en": "GEPPY-|X",
+   "clear": [
+    [
+     0,
+     0,
+     180,
+     72
+    ]
+   ],
+   "text": [
+    {
+     "box": [
+      7,
+      8,
+      118,
+      57
+     ],
+     "font": "impact",
+     "size": 90,
+     "squeeze": 0.55,
+     "track": 0.5,
+     "slant": 10,
+     "fill": [
+      "#48b0ff",
+      "#001080"
+     ],
+     "stroke": [
+      1,
+      "#301008"
+     ],
+     "shadow": [
+      -6,
+      6,
+      "#ff7810"
+     ]
+    },
+    {
+     "box": [
+      122,
+      0,
+      57,
+      65
+     ],
+     "font": "serif",
+     "weight": 700,
+     "size": 110,
+     "squeeze": 0.6,
+     "fill": "#f81830",
+     "stroke": [
+      1,
+      "#301008"
+     ],
+     "shadow": [
+      -6,
+      6,
+      "#ff7810"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BG_B_043",
+   "jp": "ゲッP-X",
+   "en": "GEPPY-|X",
+   "clear": [
+    [
+     154,
+     164,
+     164,
+     68,
+     "paint",
+     "#4080c8"
+    ],
+    [
+     154,
+     164,
+     164,
+     68,
+     "paint",
+     "#2848a0"
+    ],
+    [
+     154,
+     164,
+     164,
+     68,
+     "paint",
+     "#d87838"
+    ],
+    [
+     154,
+     164,
+     164,
+     68,
+     "paint",
+     "#c83050"
+    ]
+   ],
+   "text": [
+    {
+     "box": [
+      162,
+      176,
+      104,
+      47
+     ],
+     "font": "impact",
+     "size": 70,
+     "squeeze": 0.55,
+     "track": 0.5,
+     "slant": 10,
+     "fill": [
+      "#48b0ff",
+      "#001080"
+     ],
+     "stroke": [
+      1,
+      "#301008"
+     ],
+     "shadow": [
+      -5,
+      5,
+      "#ff7810"
+     ]
+    },
+    {
+     "box": [
+      263,
+      169,
+      50,
+      54
+     ],
+     "font": "serif",
+     "weight": 700,
+     "size": 90,
+     "squeeze": 0.6,
+     "fill": "#d83048",
+     "stroke": [
+      1,
+      "#301008"
+     ],
+     "shadow": [
+      -5,
+      5,
+      "#ff7810"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BG_B_045",
+   "jp": "ゲッP-X",
+   "en": "GEPPY-|X",
+   "clear": [
+    [
+     0,
+     0,
+     158,
+     59
+    ]
+   ],
+   "text": [
+    {
+     "box": [
+      5,
+      7,
+      105,
+      47
+     ],
+     "font": "impact",
+     "size": 70,
+     "squeeze": 0.55,
+     "track": 0.5,
+     "slant": 10,
+     "fill": [
+      "#48b0ff",
+      "#001080"
+     ],
+     "stroke": [
+      1,
+      "#301008"
+     ],
+     "shadow": [
+      -5,
+      5,
+      "#ff7810"
+     ]
+    },
+    {
+     "box": [
+      107,
+      0,
+      51,
+      54
+     ],
+     "font": "serif",
+     "weight": 700,
+     "size": 90,
+     "squeeze": 0.6,
+     "fill": "#f81830",
+     "stroke": [
+      1,
+      "#301008"
+     ],
+     "shadow": [
+      -5,
+      5,
+      "#ff7810"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BG_B_046",
+   "jp": "ゲッP-X",
+   "en": "GEPPY-|X",
+   "clear": [
+    [
+     0,
+     0,
+     144,
+     60
+    ]
+   ],
+   "text": [
+    {
+     "box": [
+      6,
+      8,
+      93,
+      45
+     ],
+     "font": "impact",
+     "size": 70,
+     "squeeze": 0.55,
+     "track": 0.5,
+     "slant": 10,
+     "fill": [
+      "#48b0ff",
+      "#001080"
+     ],
+     "stroke": [
+      1,
+      "#301008"
+     ],
+     "shadow": [
+      -5,
+      5,
+      "#ff7810"
+     ]
+    },
+    {
+     "box": [
+      97,
+      1,
+      45,
+      52
+     ],
+     "font": "serif",
+     "weight": 700,
+     "size": 90,
+     "squeeze": 0.6,
+     "fill": "#f81830",
+     "stroke": [
+      1,
+      "#301008"
+     ],
+     "shadow": [
+      -5,
+      5,
+      "#ff7810"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BG_B_055",
+   "jp": "ゲッP-X",
+   "en": "GEPPY-|X",
+   "clear": [
+    [
+     0,
+     0,
+     186,
+     69
+    ]
+   ],
+   "text": [
+    {
+     "box": [
+      6,
+      8,
+      123,
+      55
+     ],
+     "font": "impact",
+     "size": 90,
+     "squeeze": 0.55,
+     "track": 0.5,
+     "slant": 10,
+     "fill": [
+      "#48b0ff",
+      "#001080"
+     ],
+     "stroke": [
+      1,
+      "#301008"
+     ],
+     "shadow": [
+      -6,
+      6,
+      "#ff7810"
+     ]
+    },
+    {
+     "box": [
+      126,
+      0,
+      59,
+      63
+     ],
+     "font": "serif",
+     "weight": 700,
+     "size": 110,
+     "squeeze": 0.6,
+     "fill": "#f81830",
+     "stroke": [
+      1,
+      "#301008"
+     ],
+     "shadow": [
+      -6,
+      6,
+      "#ff7810"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BG_B_056",
+   "jp": "ゲッP-X",
+   "en": "GEPPY-|X",
+   "clear": [
+    [
+     0,
+     0,
+     180,
+     68
+    ]
+   ],
+   "text": [
+    {
+     "box": [
+      8,
+      10,
+      117,
+      51
+     ],
+     "font": "impact",
+     "size": 80,
+     "squeeze": 0.55,
+     "track": 0.5,
+     "slant": 10,
+     "fill": [
+      "#48b0ff",
+      "#001080"
+     ],
+     "stroke": [
+      1,
+      "#301008"
+     ],
+     "shadow": [
+      -5,
+      5,
+      "#ff7810"
+     ]
+    },
+    {
+     "box": [
+      122,
+      2,
+      56,
+      59
+     ],
+     "font": "serif",
+     "weight": 700,
+     "size": 100,
+     "squeeze": 0.6,
+     "fill": "#f81830",
+     "stroke": [
+      1,
+      "#301008"
+     ],
+     "shadow": [
+      -5,
+      5,
+      "#ff7810"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "EYE_K_005",
+   "jp": "'70年代風ロボットアニメ|ゲッP-X",
+   "en": "'70s-Style Robot Anime|GEPPY-|X",
+   "clear": [
+    [
+     0,
+     0,
+     160,
+     82
+    ]
+   ],
+   "text": [
+    {
+     "box": [
+      0,
+      0,
+      160,
+      14
+     ],
+     "font": "narrow",
+     "weight": 600,
+     "size": 15,
+     "min": 11,
+     "squeeze": 0.8,
+     "fill": "#30b0e0"
+    },
+    {
+     "box": [
+      5,
+      24,
+      106,
+      52
+     ],
+     "font": "impact",
+     "size": 80,
+     "squeeze": 0.55,
+     "track": 0.5,
+     "slant": 10,
+     "fill": [
+      "#48b0ff",
+      "#001080"
+     ],
+     "stroke": [
+      1,
+      "#301008"
+     ],
+     "shadow": [
+      -5,
+      5,
+      "#ff7810"
+     ]
+    },
+    {
+     "box": [
+      108,
+      16,
+      51,
+      60
+     ],
+     "font": "serif",
+     "weight": 700,
+     "size": 100,
+     "squeeze": 0.6,
+     "fill": "#f81830",
+     "stroke": [
+      1,
+      "#301008"
+     ],
+     "shadow": [
+      -5,
+      5,
+      "#ff7810"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BG_B_352",
+   "jp": "げっぴーえっくす (ruby)|ゲッP-X",
+   "en": "GEPPY-|X",
+   "clear": [
+    [
+     0,
+     0,
+     176,
+     76
+    ]
+   ],
+   "text": [
+    {
+     "box": [
+      5,
+      20,
+      116,
+      51
+     ],
+     "font": "impact",
+     "size": 80,
+     "squeeze": 0.55,
+     "track": 0.5,
+     "slant": 10,
+     "fill": [
+      "#48b0ff",
+      "#001080"
+     ],
+     "stroke": [
+      1,
+      "#301008"
+     ],
+     "shadow": [
+      -5,
+      5,
+      "#ff7810"
+     ]
+    },
+    {
+     "box": [
+      119,
+      13,
+      56,
+      58
+     ],
+     "font": "serif",
+     "weight": 700,
+     "size": 100,
+     "squeeze": 0.6,
+     "fill": "#f81830",
+     "stroke": [
+      1,
+      "#301008"
+     ],
+     "shadow": [
+      -5,
+      5,
+      "#ff7810"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BG_B_355",
+   "jp": "げっぴーえっくす (ruby)|ゲッP-X",
+   "en": "GEPPY-|X",
+   "clear": [
+    [
+     0,
+     0,
+     128,
+     58
+    ]
+   ],
+   "text": [
+    {
+     "box": [
+      4,
+      16,
+      85,
+      37
+     ],
+     "font": "impact",
+     "size": 60,
+     "squeeze": 0.55,
+     "track": 0.5,
+     "slant": 10,
+     "fill": [
+      "#48b0ff",
+      "#001080"
+     ],
+     "stroke": [
+      1,
+      "#301008"
+     ],
+     "shadow": [
+      -4,
+      4,
+      "#ff7810"
+     ]
+    },
+    {
+     "box": [
+      87,
+      11,
+      41,
+      42
+     ],
+     "font": "serif",
+     "weight": 700,
+     "size": 70,
+     "squeeze": 0.6,
+     "fill": "#f81830",
+     "stroke": [
+      1,
+      "#301008"
+     ],
+     "shadow": [
+      -4,
+      4,
+      "#ff7810"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BG_B_358",
+   "jp": "げっぴーえっくす (ruby)|ゲッP-X",
+   "en": "GEPPY-|X",
+   "clear": [
+    [
+     0,
+     0,
+     160,
+     80
+    ]
+   ],
+   "text": [
+    {
+     "box": [
+      5,
+      21,
+      106,
+      52
+     ],
+     "font": "impact",
+     "size": 80,
+     "squeeze": 0.55,
+     "track": 0.5,
+     "slant": 10,
+     "fill": [
+      "#2870e0",
+      "#001070"
+     ],
+     "stroke": [
+      1,
+      "#301008"
+     ],
+     "shadow": [
+      -5,
+      5,
+      "#ff7810"
+     ]
+    },
+    {
+     "box": [
+      108,
+      14,
+      51,
+      59
+     ],
+     "font": "serif",
+     "weight": 700,
+     "size": 100,
+     "squeeze": 0.6,
+     "fill": "#f81830",
+     "stroke": [
+      1,
+      "#301008"
+     ],
+     "shadow": [
+      -5,
+      5,
+      "#ff7810"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BG_B_065",
+   "jp": "ゲッP-XX",
+   "en": "GEPPY-|X|X",
+   "clear": [
+    [
+     0,
+     0,
+     128,
+     68
+    ]
+   ],
+   "text": [
+    {
+     "box": [
+      2,
+      16,
+      69,
+      39
+     ],
+     "font": "impact",
+     "size": 60,
+     "squeeze": 0.55,
+     "track": 0.5,
+     "slant": 10,
+     "fill": [
+      "#38a0f8",
+      "#001890"
+     ],
+     "stroke": [
+      1,
+      "#302828"
+     ]
+    },
+    {
+     "box": [
+      71,
+      1,
+      31,
+      52
+     ],
+     "font": "comic",
+     "size": 90,
+     "squeeze": 0.55,
+     "slant": 10,
+     "fill": "#f80828",
+     "stroke": [
+      1,
+      "#302828"
+     ]
+    },
+    {
+     "box": [
+      95,
+      14,
+      31,
+      52
+     ],
+     "font": "comic",
+     "size": 90,
+     "squeeze": 0.55,
+     "slant": 10,
+     "fill": "#f80828",
+     "stroke": [
+      1,
+      "#302828"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BG_B_066",
+   "jp": "ゲッP-XX",
+   "en": "GEPPY-|X|X",
+   "clear": [
+    [
+     0,
+     0,
+     184,
+     100
+    ]
+   ],
+   "text": [
+    {
+     "box": [
+      4,
+      24,
+      100,
+      54
+     ],
+     "font": "impact",
+     "size": 90,
+     "squeeze": 0.55,
+     "track": 0.5,
+     "slant": 10,
+     "fill": [
+      "#38a0f8",
+      "#001890"
+     ],
+     "stroke": [
+      1,
+      "#484038"
+     ]
+    },
+    {
+     "box": [
+      103,
+      3,
+      45,
+      74
+     ],
+     "font": "comic",
+     "size": 130,
+     "squeeze": 0.55,
+     "slant": 10,
+     "fill": "#f80828",
+     "stroke": [
+      1,
+      "#484038"
+     ]
+    },
+    {
+     "box": [
+      137,
+      22,
+      45,
+      74
+     ],
+     "font": "comic",
+     "size": 130,
+     "squeeze": 0.55,
+     "slant": 10,
+     "fill": "#f80828",
+     "stroke": [
+      1,
+      "#484038"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BG_B_075",
+   "jp": "ゲッP-XX",
+   "en": "GEPPY-|X|X",
+   "clear": [
+    [
+     0,
+     0,
+     128,
+     70
+    ]
+   ],
+   "text": [
+    {
+     "box": [
+      2,
+      18,
+      69,
+      39
+     ],
+     "font": "impact",
+     "size": 60,
+     "squeeze": 0.55,
+     "track": 0.5,
+     "slant": 10,
+     "fill": [
+      "#38a0f8",
+      "#001890"
+     ],
+     "stroke": [
+      1,
+      "#100818"
+     ]
+    },
+    {
+     "box": [
+      71,
+      3,
+      31,
+      52
+     ],
+     "font": "comic",
+     "size": 90,
+     "squeeze": 0.55,
+     "slant": 10,
+     "fill": "#f80828",
+     "stroke": [
+      1,
+      "#100818"
+     ]
+    },
+    {
+     "box": [
+      95,
+      16,
+      31,
+      52
+     ],
+     "font": "comic",
+     "size": 90,
+     "squeeze": 0.55,
+     "slant": 10,
+     "fill": "#f80828",
+     "stroke": [
+      1,
+      "#100818"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BG_B_076",
+   "jp": "ゲッP-XX",
+   "en": "GEPPY-|X|X|GEPPY-|X|X",
+   "clear": [
+    [
+     0,
+     0,
+     196,
+     108
+    ]
+   ],
+   "text": [
+    {
+     "box": [
+      0,
+      24,
+      110,
+      60
+     ],
+     "font": "impact",
+     "size": 90,
+     "squeeze": 0.55,
+     "track": 0.5,
+     "slant": 10,
+     "fill": "#285090",
+     "stroke": [
+      4,
+      "#183060"
+     ]
+    },
+    {
+     "box": [
+      108,
+      1,
+      50,
+      86
+     ],
+     "font": "comic",
+     "size": 140,
+     "squeeze": 0.55,
+     "slant": 10,
+     "fill": "#803060",
+     "stroke": [
+      4,
+      "#502858"
+     ]
+    },
+    {
+     "box": [
+      146,
+      21,
+      50,
+      86
+     ],
+     "font": "comic",
+     "size": 140,
+     "squeeze": 0.55,
+     "slant": 10,
+     "fill": "#803060",
+     "stroke": [
+      4,
+      "#502858"
+     ]
+    },
+    {
+     "box": [
+      3,
+      27,
+      104,
+      54
+     ],
+     "font": "impact",
+     "size": 90,
+     "squeeze": 0.55,
+     "track": 0.5,
+     "slant": 10,
+     "fill": [
+      "#38a0f8",
+      "#001890"
+     ],
+     "stroke": [
+      1,
+      "#5878a8"
+     ]
+    },
+    {
+     "box": [
+      111,
+      4,
+      44,
+      80
+     ],
+     "font": "comic",
+     "size": 140,
+     "squeeze": 0.55,
+     "slant": 10,
+     "fill": "#f80828",
+     "stroke": [
+      1,
+      "#a02040"
+     ]
+    },
+    {
+     "box": [
+      149,
+      24,
+      44,
+      80
+     ],
+     "font": "comic",
+     "size": 140,
+     "squeeze": 0.55,
+     "slant": 10,
+     "fill": "#f80828",
+     "stroke": [
+      1,
+      "#a02040"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BG_B_085",
+   "jp": "ゲッP-XX",
+   "en": "GEPPY-|X|X",
+   "clear": [
+    [
+     0,
+     0,
+     176,
+     84
+    ]
+   ],
+   "text": [
+    {
+     "box": [
+      1,
+      20,
+      99,
+      48
+     ],
+     "font": "impact",
+     "size": 80,
+     "squeeze": 0.55,
+     "track": 0.5,
+     "slant": 10,
+     "fill": [
+      "#38a0f8",
+      "#001890"
+     ],
+     "stroke": [
+      1,
+      "#403030"
+     ]
+    },
+    {
+     "box": [
+      100,
+      0,
+      42,
+      67
+     ],
+     "font": "comic",
+     "size": 120,
+     "squeeze": 0.55,
+     "slant": 10,
+     "fill": "#f80828",
+     "stroke": [
+      1,
+      "#403030"
+     ]
+    },
+    {
+     "box": [
+      133,
+      17,
+      42,
+      67
+     ],
+     "font": "comic",
+     "size": 120,
+     "squeeze": 0.55,
+     "slant": 10,
+     "fill": "#f80828",
+     "stroke": [
+      1,
+      "#403030"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BG_B_086",
+   "jp": "ゲッP-XX",
+   "en": "GEPPY-|X|X|GEPPY-|X|X",
+   "clear": [
+    [
+     0,
+     0,
+     176,
+     96
+    ]
+   ],
+   "text": [
+    {
+     "box": [
+      1,
+      20,
+      99,
+      54
+     ],
+     "font": "impact",
+     "size": 80,
+     "squeeze": 0.55,
+     "track": 0.5,
+     "slant": 10,
+     "fill": "#585858",
+     "stroke": [
+      3,
+      "#383838"
+     ]
+    },
+    {
+     "box": [
+      97,
+      1,
+      43,
+      76
+     ],
+     "font": "comic",
+     "size": 130,
+     "squeeze": 0.55,
+     "slant": 10,
+     "fill": "#383898",
+     "stroke": [
+      3,
+      "#282870"
+     ]
+    },
+    {
+     "box": [
+      132,
+      19,
+      43,
+      76
+     ],
+     "font": "comic",
+     "size": 130,
+     "squeeze": 0.55,
+     "slant": 10,
+     "fill": "#383898",
+     "stroke": [
+      3,
+      "#282870"
+     ]
+    },
+    {
+     "box": [
+      3,
+      22,
+      95,
+      50
+     ],
+     "font": "impact",
+     "size": 80,
+     "squeeze": 0.55,
+     "track": 0.5,
+     "slant": 10,
+     "fill": [
+      "#38a0f8",
+      "#001890"
+     ],
+     "stroke": [
+      1,
+      "#606060"
+     ]
+    },
+    {
+     "box": [
+      99,
+      3,
+      39,
+      72
+     ],
+     "font": "comic",
+     "size": 130,
+     "squeeze": 0.55,
+     "slant": 10,
+     "fill": "#f80828",
+     "stroke": [
+      1,
+      "#502060"
+     ]
+    },
+    {
+     "box": [
+      134,
+      21,
+      39,
+      72
+     ],
+     "font": "comic",
+     "size": 130,
+     "squeeze": 0.55,
+     "slant": 10,
+     "fill": "#f80828",
+     "stroke": [
+      1,
+      "#502060"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BG_B_350",
+   "jp": "©アローマ",
+   "en": "(C) Aroma",
+   "clear": [
+    [
+     247,
+     195,
+     52,
+     15,
+     "paint",
+     "#000000"
+    ]
+   ],
+   "text": [
+    {
+     "box": [
+      247,
+      196,
+      52,
+      12
+     ],
+     "font": "narrow",
+     "weight": 600,
+     "size": 11,
+     "min": 9,
+     "fill": "#282820"
+    }
+   ]
+  },
+  {
+   "id": "BG_B_353",
+   "jp": "©アローマ",
+   "en": "(C) Aroma",
+   "clear": [
+    [
+     57,
+     200,
+     46,
+     14,
+     "paint",
+     "#000000"
+    ]
+   ],
+   "text": [
+    {
+     "box": [
+      57,
+      201,
+      46,
+      12
+     ],
+     "font": "narrow",
+     "weight": 600,
+     "size": 11,
+     "min": 9,
+     "fill": "#082028"
+    }
+   ]
+  },
+  {
+   "id": "BG_B_356",
+   "jp": "©アローマ",
+   "en": "(C) Aroma",
+   "clear": [
+    [
+     129,
+     167,
+     47,
+     14,
+     "paint",
+     "#000000"
+    ]
+   ],
+   "text": [
+    {
+     "box": [
+      129,
+      168,
+      47,
+      12
+     ],
+     "font": "narrow",
+     "weight": 600,
+     "size": 11,
+     "min": 9,
+     "fill": "#283028"
+    }
+   ]
+  },
+  {
+   "id": "BG_B_308",
+   "jp": "合体ロボット|アトランジャー",
+   "en": "COMBINING ROBOT|ATLANGER",
+   "clear": [
+    [
+     28,
+     139,
+     126,
+     44
+    ]
+   ],
+   "text": [
+    {
+     "box": [
+      44,
+      141,
+      108,
+      16
+     ],
+     "font": "impact",
+     "size": 15,
+     "squeeze": 0.7,
+     "fill": "#208848",
+     "stroke": [
+      1,
+      "#e8f8e8"
+     ],
+     "shadow": [
+      2,
+      2,
+      "#3888c8"
+     ]
+    },
+    {
+     "box": [
+      28,
+      157,
+      124,
+      25
+     ],
+     "font": "impact",
+     "size": 32,
+     "squeeze": 0.6,
+     "track": 1,
+     "slant": 14,
+     "fill": [
+      "#e82808",
+      "#f8f818"
+     ],
+     "stroke": [
+      1,
+      "#181060"
+     ],
+     "shadow": [
+      -2,
+      2,
+      "#302090"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BG_B_310",
+   "jp": "合体ロボット|アトランジャー",
+   "en": "COMBINING ROBOT|ATLANGER",
+   "clear": [
+    [
+     86,
+     22,
+     210,
+     94,
+     "#000008"
+    ],
+    [
+     80,
+     22,
+     6,
+     40,
+     "#000008"
+    ],
+    [
+     26,
+     106,
+     60,
+     10,
+     "#000008"
+    ],
+    [
+     26,
+     76,
+     60,
+     1,
+     "from",
+     "BG_B_310",
+     26,
+     60
+    ],
+    [
+     26,
+     77,
+     60,
+     1,
+     "from",
+     "BG_B_310",
+     26,
+     59
+    ],
+    [
+     26,
+     78,
+     60,
+     1,
+     "from",
+     "BG_B_310",
+     26,
+     58
+    ],
+    [
+     26,
+     79,
+     60,
+     1,
+     "from",
+     "BG_B_310",
+     26,
+     57
+    ],
+    [
+     26,
+     80,
+     60,
+     1,
+     "from",
+     "BG_B_310",
+     26,
+     56
+    ],
+    [
+     26,
+     81,
+     60,
+     1,
+     "from",
+     "BG_B_310",
+     26,
+     55
+    ],
+    [
+     26,
+     82,
+     60,
+     1,
+     "from",
+     "BG_B_310",
+     26,
+     54
+    ],
+    [
+     26,
+     83,
+     60,
+     1,
+     "from",
+     "BG_B_310",
+     26,
+     53
+    ],
+    [
+     26,
+     84,
+     60,
+     1,
+     "from",
+     "BG_B_310",
+     26,
+     52
+    ],
+    [
+     26,
+     85,
+     60,
+     1,
+     "from",
+     "BG_B_310",
+     26,
+     51
+    ],
+    [
+     26,
+     86,
+     60,
+     1,
+     "from",
+     "BG_B_310",
+     26,
+     50
+    ],
+    [
+     26,
+     87,
+     60,
+     1,
+     "from",
+     "BG_B_310",
+     26,
+     49
+    ],
+    [
+     26,
+     88,
+     60,
+     1,
+     "from",
+     "BG_B_310",
+     26,
+     48
+    ],
+    [
+     26,
+     89,
+     60,
+     1,
+     "from",
+     "BG_B_310",
+     26,
+     47
+    ],
+    [
+     26,
+     90,
+     60,
+     1,
+     "from",
+     "BG_B_310",
+     26,
+     46
+    ],
+    [
+     26,
+     91,
+     60,
+     1,
+     "from",
+     "BG_B_310",
+     26,
+     45
+    ],
+    [
+     26,
+     92,
+     60,
+     1,
+     "from",
+     "BG_B_310",
+     26,
+     44
+    ],
+    [
+     26,
+     93,
+     60,
+     1,
+     "from",
+     "BG_B_310",
+     26,
+     43
+    ],
+    [
+     26,
+     94,
+     60,
+     1,
+     "from",
+     "BG_B_310",
+     26,
+     42
+    ],
+    [
+     26,
+     95,
+     60,
+     1,
+     "from",
+     "BG_B_310",
+     26,
+     41
+    ],
+    [
+     26,
+     96,
+     60,
+     1,
+     "from",
+     "BG_B_310",
+     26,
+     40
+    ],
+    [
+     26,
+     97,
+     60,
+     1,
+     "from",
+     "BG_B_310",
+     26,
+     39
+    ],
+    [
+     26,
+     98,
+     60,
+     1,
+     "from",
+     "BG_B_310",
+     26,
+     38
+    ],
+    [
+     26,
+     99,
+     60,
+     1,
+     "from",
+     "BG_B_310",
+     26,
+     37
+    ],
+    [
+     26,
+     100,
+     60,
+     1,
+     "from",
+     "BG_B_310",
+     26,
+     36
+    ],
+    [
+     26,
+     101,
+     60,
+     1,
+     "from",
+     "BG_B_310",
+     26,
+     35
+    ],
+    [
+     26,
+     102,
+     60,
+     1,
+     "from",
+     "BG_B_310",
+     26,
+     34
+    ],
+    [
+     26,
+     103,
+     60,
+     1,
+     "from",
+     "BG_B_310",
+     26,
+     33
+    ],
+    [
+     26,
+     104,
+     60,
+     1,
+     "from",
+     "BG_B_310",
+     26,
+     32
+    ],
+    [
+     26,
+     105,
+     60,
+     1,
+     "from",
+     "BG_B_310",
+     26,
+     31
+    ],
+    [
+     26,
+     62,
+     60,
+     1,
+     "from",
+     "BG_B_310",
+     26,
+     61
+    ],
+    [
+     26,
+     63,
+     60,
+     1,
+     "from",
+     "BG_B_310",
+     26,
+     61
+    ],
+    [
+     26,
+     64,
+     60,
+     1,
+     "from",
+     "BG_B_310",
+     26,
+     61
+    ],
+    [
+     26,
+     65,
+     60,
+     1,
+     "from",
+     "BG_B_310",
+     26,
+     61
+    ],
+    [
+     26,
+     66,
+     60,
+     1,
+     "from",
+     "BG_B_310",
+     26,
+     61
+    ],
+    [
+     26,
+     67,
+     60,
+     1,
+     "from",
+     "BG_B_310",
+     26,
+     61
+    ],
+    [
+     26,
+     68,
+     60,
+     1,
+     "from",
+     "BG_B_310",
+     26,
+     61
+    ],
+    [
+     26,
+     69,
+     60,
+     1,
+     "from",
+     "BG_B_310",
+     26,
+     61
+    ],
+    [
+     26,
+     70,
+     60,
+     1,
+     "from",
+     "BG_B_310",
+     26,
+     61
+    ],
+    [
+     26,
+     71,
+     60,
+     1,
+     "from",
+     "BG_B_310",
+     26,
+     61
+    ],
+    [
+     26,
+     72,
+     60,
+     1,
+     "from",
+     "BG_B_310",
+     26,
+     61
+    ],
+    [
+     26,
+     73,
+     60,
+     1,
+     "from",
+     "BG_B_310",
+     26,
+     60
+    ],
+    [
+     26,
+     74,
+     60,
+     1,
+     "from",
+     "BG_B_310",
+     26,
+     60
+    ],
+    [
+     26,
+     75,
+     60,
+     1,
+     "from",
+     "BG_B_310",
+     26,
+     60
+    ],
+    [
+     82,
+     22,
+     4,
+     94,
+     "#000008"
+    ]
+   ],
+   "text": [
+    {
+     "box": [
+      96,
+      28,
+      192,
+      38
+     ],
+     "font": "impact",
+     "size": 32,
+     "squeeze": 0.6,
+     "fill": "#187840",
+     "stroke": [
+      2,
+      "#e8f8e8"
+     ],
+     "shadow": [
+      4,
+      4,
+      "#3078b8"
+     ]
+    },
+    {
+     "box": [
+      88,
+      65,
+      210,
+      50
+     ],
+     "font": "impact",
+     "size": 60,
+     "squeeze": 0.6,
+     "track": 3,
+     "slant": 14,
+     "fill": [
+      "#e82808",
+      "#f8f818"
+     ],
+     "stroke": [
+      2,
+      "#181060"
+     ],
+     "shadow": [
+      -4,
+      4,
+      "#302090"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BG_B_328",
+   "jp": "B級ロボット大作戦",
+   "en": "B-GRADE ROBOT GREAT BATTLE",
+   "clear": [
+    [
+     23,
+     132,
+     116,
+     18,
+     "paint",
+     "#ff9800"
+    ],
+    [
+     23,
+     132,
+     116,
+     18,
+     "paint",
+     "#201000"
+    ]
+   ],
+   "text": [
+    {
+     "box": [
+      18,
+      132,
+      128,
+      18
+     ],
+     "font": "impact",
+     "size": 15,
+     "min": 10,
+     "squeeze": 0.7,
+     "fill": "#f8a818",
+     "stroke": [
+      1,
+      "#201000"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BG_B_329",
+   "jp": "B級ロボット大作戦",
+   "en": "B-GRADE ROBOT GREAT BATTLE",
+   "clear": [
+    [
+     171,
+     143,
+     106,
+     17,
+     "paint",
+     "#f8d018"
+    ],
+    [
+     171,
+     143,
+     106,
+     17,
+     "paint",
+     "#181008"
+    ]
+   ],
+   "text": [
+    {
+     "box": [
+      160,
+      143,
+      128,
+      17
+     ],
+     "font": "impact",
+     "size": 14,
+     "min": 10,
+     "squeeze": 0.7,
+     "slant": 14,
+     "fill": "#f8e020",
+     "stroke": [
+      1,
+      "#201000"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BG_B_332",
+   "jp": "B級ロボット大作戦",
+   "en": "B-GRADE ROBOT GREAT BATTLE",
+   "clear": [
+    [
+     84,
+     26,
+     147,
+     21,
+     "#e8e8e8"
+    ]
+   ],
+   "text": [
+    {
+     "box": [
+      85,
+      26,
+      145,
+      21
+     ],
+     "font": "impact",
+     "size": 18,
+     "min": 12,
+     "squeeze": 0.7,
+     "fill": "#e87810",
+     "stroke": [
+      1,
+      "#703000"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BG_B_333",
+   "jp": "B級ロボット大作戦",
+   "en": "B-GRADE ROBOT GREAT BATTLE",
+   "clear": [
+    [
+     91,
+     20,
+     151,
+     21,
+     "paint",
+     "#ffd000"
+    ],
+    [
+     91,
+     20,
+     151,
+     21,
+     "paint",
+     "#282000"
+    ]
+   ],
+   "text": [
+    {
+     "box": [
+      86,
+      20,
+      162,
+      20
+     ],
+     "font": "impact",
+     "size": 18,
+     "min": 12,
+     "squeeze": 0.7,
+     "slant": 14,
+     "fill": "#f8d820",
+     "stroke": [
+      1,
+      "#000000"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BG_B_340",
+   "jp": "荒野の|ワイルドジョン",
+   "en": "WILD JOHN|OF THE WASTELAND|WILD JOHN|OF THE WASTELAND",
+   "clear": [
+    [
+     18,
+     17,
+     170,
+     73,
+     "paint",
+     "#ffffff"
+    ],
+    [
+     18,
+     17,
+     170,
+     73,
+     "paint",
+     "#ffd060"
+    ],
+    [
+     18,
+     17,
+     170,
+     73,
+     "paint",
+     "#782808"
+    ]
+   ],
+   "text": [
+    {
+     "box": [
+      18,
+      18,
+      170,
+      44
+     ],
+     "font": "impact",
+     "size": 40,
+     "squeeze": 0.6,
+     "track": 1,
+     "fill": "#ffffff",
+     "stroke": [
+      4,
+      "#ffffff"
+     ]
+    },
+    {
+     "box": [
+      18,
+      60,
+      170,
+      30
+     ],
+     "font": "impact",
+     "size": 24,
+     "squeeze": 0.6,
+     "fill": "#ffffff",
+     "stroke": [
+      4,
+      "#ffffff"
+     ]
+    },
+    {
+     "box": [
+      20,
+      20,
+      166,
+      40
+     ],
+     "font": "impact",
+     "size": 40,
+     "squeeze": 0.6,
+     "track": 1,
+     "fill": "#f8c868",
+     "stroke": [
+      2,
+      "#782808"
+     ]
+    },
+    {
+     "box": [
+      20,
+      62,
+      166,
+      26
+     ],
+     "font": "impact",
+     "size": 24,
+     "squeeze": 0.6,
+     "fill": "#f8c868",
+     "stroke": [
+      2,
+      "#782808"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BG_B_342",
+   "jp": "荒野の|ワイルドジョン",
+   "en": "WILD JOHN|OF THE WASTELAND|WILD JOHN|OF THE WASTELAND",
+   "clear": [
+    [
+     104,
+     22,
+     56,
+     61,
+     "from",
+     "BG_B_342",
+     34,
+     22
+    ],
+    [
+     160,
+     22,
+     56,
+     61,
+     "from",
+     "BG_B_342",
+     232,
+     22
+    ],
+    [
+     24,
+     22,
+     274,
+     116,
+     "paint",
+     "#ffffff"
+    ],
+    [
+     24,
+     22,
+     274,
+     116,
+     "paint",
+     "#ffd890"
+    ],
+    [
+     24,
+     22,
+     274,
+     116,
+     "paint",
+     "#782808"
+    ],
+    [
+     104,
+     22,
+     56,
+     61,
+     "from",
+     "BG_B_342",
+     34,
+     22
+    ],
+    [
+     160,
+     22,
+     56,
+     61,
+     "from",
+     "BG_B_342",
+     232,
+     22
+    ],
+    [
+     140,
+     83,
+     26,
+     12,
+     "from",
+     "BG_B_342",
+     140,
+     140
+    ]
+   ],
+   "text": [
+    {
+     "box": [
+      28,
+      26,
+      266,
+      72
+     ],
+     "font": "impact",
+     "size": 70,
+     "squeeze": 0.6,
+     "track": 2,
+     "fill": "#ffffff",
+     "stroke": [
+      6,
+      "#ffffff"
+     ]
+    },
+    {
+     "box": [
+      28,
+      94,
+      266,
+      44
+     ],
+     "font": "impact",
+     "size": 40,
+     "squeeze": 0.6,
+     "fill": "#ffffff",
+     "stroke": [
+      6,
+      "#ffffff"
+     ]
+    },
+    {
+     "box": [
+      31,
+      29,
+      260,
+      66
+     ],
+     "font": "impact",
+     "size": 70,
+     "squeeze": 0.6,
+     "track": 2,
+     "fill": "#e8c078",
+     "stroke": [
+      3,
+      "#782818"
+     ]
+    },
+    {
+     "box": [
+      31,
+      97,
+      260,
+      38
+     ],
+     "font": "impact",
+     "size": 40,
+     "squeeze": 0.6,
+     "fill": "#e8c078",
+     "stroke": [
+      3,
+      "#782818"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BG_B_345",
+   "jp": "マシンのエンジェル|クィーン|フェアリー",
+   "en": "ANGEL OF THE MACHINES|QUEEN|FAIRY",
+   "clear": [
+    [
+     16,
+     121,
+     112,
+     14,
+     "#f6ee29"
+    ],
+    [
+     16,
+     135,
+     108,
+     35,
+     "#f6f6f6"
+    ],
+    [
+     16,
+     170,
+     96,
+     45,
+     "#f6f6f6"
+    ],
+    [
+     16,
+     215,
+     112,
+     11,
+     "#f6ee29"
+    ],
+    [
+     96,
+     181,
+     22,
+     8,
+     "#f6f6f6"
+    ],
+    [
+     96,
+     185,
+     58,
+     32,
+     "flat",
+     "#ff70a0"
+    ],
+    [
+     114,
+     135,
+     34,
+     11,
+     "#f6f6f6"
+    ],
+    [
+     126,
+     121,
+     30,
+     20,
+     "flat",
+     "#1050e8"
+    ],
+    [
+     126,
+     121,
+     30,
+     20,
+     "flat",
+     "#20f860"
+    ],
+    [
+     126,
+     121,
+     30,
+     20,
+     "flat",
+     "#c030f8"
+    ]
+   ],
+   "text": [
+    {
+     "box": [
+      16,
+      122,
+      152,
+      18
+     ],
+     "font": "impact",
+     "size": 16,
+     "min": 11,
+     "squeeze": 0.7,
+     "fill": [
+      "#c828f8",
+      "#2038e8"
+     ],
+     "stroke": [
+      1,
+      "#ffffff"
+     ]
+    },
+    {
+     "box": [
+      32,
+      143,
+      76,
+      36
+     ],
+     "font": "comic",
+     "size": 40,
+     "squeeze": 0.6,
+     "turn": 5,
+     "fill": "#ffb8d0",
+     "stroke": [
+      2,
+      "#f82870"
+     ]
+    },
+    {
+     "box": [
+      20,
+      180,
+      98,
+      40
+     ],
+     "font": "comic",
+     "size": 46,
+     "squeeze": 0.6,
+     "turn": 6,
+     "track": 2,
+     "fill": "#ffb8d0",
+     "stroke": [
+      2,
+      "#f82870"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BG_B_347",
+   "jp": "マシンのエンジェル|クィーン|フェアリー",
+   "en": "ANGEL OF THE MACHINES|QUEEN|FAIRY",
+   "clear": [
+    [
+     58,
+     20,
+     188,
+     31,
+     "paint",
+     "#f0e820"
+    ],
+    [
+     58,
+     20,
+     188,
+     31,
+     "paint",
+     "#20e020"
+    ],
+    [
+     58,
+     20,
+     188,
+     31,
+     "paint",
+     "#a82870"
+    ],
+    [
+     68,
+     56,
+     130,
+     102,
+     "paint",
+     "#f05088"
+    ],
+    [
+     68,
+     56,
+     130,
+     102,
+     "paint",
+     "#e8c0d0"
+    ],
+    [
+     198,
+     100,
+     40,
+     56,
+     "paint",
+     "#f05088"
+    ],
+    [
+     68,
+     56,
+     122,
+     102,
+     "paint",
+     "#1048c0"
+    ],
+    [
+     96,
+     47,
+     70,
+     12,
+     "paint",
+     "#f0f0f0"
+    ],
+    [
+     60,
+     140,
+     28,
+     20,
+     "paint",
+     "#f0f0f0"
+    ],
+    [
+     186,
+     56,
+     22,
+     46,
+     "paint",
+     "#082890"
+    ],
+    [
+     204,
+     112,
+     38,
+     42,
+     "paint",
+     "#082890"
+    ],
+    [
+     60,
+     140,
+     24,
+     20,
+     "paint",
+     "#082890"
+    ],
+    [
+     198,
+     108,
+     38,
+     20,
+     "flat",
+     "#1840c0"
+    ],
+    [
+     198,
+     108,
+     38,
+     20,
+     "flat",
+     "#e83878"
+    ],
+    [
+     180,
+     56,
+     26,
+     23,
+     "from",
+     "BG_B_347",
+     24,
+     23
+    ],
+    [
+     180,
+     79,
+     14,
+     25,
+     "from",
+     "BG_B_347",
+     36,
+     174
+    ],
+    [
+     194,
+     79,
+     16,
+     23,
+     "from",
+     "BG_B_347",
+     92,
+     181
+    ],
+    [
+     188,
+     126,
+     24,
+     32,
+     "from",
+     "BG_B_347",
+     177,
+     177
+    ],
+    [
+     212,
+     126,
+     24,
+     32,
+     "from",
+     "BG_B_347",
+     33,
+     175
+    ]
+   ],
+   "text": [
+    {
+     "box": [
+      60,
+      22,
+      182,
+      28
+     ],
+     "font": "impact",
+     "size": 24,
+     "min": 14,
+     "squeeze": 0.7,
+     "fill": [
+      "#f8f020",
+      "#20d820"
+     ],
+     "stroke": [
+      2,
+      "#1038a0"
+     ],
+     "shadow": [
+      3,
+      3,
+      "#a82870"
+     ]
+    },
+    {
+     "box": [
+      84,
+      56,
+      100,
+      48
+     ],
+     "font": "comic",
+     "size": 54,
+     "squeeze": 0.6,
+     "turn": 5,
+     "fill": [
+      "#f8d0d8",
+      "#f07098"
+     ],
+     "stroke": [
+      3,
+      "#1850c0"
+     ],
+     "shadow": [
+      3,
+      3,
+      "#a82870"
+     ]
+    },
+    {
+     "box": [
+      70,
+      102,
+      130,
+      54
+     ],
+     "font": "comic",
+     "size": 60,
+     "squeeze": 0.6,
+     "turn": 6,
+     "track": 3,
+     "fill": [
+      "#f880a0",
+      "#e82868"
+     ],
+     "stroke": [
+      3,
+      "#1850c0"
+     ],
+     "shadow": [
+      3,
+      3,
+      "#a82870"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "BG_B_090",
+   "jp": "ディスク|に交換して下さい|ディスクが違います|ディスク1|をセットして下さい",
+   "en": "Load Disc|to continue.|Wrong disc. Insert|Disc 1|to continue.",
+   "clear": [
+    [
+     167,
+     73,
+     50,
+     16
+    ],
+    [
+     170,
+     94,
+     94,
+     16
+    ],
+    [
+     159,
+     115,
+     113,
+     15
+    ],
+    [
+     181,
+     137,
+     64,
+     16
+    ],
+    [
+     158,
+     159,
+     113,
+     15
+    ]
+   ],
+   "text": [
+    {
+     "box": [
+      167,
+      73,
+      50,
+      16
+     ],
+     "font": "narrow",
+     "weight": 600,
+     "size": 16,
+     "min": 12
+    },
+    {
+     "box": [
+      170,
+      94,
+      94,
+      16
+     ],
+     "font": "narrow",
+     "weight": 600,
+     "size": 14,
+     "min": 11
+    },
+    {
+     "box": [
+      159,
+      115,
+      113,
+      15
+     ],
+     "font": "narrow",
+     "weight": 600,
+     "size": 14,
+     "min": 11
+    },
+    {
+     "box": [
+      182,
+      137,
+      62,
+      16
+     ],
+     "font": "narrow",
+     "weight": 600,
+     "size": 14,
+     "min": 11,
+     "fill": "#000000"
+    },
+    {
+     "box": [
+      158,
+      159,
+      113,
+      15
+     ],
+     "font": "narrow",
+     "weight": 600,
+     "size": 14,
+     "min": 11
+    }
+   ]
+  },
+  {
+   "id": "BG_B_091",
+   "jp": "ディスク|に交換して下さい|ディスクが違います|ディスク2|をセットして下さい",
+   "en": "Load Disc|to continue.|Wrong disc. Insert|Disc 2|to continue.",
+   "clear": [
+    [
+     167,
+     73,
+     50,
+     16
+    ],
+    [
+     170,
+     94,
+     94,
+     16
+    ],
+    [
+     159,
+     115,
+     113,
+     15
+    ],
+    [
+     181,
+     137,
+     64,
+     16
+    ],
+    [
+     158,
+     159,
+     113,
+     15
+    ]
+   ],
+   "text": [
+    {
+     "box": [
+      167,
+      73,
+      50,
+      16
+     ],
+     "font": "narrow",
+     "weight": 600,
+     "size": 16,
+     "min": 12
+    },
+    {
+     "box": [
+      170,
+      94,
+      94,
+      16
+     ],
+     "font": "narrow",
+     "weight": 600,
+     "size": 14,
+     "min": 11
+    },
+    {
+     "box": [
+      159,
+      115,
+      113,
+      15
+     ],
+     "font": "narrow",
+     "weight": 600,
+     "size": 14,
+     "min": 11
+    },
+    {
+     "box": [
+      182,
+      137,
+      62,
+      16
+     ],
+     "font": "narrow",
+     "weight": 600,
+     "size": 14,
+     "min": 11,
+     "fill": "#000000"
+    },
+    {
+     "box": [
+      158,
+      159,
+      113,
+      15
+     ],
+     "font": "narrow",
+     "weight": 600,
+     "size": 14,
+     "min": 11
+    }
+   ]
+  },
+  {
+   "id": "BG_B_092",
+   "jp": "ディスク|に交換して下さい|ディスクが違います|ディスク3|をセットして下さい",
+   "en": "Load Disc|to continue.|Wrong disc. Insert|Disc 3|to continue.",
+   "clear": [
+    [
+     167,
+     73,
+     50,
+     16
+    ],
+    [
+     170,
+     94,
+     94,
+     16
+    ],
+    [
+     159,
+     115,
+     113,
+     15
+    ],
+    [
+     181,
+     137,
+     64,
+     16
+    ],
+    [
+     158,
+     159,
+     113,
+     15
+    ]
+   ],
+   "text": [
+    {
+     "box": [
+      167,
+      73,
+      50,
+      16
+     ],
+     "font": "narrow",
+     "weight": 600,
+     "size": 16,
+     "min": 12
+    },
+    {
+     "box": [
+      170,
+      94,
+      94,
+      16
+     ],
+     "font": "narrow",
+     "weight": 600,
+     "size": 14,
+     "min": 11
+    },
+    {
+     "box": [
+      159,
+      115,
+      113,
+      15
+     ],
+     "font": "narrow",
+     "weight": 600,
+     "size": 14,
+     "min": 11
+    },
+    {
+     "box": [
+      182,
+      137,
+      62,
+      16
+     ],
+     "font": "narrow",
+     "weight": 600,
+     "size": 14,
+     "min": 11,
+     "fill": "#000000"
+    },
+    {
+     "box": [
+      158,
+      159,
+      113,
+      15
+     ],
+     "font": "narrow",
+     "weight": 600,
+     "size": 14,
+     "min": 11
+    }
+   ]
+  },
+  {
+   "id": "BG_B_093",
+   "jp": "ディスク|に交換して下さい|ディスクが違います|ディスク4|をセットして下さい",
+   "en": "Load Disc|to continue.|Wrong disc. Insert|Disc 4|to continue.",
+   "clear": [
+    [
+     167,
+     73,
+     50,
+     16
+    ],
+    [
+     170,
+     94,
+     94,
+     16
+    ],
+    [
+     159,
+     115,
+     113,
+     15
+    ],
+    [
+     181,
+     137,
+     64,
+     16
+    ],
+    [
+     158,
+     159,
+     113,
+     15
+    ]
+   ],
+   "text": [
+    {
+     "box": [
+      167,
+      73,
+      50,
+      16
+     ],
+     "font": "narrow",
+     "weight": 600,
+     "size": 16,
+     "min": 12
+    },
+    {
+     "box": [
+      170,
+      94,
+      94,
+      16
+     ],
+     "font": "narrow",
+     "weight": 600,
+     "size": 14,
+     "min": 11
+    },
+    {
+     "box": [
+      159,
+      115,
+      113,
+      15
+     ],
+     "font": "narrow",
+     "weight": 600,
+     "size": 14,
+     "min": 11
+    },
+    {
+     "box": [
+      182,
+      137,
+      62,
+      16
+     ],
+     "font": "narrow",
+     "weight": 600,
+     "size": 14,
+     "min": 11,
+     "fill": "#000000"
+    },
+    {
+     "box": [
+      158,
+      159,
+      113,
+      15
+     ],
+     "font": "narrow",
+     "weight": 600,
+     "size": 14,
+     "min": 11
+    }
+   ]
+  },
+  {
+   "id": "BG_B_600",
+   "jp": "おたのしみに！|DISCが|ちがいます|DISC に|入れ替えて|ください",
+   "en": "Don't miss it!|Wrong|DISC|Insert DISC|to continue|playing.",
+   "clear": [
+    [
+     0,
+     159,
+     134,
+     20
+    ],
+    [
+     1,
+     181,
+     116,
+     16
+    ],
+    [
+     1,
+     201,
+     116,
+     16
+    ],
+    [
+     129,
+     181,
+     116,
+     16
+    ],
+    [
+     129,
+     201,
+     116,
+     16
+    ],
+    [
+     129,
+     221,
+     116,
+     16
+    ]
+   ],
+   "text": [
+    {
+     "box": [
+      2,
+      159,
+      130,
+      20
+     ],
+     "font": "narrow",
+     "weight": 600,
+     "size": 19,
+     "min": 14
+    },
+    {
+     "box": [
+      2,
+      181,
+      114,
+      16
+     ],
+     "font": "narrow",
+     "weight": 600,
+     "size": 16,
+     "min": 12,
+     "fill": "#000000"
+    },
+    {
+     "box": [
+      2,
+      201,
+      114,
+      16
+     ],
+     "font": "narrow",
+     "weight": 600,
+     "size": 16,
+     "min": 12,
+     "fill": "#000000"
+    },
+    {
+     "box": [
+      131,
+      181,
+      62,
+      16
+     ],
+     "font": "narrow",
+     "weight": 600,
+     "size": 15,
+     "min": 11,
+     "squeeze": 0.8,
+     "align": "r",
+     "fill": "#000000"
+    },
+    {
+     "box": [
+      129,
+      201,
+      116,
+      16
+     ],
+     "font": "narrow",
+     "weight": 600,
+     "size": 16,
+     "min": 12,
+     "fill": "#000000"
+    },
+    {
+     "box": [
+      129,
+      221,
+      116,
+      16
+     ],
+     "font": "narrow",
+     "weight": 600,
+     "size": 16,
+     "min": 12,
+     "fill": "#000000"
+    }
+   ]
+  }
+ ]
+}

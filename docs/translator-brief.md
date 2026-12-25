@@ -18,8 +18,10 @@ id before the last `:` are one movie or one sound. `letters` is the comfortable 
 neighbouring cues, the synopsis and genre sense, work out what is really said, then translate that. (`友軍を語るとは` is
 友軍を騙るとは; `まだ嫌がったのか` is まだいやがったのか.) A recogniser also invents text over music and silence
 (`ご視聴ありがとうございました`, `作詞・作曲...`): such a cue gets `-`.
-For a movie, look at the picture when speaker or scene is unclear: `PY "$(python tools/skill.py)/scripts/subframes.py" --help`
-(movies are `work/str/<NAME>.STR`), and read the frames. Lyrics and titles burned into a frame are the best source of all.
+For every movie, Read its sheet `work/tl/frames/<MOVIE>.png` first (one frame per cue, labelled with the cue number): who is on
+screen, whose mouth moves, what is happening. Lyrics, names and titles burned into a frame are the best source of all; to
+read one at full size: `ffmpeg -v error -f psxstr -ss SECONDS -i work/str/<MOVIE> -frames:v 1 work/tl/frames/x_<batch>.png`.
+Voice cues (12-digit ids) are heard during a stage: judge the speaker from the words and the synopsis.
 
 ## Output: `work/tl/<batch>.out.tsv`, written with your file-write tool (not a shell heredoc)
 `id<TAB>English`, every input id once, same order. Plain ASCII: straight quotes, `...`, `--`; no backslash or `~`.
@@ -30,6 +32,9 @@ For a movie, look at the picture when speaker or scene is unclear: `PY "$(python
   while a stage is being played (voice cues). Songs inside movies are translated, as singable-sounding plain lyrics.
 - A sentence cut across cues: make each piece read in sequence. Don't move information to an earlier cue.
 - Two speakers in one cue: `-Line one.|-Line two.`
+
+Also write `work/tl/<batch>.who.tsv`: `id<TAB>speaker` for every id, the speaker's short name (Keiichi, Jin, Riki, Doctor, Mio,
+Maya, Kyoko, Suzuka, Romi, Yuko, Hisser, Jarg, Devin, Narrator, Singers, ...; `Name?` when unsure). Decide it before you translate.
 
 ## Validate
 `PY tools/batches.py check <batch>` until it prints OK. Dry-run one line: `PY tools/batches.py fit "text|more" --id ID`.

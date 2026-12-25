@@ -71,7 +71,9 @@ def listen():
         out = WORDS / f"{path.stem}.json"
         if out.is_file():
             continue
+        # two temperatures and a length cap: songs and noise otherwise run through six decodes of 448 tokens each
         segments, _ = model.transcribe(load_wav_16k(path), language="ja", beam_size=5, vad_filter=False,
+                                       temperature=(0.0, 0.4), max_new_tokens=220,
                                        condition_on_previous_text=False, initial_prompt=NAMES, word_timestamps=True)
         rows = [{"lp": s.avg_logprob, "ns": s.no_speech_prob, "cr": s.compression_ratio,
                  "words": [[w.start, w.end, w.word] for w in s.words or []]} for s in segments]

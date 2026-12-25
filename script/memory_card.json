@@ -46,7 +46,7 @@
    "0x016A08"
   ],
   "jp": "　○ボタンを押してください。{nl}{end}",
-  "en": "  Press the circle button.{nl}",
+  "en": "  Press the Circle button.{nl}",
   "raw_len": 30,
   "max": 32,
   "status": "done",
@@ -121,7 +121,7 @@
    "0x0166F4"
   ],
   "jp": "　　初期化できませんでした。{nl}{end}",
-  "en": " The card was not formatted.{nl}",
+  "en": " Could not format the card.{nl}",
   "raw_len": 30,
   "max": 32,
   "status": "done",

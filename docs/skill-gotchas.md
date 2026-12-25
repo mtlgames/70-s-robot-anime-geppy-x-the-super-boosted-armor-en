@@ -16,3 +16,7 @@ One line each: the reference file it belongs in, then the fact.
 - pipeline.md: armips `-strequ` names are case-insensitive and replace labels too: a constant FONT_ROWS breaks a label font_rows.
 - emulator-qa.md: with `emu.py --state-in` on PCSX-Redux, `L.on_frame` frame 1 runs before the state is loaded: RAM patches must wait some frames.
 - emulator-qa.md: a PS1 game may overwrite a save by writing a new block and freeing the old one: find the file through the card directory (state byte 0x51), not at the first block.
+- translation.md: `review_agent.py` with `antigravity` inside an Orca pane: Orca's status hook runs after every tool call of the reviewer and waits out its 30 s on a busy machine (10 min a review); without ORCA_PANE_KEY / ORCA_AGENT_HOOK_PORT / _TOKEN in the child's environment the hook is a no-op (`tools/review.py`, 4-6 min a review).
+- graphics.md: letters over cel art: averaging the surroundings leaves blotches; fill with whole flat colours by majority vote (`flat` in `tools/gfx.py`), and look for sibling pictures with the same art in other colours first (`twins`).
+- graphics.md: check the survey table by script (every surveyed id has an entry, `tools/phase6.py`), or a missed row shows up in phase 8.
+- translation.md: `batches.py split` follows file order; with a synopsis, split along `story()` so a translator gets one stretch of the plot.

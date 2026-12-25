@@ -1,64 +1,484 @@
-{"entries": [
-{"id": "TIM_P_202", "jp": "↖64式ロボ", "en": "Type 64 Robot", "clear": [[14, 0, 66, 20]], "text": [{"box": [14, 2, 65, 14], "style": "small", "min": 10, "squeeze": 0.75, "stroke": [1, "#000000"]}]},
-{"id": "TIM_P_205", "kind": "stage", "jp": "東京上空", "en": "The Skies Over Tokyo"},
-{"id": "TIM_P_206", "kind": "stage", "jp": "トリビースト|ラプラーズⅢG", "en": "Bird Beast|RAPULASE III G"},
-{"id": "TIM_P_207", "kind": "stage", "jp": "トリビースト(二代目)|ラプラーズⅣG", "en": "Bird Beast (the Second)|RAPULASE IV G"},
-{"id": "TIM_P_210", "kind": "stage", "jp": "京葉コンビナート", "en": "Keiyo Industrial Complex"},
-{"id": "TIM_P_211", "kind": "stage", "jp": "セイウチビースト|トヤマ5200", "en": "Walrus Beast|TOYAMA 5200"},
-{"id": "TIM_P_212", "kind": "stage", "jp": "改造セイウチビースト|トヤマ52000", "en": "Remodeled Walrus Beast|TOYAMA 52000"},
-{"id": "TIM_P_215", "kind": "stage", "jp": "深海1000メートル 海底", "en": "Sea Floor, 1000 Meters Down"},
-{"id": "TIM_P_216", "kind": "stage", "jp": "サメビースト|ノーチラー6000", "en": "Shark Beast|NOTIRAH 6000"},
-{"id": "TIM_P_217", "kind": "stage", "jp": "新生サメビースト|ノーチラー6001", "en": "Reborn Shark Beast|NOTIRAH 6001"},
-{"id": "TIM_P_220", "kind": "stage", "jp": "北海道 大雪山", "en": "Mount Daisetsu, Hokkaido"},
-{"id": "TIM_P_221", "kind": "stage", "jp": "雪男ビースト|カンタローMk-Ⅰ", "en": "Yeti Beast|KANTARO Mk-I"},
-{"id": "TIM_P_222", "kind": "stage", "jp": "雪男ビーストJr|ガンタローMk-Ⅱ", "en": "Yeti Beast Jr.|GANTARO Mk-II"},
-{"id": "TIM_P_225", "kind": "stage", "jp": "謎の洞窟", "en": "The Mystery Cave"},
-{"id": "TIM_P_226", "kind": "stage", "jp": "マンモスビースト|ブリザンドB7", "en": "Mammoth Beast|BLIZZAND B7"},
-{"id": "TIM_P_227", "kind": "stage", "jp": "続・マンモスビースト|ブリザンドB9", "en": "Mammoth Beast: The Sequel|BLIZZAND B9"},
-{"id": "TIM_P_230", "kind": "stage", "jp": "青木ヶ原の樹海", "en": "The Aokigahara Sea of Trees"},
-{"id": "TIM_P_231", "kind": "stage", "jp": "ヒッサー専用ビースト|オクトバスG9", "en": "Hisser's Personal Beast|OCTOBUS G9"},
-{"id": "TIM_P_232", "kind": "stage", "jp": "ヒッサー2専用ビースト|オクトバスG10", "en": "Hisser 2's Personal Beast|OCTOBUS G10"},
-{"id": "TIM_P_235", "kind": "stage", "jp": "富士山火口", "en": "The Crater of Mount Fuji"},
-{"id": "TIM_P_236", "kind": "stage", "jp": "ウシビースト|ホルスタインMk-Ⅳ改", "en": "Bull Beast|HOLSTEIN Mk-IV sp"},
-{"id": "TIM_P_237", "kind": "stage", "jp": "帰ってきたウシビースト|ホルスタインMk-Ⅴ改", "en": "The Bull Beast Returns|HOLSTEIN Mk-V sp"},
-{"id": "TIM_P_240", "kind": "stage", "jp": "地獄谷", "en": "Hell Valley"},
-{"id": "TIM_P_241", "kind": "stage", "jp": "メテヲボーグ|バンダ", "en": "Meteoborg|BANDA"},
-{"id": "TIM_P_242", "kind": "stage", "jp": "メテヲボーグ|バンダ・バイラ", "en": "Meteoborg|BANDA-BYRA"},
-{"id": "TIM_P_246", "kind": "stage", "jp": "メテヲボーグ|新バンダ", "en": "Meteoborg|NEW BANDA"},
-{"id": "TIM_P_247", "kind": "stage", "jp": "メテヲボーグ|真バンダ・バイラ", "en": "Meteoborg|TRUE BANDA-BYRA"},
-{"id": "TIM_P_248", "kind": "stage", "jp": "再生アルマジロビースト|バルMk-Ⅲ", "en": "Revived Armadillo Beast|VUL Mk-III"},
-{"id": "TIM_P_250", "kind": "stage", "jp": "名古屋", "en": "Nagoya"},
-{"id": "TIM_P_251", "kind": "stage", "jp": "新幹線ビースト|トレビアン2001", "en": "Shinkansen Beast|TREVIAN 2001"},
-{"id": "TIM_P_252", "kind": "stage", "jp": "東北新幹線ビースト|トレビアン2010", "en": "Tohoku Shinkansen Beast|TREVIAN 2010"},
-{"id": "TIM_P_255", "kind": "stage", "jp": "京都", "en": "Kyoto"},
-{"id": "TIM_P_256", "kind": "stage", "jp": "メテヲボーグ|にせゲッP", "en": "Meteoborg|FAKE GEPPY"},
-{"id": "TIM_P_257", "kind": "stage", "jp": "メテヲボーグ|にせゲッPⅢ世", "en": "Meteoborg|FAKE GEPPY III"},
-{"id": "TIM_P_260", "kind": "stage", "jp": "高度10000メートル", "en": "Altitude 10,000 Meters"},
-{"id": "TIM_P_261", "kind": "stage", "jp": "クラゲビースト|クランゲーV3", "en": "Jellyfish Beast|CRAMGEI V3"},
-{"id": "TIM_P_262", "kind": "stage", "jp": "クラゲビーストパート2|クランゲーV4", "en": "Jellyfish Beast Part 2|CRAMGEI V4"},
-{"id": "TIM_P_265", "kind": "stage", "jp": "小惑星帯", "en": "The Asteroid Belt"},
-{"id": "TIM_P_266", "kind": "stage", "jp": "メテヲボーグ|ジャーグ6666", "en": "Meteoborg|JARG 6666"},
-{"id": "TIM_P_267", "kind": "stage", "jp": "メテヲボーグ|逆襲のジャーグ6666", "en": "Meteoborg: The Counterattack|JARG 6666"},
-{"id": "TIM_P_270", "kind": "stage", "jp": "宇宙悪魔帝国本部", "en": "Space Demon Empire Headquarters"},
-{"id": "TIM_P_271", "jp": "クジャクビースト|Sbx-∞", "en": "Peacock Beast", "clear": [[0, 0, 256, 26]], "text": [{"box": [4, 8, 248, 14], "style": "small"}]},
-{"id": "TIM_P_371", "jp": "(shadow of TIM_P_271)", "en": "Peacock Beast", "clear": [[0, 0, 256, 26]], "text": [{"box": [4, 5, 248, 20], "style": "small", "size": 13, "fill": "#080808", "stroke": [3, "#080808"]}]},
-{"id": "TIM_P_272", "jp": "転生クジャクビースト|Sbx-0", "en": "Reincarnated Peacock Beast", "clear": [[0, 0, 256, 26]], "text": [{"box": [4, 8, 248, 14], "style": "small"}]},
-{"id": "TIM_P_372", "jp": "(shadow of TIM_P_272)", "en": "Reincarnated Peacock Beast", "clear": [[0, 0, 256, 26]], "text": [{"box": [4, 5, 248, 20], "style": "small", "size": 13, "fill": "#080808", "stroke": [3, "#080808"]}]},
-{"id": "TIM_P_275", "kind": "stage", "jp": "帝国中枢部", "en": "The Heart of the Empire"},
-{"id": "TIM_P_276", "kind": "stage", "jp": "魔王|メカデービン", "en": "Demon King|MECHA-DEVIN"},
-{"id": "TIM_P_277", "kind": "stage", "jp": "8時だヨ!|メカデービン", "en": "It's 8 O'Clock!|MECHA-DEVIN"},
-{"id": "TIM_P_280", "kind": "stage", "jp": "房総半島 某所", "en": "Somewhere on the Boso Peninsula"},
-{"id": "TIM_P_285", "kind": "stage", "jp": "アカザッキュン", "en": "RED ZAKKYUN"},
-{"id": "TIM_P_286", "kind": "stage", "jp": "アオザッキュン", "en": "BLUE ZAKKYUN"},
-{"id": "TIM_P_287", "kind": "stage", "jp": "キザッキュン", "en": "YELLOW ZAKKYUN"},
-{"id": "TIM_P_288", "kind": "stage", "jp": "モモザッキュン", "en": "PINK ZAKKYUN"},
-{"id": "TIM_P_289", "kind": "stage", "jp": "ミドザッキュン", "en": "GREEN ZAKKYUN"},
-{"id": "TIM_P_290", "kind": "stage", "jp": "ダイマンジD7", "en": "DAIMANJI D7"},
-{"id": "TIM_P_291", "kind": "stage", "jp": "ジャーグ専用|ザッキュン", "en": "Jarg's Personal|ZAKKYUN"},
-{"id": "TIM_P_292", "kind": "stage", "jp": "古代ロボ|ゴダイガー", "en": "Ancient Robot|GODAIGER"},
-{"id": "TIM_P_293", "kind": "stage", "jp": "重爆ビースト|ブブカ", "en": "Heavy Bomber Beast|BUBUKA"},
-{"id": "TIM_P_294", "kind": "stage", "jp": "反射ビーム砲基地|ミスデラン", "en": "Reflecting Beam Cannon Base|MISDELAN"},
-{"id": "TIM_P_295", "kind": "stage", "jp": "5体そろって、|ゴザッキュン!!", "en": "All Five Together,|GO-ZAKKYUN!!"},
-{"id": "TIM_P_296", "kind": "stage", "jp": "ヒッサー専用艦|大宙魔艦", "en": "Hisser's Personal Battleship|DEVIL BATTLESHIP MACROCOSMO"},
-{"id": "TIM_P_297", "kind": "stage", "jp": "ワープ艦隊旗艦", "en": "WARP FLEET FLAGSHIP"}
-]}
+{
+ "entries": [
+  {
+   "id": "TIM_P_202",
+   "jp": "↖64式ロボ",
+   "en": "Type 64 Robot",
+   "clear": [
+    [
+     14,
+     0,
+     66,
+     20
+    ]
+   ],
+   "text": [
+    {
+     "box": [
+      14,
+      2,
+      65,
+      14
+     ],
+     "style": "small",
+     "min": 10,
+     "squeeze": 0.75,
+     "stroke": [
+      1,
+      "#000000"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TIM_P_205",
+   "kind": "stage",
+   "jp": "東京上空",
+   "en": "The Skies Over Tokyo"
+  },
+  {
+   "id": "TIM_P_206",
+   "kind": "stage",
+   "jp": "トリビースト|ラプラーズⅢG",
+   "en": "Bird Beast|RAPULASE III G"
+  },
+  {
+   "id": "TIM_P_207",
+   "kind": "stage",
+   "jp": "トリビースト(二代目)|ラプラーズⅣG",
+   "en": "Bird Beast (the Second)|RAPULASE IV G"
+  },
+  {
+   "id": "TIM_P_210",
+   "kind": "stage",
+   "jp": "京葉コンビナート",
+   "en": "Keiyo Industrial Complex"
+  },
+  {
+   "id": "TIM_P_211",
+   "kind": "stage",
+   "jp": "セイウチビースト|トヤマ5200",
+   "en": "Walrus Beast|TOYAMA 5200"
+  },
+  {
+   "id": "TIM_P_212",
+   "kind": "stage",
+   "jp": "改造セイウチビースト|トヤマ52000",
+   "en": "Remodeled Walrus Beast|TOYAMA 52000"
+  },
+  {
+   "id": "TIM_P_215",
+   "kind": "stage",
+   "jp": "深海1000メートル 海底",
+   "en": "Sea Floor, 1,000 Meters Down"
+  },
+  {
+   "id": "TIM_P_216",
+   "kind": "stage",
+   "jp": "サメビースト|ノーチラー6000",
+   "en": "Shark Beast|NOTIRAH 6000"
+  },
+  {
+   "id": "TIM_P_217",
+   "kind": "stage",
+   "jp": "新生サメビースト|ノーチラー6001",
+   "en": "Reborn Shark Beast|NOTIRAH 6001"
+  },
+  {
+   "id": "TIM_P_220",
+   "kind": "stage",
+   "jp": "北海道 大雪山",
+   "en": "Mount Daisetsu, Hokkaido"
+  },
+  {
+   "id": "TIM_P_221",
+   "kind": "stage",
+   "jp": "雪男ビースト|カンタローMk-Ⅰ",
+   "en": "Yeti Beast|KANTARO Mk-I"
+  },
+  {
+   "id": "TIM_P_222",
+   "kind": "stage",
+   "jp": "雪男ビーストJr|ガンタローMk-Ⅱ",
+   "en": "Yeti Beast Jr.|GANTARO Mk-II"
+  },
+  {
+   "id": "TIM_P_225",
+   "kind": "stage",
+   "jp": "謎の洞窟",
+   "en": "The Mystery Cave"
+  },
+  {
+   "id": "TIM_P_226",
+   "kind": "stage",
+   "jp": "マンモスビースト|ブリザンドB7",
+   "en": "Mammoth Beast|BLIZZAND B7"
+  },
+  {
+   "id": "TIM_P_227",
+   "kind": "stage",
+   "jp": "続・マンモスビースト|ブリザンドB9",
+   "en": "Mammoth Beast: The Sequel|BLIZZAND B9"
+  },
+  {
+   "id": "TIM_P_230",
+   "kind": "stage",
+   "jp": "青木ヶ原の樹海",
+   "en": "The Aokigahara Sea of Trees"
+  },
+  {
+   "id": "TIM_P_231",
+   "kind": "stage",
+   "jp": "ヒッサー専用ビースト|オクトバスG9",
+   "en": "Hisser's Personal Beast|OCTOBUS G9"
+  },
+  {
+   "id": "TIM_P_232",
+   "kind": "stage",
+   "jp": "ヒッサー2専用ビースト|オクトバスG10",
+   "en": "Hisser 2's Personal Beast|OCTOBUS G10"
+  },
+  {
+   "id": "TIM_P_235",
+   "kind": "stage",
+   "jp": "富士山火口",
+   "en": "The Crater of Mount Fuji"
+  },
+  {
+   "id": "TIM_P_236",
+   "kind": "stage",
+   "jp": "ウシビースト|ホルスタインMk-Ⅳ改",
+   "en": "Bull Beast|HOLSTEIN Mk-IV sp"
+  },
+  {
+   "id": "TIM_P_237",
+   "kind": "stage",
+   "jp": "帰ってきたウシビースト|ホルスタインMk-Ⅴ改",
+   "en": "The Bull Beast Returns|HOLSTEIN Mk-V sp"
+  },
+  {
+   "id": "TIM_P_240",
+   "kind": "stage",
+   "jp": "地獄谷",
+   "en": "Hell Valley"
+  },
+  {
+   "id": "TIM_P_241",
+   "kind": "stage",
+   "jp": "メテヲボーグ|バンダ",
+   "en": "Meteoborg|BANDA"
+  },
+  {
+   "id": "TIM_P_242",
+   "kind": "stage",
+   "jp": "メテヲボーグ|バンダ・バイラ",
+   "en": "Meteoborg|BANDA-BYRA"
+  },
+  {
+   "id": "TIM_P_246",
+   "kind": "stage",
+   "jp": "メテヲボーグ|新バンダ",
+   "en": "Meteoborg|NEW BANDA"
+  },
+  {
+   "id": "TIM_P_247",
+   "kind": "stage",
+   "jp": "メテヲボーグ|真バンダ・バイラ",
+   "en": "Meteoborg|TRUE BANDA-BYRA"
+  },
+  {
+   "id": "TIM_P_248",
+   "kind": "stage",
+   "jp": "再生アルマジロビースト|バルMk-Ⅲ",
+   "en": "Revived Armadillo Beast|VUL Mk-III"
+  },
+  {
+   "id": "TIM_P_250",
+   "kind": "stage",
+   "jp": "名古屋",
+   "en": "Nagoya"
+  },
+  {
+   "id": "TIM_P_251",
+   "kind": "stage",
+   "jp": "新幹線ビースト|トレビアン2001",
+   "en": "Shinkansen Beast|TREVIAN 2001"
+  },
+  {
+   "id": "TIM_P_252",
+   "kind": "stage",
+   "jp": "東北新幹線ビースト|トレビアン2010",
+   "en": "Tohoku Shinkansen Beast|TREVIAN 2010"
+  },
+  {
+   "id": "TIM_P_255",
+   "kind": "stage",
+   "jp": "京都",
+   "en": "Kyoto"
+  },
+  {
+   "id": "TIM_P_256",
+   "kind": "stage",
+   "jp": "メテヲボーグ|にせゲッP",
+   "en": "Meteoborg|FAKE GEPPY"
+  },
+  {
+   "id": "TIM_P_257",
+   "kind": "stage",
+   "jp": "メテヲボーグ|にせゲッPⅢ世",
+   "en": "Meteoborg|FAKE GEPPY III"
+  },
+  {
+   "id": "TIM_P_260",
+   "kind": "stage",
+   "jp": "高度10000メートル",
+   "en": "Altitude 10,000 Meters"
+  },
+  {
+   "id": "TIM_P_261",
+   "kind": "stage",
+   "jp": "クラゲビースト|クランゲーV3",
+   "en": "Jellyfish Beast|CRAMGEI V3"
+  },
+  {
+   "id": "TIM_P_262",
+   "kind": "stage",
+   "jp": "クラゲビーストパート2|クランゲーV4",
+   "en": "Jellyfish Beast Part 2|CRAMGEI V4"
+  },
+  {
+   "id": "TIM_P_265",
+   "kind": "stage",
+   "jp": "小惑星帯",
+   "en": "The Asteroid Belt"
+  },
+  {
+   "id": "TIM_P_266",
+   "kind": "stage",
+   "jp": "メテヲボーグ|ジャーグ6666",
+   "en": "Meteoborg|JARG 6666"
+  },
+  {
+   "id": "TIM_P_267",
+   "kind": "stage",
+   "jp": "メテヲボーグ|逆襲のジャーグ6666",
+   "en": "Meteoborg|JARG 6666'S COUNTERATTACK"
+  },
+  {
+   "id": "TIM_P_270",
+   "kind": "stage",
+   "jp": "宇宙悪魔帝国本部",
+   "en": "Space Demon Empire Headquarters"
+  },
+  {
+   "id": "TIM_P_271",
+   "jp": "クジャクビースト|Sbx-∞",
+   "en": "Peacock Beast",
+   "clear": [
+    [
+     0,
+     0,
+     256,
+     26
+    ]
+   ],
+   "text": [
+    {
+     "box": [
+      4,
+      8,
+      248,
+      14
+     ],
+     "style": "small"
+    }
+   ]
+  },
+  {
+   "id": "TIM_P_371",
+   "jp": "(shadow of TIM_P_271)",
+   "en": "Peacock Beast",
+   "clear": [
+    [
+     0,
+     0,
+     256,
+     26
+    ]
+   ],
+   "text": [
+    {
+     "box": [
+      4,
+      5,
+      248,
+      20
+     ],
+     "style": "small",
+     "size": 13,
+     "fill": "#080808",
+     "stroke": [
+      3,
+      "#080808"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TIM_P_272",
+   "jp": "転生クジャクビースト|Sbx-0",
+   "en": "Reincarnated Peacock Beast",
+   "clear": [
+    [
+     0,
+     0,
+     256,
+     26
+    ]
+   ],
+   "text": [
+    {
+     "box": [
+      4,
+      8,
+      248,
+      14
+     ],
+     "style": "small"
+    }
+   ]
+  },
+  {
+   "id": "TIM_P_372",
+   "jp": "(shadow of TIM_P_272)",
+   "en": "Reincarnated Peacock Beast",
+   "clear": [
+    [
+     0,
+     0,
+     256,
+     26
+    ]
+   ],
+   "text": [
+    {
+     "box": [
+      4,
+      5,
+      248,
+      20
+     ],
+     "style": "small",
+     "size": 13,
+     "fill": "#080808",
+     "stroke": [
+      3,
+      "#080808"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "TIM_P_275",
+   "kind": "stage",
+   "jp": "帝国中枢部",
+   "en": "The Heart of the Empire"
+  },
+  {
+   "id": "TIM_P_276",
+   "kind": "stage",
+   "jp": "魔王|メカデービン",
+   "en": "Demon King|MECHA-DEVIN"
+  },
+  {
+   "id": "TIM_P_277",
+   "kind": "stage",
+   "jp": "8時だヨ!|メカデービン",
+   "en": "It's 8 O'Clock!|MECHA-DEVIN"
+  },
+  {
+   "id": "TIM_P_280",
+   "kind": "stage",
+   "jp": "房総半島 某所",
+   "en": "Somewhere on the Boso Peninsula"
+  },
+  {
+   "id": "TIM_P_285",
+   "kind": "stage",
+   "jp": "アカザッキュン",
+   "en": "RED ZAKKYUN"
+  },
+  {
+   "id": "TIM_P_286",
+   "kind": "stage",
+   "jp": "アオザッキュン",
+   "en": "BLUE ZAKKYUN"
+  },
+  {
+   "id": "TIM_P_287",
+   "kind": "stage",
+   "jp": "キザッキュン",
+   "en": "YELLOW ZAKKYUN"
+  },
+  {
+   "id": "TIM_P_288",
+   "kind": "stage",
+   "jp": "モモザッキュン",
+   "en": "PINK ZAKKYUN"
+  },
+  {
+   "id": "TIM_P_289",
+   "kind": "stage",
+   "jp": "ミドザッキュン",
+   "en": "GREEN ZAKKYUN"
+  },
+  {
+   "id": "TIM_P_290",
+   "kind": "stage",
+   "jp": "ダイマンジD7",
+   "en": "DAIMANJI D7"
+  },
+  {
+   "id": "TIM_P_291",
+   "kind": "stage",
+   "jp": "ジャーグ専用|ザッキュン",
+   "en": "Jarg's Personal|ZAKKYUN"
+  },
+  {
+   "id": "TIM_P_292",
+   "kind": "stage",
+   "jp": "古代ロボ|ゴダイガー",
+   "en": "Ancient Robot|GODAIGER"
+  },
+  {
+   "id": "TIM_P_293",
+   "kind": "stage",
+   "jp": "重爆ビースト|ブブカ",
+   "en": "Heavy Bomber Beast|BUBUKA"
+  },
+  {
+   "id": "TIM_P_294",
+   "kind": "stage",
+   "jp": "反射ビーム砲基地|ミスデラン",
+   "en": "Reflecting Beam Cannon Base|MISDELAN"
+  },
+  {
+   "id": "TIM_P_295",
+   "kind": "stage",
+   "jp": "5体そろって、|ゴザッキュン!!",
+   "en": "All Five Together,|GO-ZAKKYUN!!"
+  },
+  {
+   "id": "TIM_P_296",
+   "kind": "stage",
+   "jp": "ヒッサー専用艦|大宙魔艦",
+   "en": "Hisser's Personal Battleship|DEVIL BATTLESHIP MACROCOSMO"
+  },
+  {
+   "id": "TIM_P_297",
+   "kind": "stage",
+   "jp": "ワープ艦隊旗艦",
+   "en": "WARP FLEET FLAGSHIP"
+  }
+ ]
+}
