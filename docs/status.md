@@ -2,8 +2,12 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check (not started). Phases 0-6 passed 2026-12-26; the findings of phase 6's outside review
-  were fixed the same day.
+- **Phase:** 8. QA in the emulator (not started). Phases 0-7 passed 2026-12-26.
+- **Phase 7:** `python -X utf8 tools/phase7.py` (phase 6, tests, build, `tools/romcheck.py`, `docs/polish.md` ticked).
+  `romcheck.py` compares the built images with the dumps sector by sector: nothing outside the allowed places changes and
+  no file moves. It found that redrawn archives came out shorter and pulled later files forward; they are now padded to
+  their old length (`gfx.py stage_files`). Two new ways to clear lettering in a picture: `synth` (patches over textured
+  art) and `radial` (a lens flare), both in the `gfx.py` docstring.
 - **Everything is in English and reviewed:** 2136 subtitle cues (`script/movies.tsv`, `script/voices.tsv`), the memory card
   texts, about 620 pictures (`script/gfx/*.json`, drawn by `tools/gfx.py`, whose docstring is the manual). One command
   proves it: `python -X utf8 tools/phase6.py` (text lint; the real cues placed in every movie and in ENG.BIN on each disc;
@@ -22,8 +26,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Seeing it:** `tools/debug/cards.py` (card messages), `tools/debug/voices.py` (cues in stages), `emu.py` with
   `tools/debug/warp.lua` and `--var NOSKIP=1` (crawl, opening, story scenes; scene names in `tools/debug/scenes_d*.tsv`),
   `tools/debug/regen.py` (84 scenes).
-- **Next:** phase 7: a check that the build writes nothing outside the allowed files and ranges, `docs/polish.md` (open: 8 small
-  picture blemishes and the last story round's Minors), then phase 8.
+- **Next:** phase 8: smoke, tours of every changed scene with contact sheets, visual-QA verdicts by the review agent,
+  every graphics-text row checked in a cold-boot shot. Check there that the card before `EYE_K_907` is the Type 64 Robot.
+  A story round after a text fix brings new Minors into `docs/polish.md`: phase 9 wants them ticked.
 - **Listen to in phase 8:** laughs without a cue in `PROLOGS` (25.5-27.6 s) and `DEV1` (3-6 s, 41-46 s); `aec941fab194`
   (disc 4, before the last battle), subtitled last, after its transcript turned out to be invented; the speakers marked
   `?` in `script/speakers.tsv` (187 cues, `FINALE3S` 47-54 first): nobody has confirmed them by ear, so the marks stay.

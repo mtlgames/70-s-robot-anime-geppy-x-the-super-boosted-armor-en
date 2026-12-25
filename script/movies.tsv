@@ -91,9 +91,9 @@ CHG_M_3S.STR:1	0.00	3.08	チェンジトルネードジャー、やったぜ!	Ch
 CHG_X1S.STR:1	0.00	2.82	行くぜ!チェンジエックスワン!	Here I go!|Change! X-One!
 CHG_X1S.STR:2	2.82	4.14	レッツゴー!	Let's go!
 d1_CHG_X2S.STR:1	0.00	2.94	チェンジエックスツー、カモン!	Change! X-Two! Come on!
-d1_CHG_X3S.STR:1	0.00	3.16	チェンジエックススリー、行くでー!	Change! X-Three!|Here we go!
+d1_CHG_X3S.STR:1	0.00	3.16	チェンジエックススリー、行くでー!	Change! X-Three!|Here I come!
 d2_CHG_X2S.STR:1	0.00	2.94	チェンジエックスツー、カモン!	Change! X-Two! Come on!
-d2_CHG_X3S.STR:1	0.00	3.16	チェンジエックススリー、行くでー!	Change! X-Three!|Here we go!
+d2_CHG_X3S.STR:1	0.00	3.16	チェンジエックススリー、行くでー!	Change! X-Three!|Here I come!
 DEV1_X1S.STR:7	6.50	9.30	よくここまで来たものだ、	You have done well|to come this far,
 DEV1_X1S.STR:1	9.30	13.40	ゲッP-XXの諸君。	pilots of Geppy-XX.
 DEV1_X1S.STR:8	13.90	15.60	貴様がデービンか!	So you're Devin!
@@ -223,7 +223,7 @@ FINALE1S.STR:7	26.00	31.00	ディタブリックス サンダー!	-
 FINALE1S.STR:8	41.12	41.62	ブレイクアウト!	Change!
 FINALE1S.STR:9	41.62	43.96	ダブルエックスサンダー!	Double X Thunder!
 FINALE1S.STR:10	56.00	60.00	そう、こんばんじゃ拉致が開かないぜ	-
-FINALE1S.STR:11	60.00	61.54	こんなんじゃラチが開かないぜ	Damn. This is|getting us nowhere.
+FINALE1S.STR:11	60.00	61.54	こんなんじゃラチが開かないぜ	Getting nowhere like this.
 FINALE1S.STR:12	61.54	64.36	待って武器がもうないんや	But we ain't got|no weapons left!
 FINALE1S.STR:13	67.10	70.20	よくやったと褒めてんだろう	You have fought well.|That much I grant you.
 FINALE1S.STR:14	70.20	74.30	だがわしを倒すことはできんのだ	But to defeat me|is beyond your power.
@@ -263,7 +263,7 @@ FINALE1S.STR:47	214.68	216.60	ジー、こっちよ!	This way, Jin.
 FINALE1S.STR:48	217.10	218.68	待て、ユコ!	Wait, Yuko!
 FINALE1S.STR:49	218.68	220.93	ユーコ	-
 FINALE1S.STR:50	221.10	222.16	ユコ!	Yuko...
-FINALE1S.STR:51	223.44	225.44	ヒューカー	Yukooo!
+FINALE1S.STR:51	223.44	225.44	ヒューカー	Yuko!!
 FINALE1S.STR:52	231.34	232.64	おっと!	Whoa there!
 FINALE1S.STR:53	232.64	235.42	みーたちを忘れてもらっちゃ困るね!	Don't you go|forgetting about us!
 FINALE1S.STR:54	235.50	237.68	みんな生きとったのか	All of ya are alive?!
@@ -272,7 +272,7 @@ FINALE1S.STR:56	242.14	244.76	さあ最後のエネルギー補給よ	Now, here 
 FINALE1S.STR:57	245.00	247.08	これでみんなで帰りましょう	With this, we can all|go home together,
 FINALE1S.STR:58	247.34	250.68	地球にエネルギーが入ってくるでいい	-to Earth.|-The energy's comin' in!
 FINALE1S.STR:59	250.68	253.30	これで地球に帰れるんや	We're gonna make it|back to Earth now!
-FINALE1S.STR:60	253.68	255.74	また死に損なっちまったな	Failed to die again, it seems.
+FINALE1S.STR:60	253.68	255.74	また死に損なっちまったな	Missed my chance to die again, it seems.
 FINALE1S.STR:61	255.74	256.54	ユコ	Yuko.
 FINALE1S.STR:62	256.54	259.56	ユコ地球に帰ろう	Let's go home to Earth.
 FINALE1S.STR:63	260.68	262.22	地球に帰ったら	Once we're home,
@@ -312,10 +312,10 @@ FINALE2S.STR:29	79.86	81.72	いや、武器はまだある	No! We've still got a
 FINALE2S.STR:30	82.30	83.48	ケイイチくん!	Keiichi-kun!
 FINALE2S.STR:31	83.48	85.26	チェンジダメックス!	Change! Double X!
 FINALE2S.STR:32	85.70	86.76	ファイヤー!	Fire!
-FINALE2S.STR:33	87.48	88.54	まだ……!	We've still...
-FINALE2S.STR:34	88.84	90.76	XXの命がある!	got Double X's life!
+FINALE2S.STR:33	87.48	88.54	まだ……!	We still have...
+FINALE2S.STR:34	88.84	90.76	XXの命がある!	...Double X's life!
 FINALE2S.STR:35	90.76	91.92	ダブルエックスの……	Double X's...
-FINALE2S.STR:36	91.92	93.54	命やて?	...life, ya say?!
+FINALE2S.STR:36	91.92	93.54	命やて?	...life, ya say!?
 FINALE2S.STR:37	93.54	97.46	そうだ!XXの命、みんなの命!	That's right! Double X's life!|Everyone's lives!
 FINALE2S.STR:38	97.46	98.96	俺が貰った!	They're in my hands now!
 FINALE2S.STR:39	98.98	102.06	よっしゃー!ケアニー、頼んだでぃ!	All right! We're countin'|on ya, Kei-nii!
@@ -342,10 +342,10 @@ FINALE2S.STR:59	204.32	207.38	じゃあな、鈴鹿	Goodbye, Suzuka.
 FINALE2S.STR:60	207.38	209.63	おっと	-
 FINALE2S.STR:61	212.76	216.32	おっと、みーたちを忘れてもらっちゃ困るね	Whoa there! Don't you go|forgetting about us!
 FINALE2S.STR:62	216.32	217.38	みなさん	Everyone!
-FINALE2S.STR:63	217.38	218.86	生きとったんか	Ya made it out alive?!
+FINALE2S.STR:63	217.38	218.86	生きとったんか	Ya made it out alive!?
 FINALE2S.STR:64	218.94	223.42	この先も未熟なお前たちだけに地球を任せたらおけんからな	I could hardly leave the Earth to you|alone, green as you still are.
 FINALE2S.STR:65	223.42	226.10	さあ、最後のエネルギー補給よ	Here is the final|energy resupply!
-FINALE2S.STR:66	226.94	228.58	これでみんなで帰りましょう	Now we can all|go home together.
+FINALE2S.STR:66	226.94	228.58	これでみんなで帰りましょう	With this, we can all|go home together.
 FINALE2S.STR:67	228.58	230.46	さあ、地球に	Now, back to Earth!
 FINALE2S.STR:68	235.26	238.36	結局、最後まで言えなかった	Right up to the end,|I could not say it.
 FINALE2S.STR:69	238.98	241.12	ん?何を言えなかったんだ?	Hm? What couldn't you say?
@@ -388,7 +388,7 @@ FINALE3S.STR:31	154.18	157.52	ねえ、ジンちゃん、ケイちゃん	Hey... 
 FINALE3S.STR:32	157.72	160.30	ケイちゃん、どうしたんだよ	Kei-chan, what's wrong?
 FINALE3S.STR:33	164.08	168.18	死んじゃったんだね、ケイちゃんも	You're dead, aren't you.|You too, Kei-chan.
 FINALE3S.STR:34	173.30	176.10	ペッピーダブルエックス	Geppy-XX.
-FINALE3S.STR:35	177.26	183.10	私をここまで追い詰めたのは貴様らが初めてだ	You are the first ever|to drive me this far.
+FINALE3S.STR:35	177.26	183.10	私をここまで追い詰めたのは貴様らが初めてだ	You are the very first|to drive me this far.
 FINALE3S.STR:36	183.50	187.24	だが私は地球に降下し	But I shall now|descend to the Earth,
 FINALE3S.STR:37	187.24	194.00	今度は私自身の手で地球を死の星に変えてやる	and this time, by my own hand,|I shall turn it into a planet of death.
 FINALE3S.STR:38	194.96	198.16	戦う力もなくなった貴様らは	You wretches, who no longer have|the strength to fight,
@@ -397,7 +397,7 @@ FINALE3S.STR:40	205.82	208.94	あいつ、生きてたよ	He's still alive.
 FINALE3S.STR:41	209.20	212.45	ベビーは地球へ	-
 FINALE3S.STR:42	213.28	215.34	デービンは地球へ	Devin's going to Earth.
 FINALE3S.STR:43	216.04	220.22	私にはもう戦う力は残ってない	And I don't have any|strength left to fight.
-FINALE3S.STR:44	221.36	224.86	どうすればいいんだよ、一体	What am I even supposed to do?
+FINALE3S.STR:44	221.36	224.86	どうすればいいんだよ、一体	What am I supposed to do now?
 FINALE3S.STR:45	230.50	233.18	まだ全部諦めることはないじゃないか	No need to give up|on everything yet.
 FINALE3S.STR:46	233.18	235.10	チンちゃん	Jin-chan...
 FINALE3S.STR:47	235.10	239.78	そうそうロミンお前にはまだ命があるじゃないか命	-Romi-chan, you still have your life.|-My life?
@@ -410,8 +410,8 @@ FINALE3S.STR:53	259.92	262.82	それが最後の武器だ	That is the final weap
 FINALE3S.STR:54	263.08	265.24	見てみろよ、外	Take a look outside.
 FINALE3S.STR:55	265.24	269.76	見える、見えるよ	I can see them...|I can see them!
 FINALE3S.STR:56	270.18	272.50	みんなの心が	Everyone's hearts...
-FINALE3S.STR:57	281.88	285.70	分かったよ、このままじっとしてても	I get it now.|If I just sit here,
-FINALE3S.STR:58	285.78	287.52	何も始まんないもんね	nothing will ever change.
+FINALE3S.STR:57	281.88	285.70	分かったよ、このままじっとしてても	I understand now.|If I just sit here,
+FINALE3S.STR:58	285.78	287.52	何も始まんないもんね	nothing will come of it.
 FINALE3S.STR:59	287.52	291.40	一緒に帰ろう地球へ	Let's go home together.|To Earth.
 JARG_X1S.STR:1	30.00	33.75	ゲッピーダブルXよ	-
 JARG_X1S.STR:2	34.50	36.54	ゲッピーダブルXよ	Geppy-XX.
@@ -486,7 +486,7 @@ M6_1_2MS.STR:1	0.00	1.34	これでとどめだ!	This ends it.
 M6_1_2MS.STR:2	1.78	4.80	ザ・ダイリュージョン、スピア!	Thunder Illusion
 M6_1_2MS.STR:3	4.80	6.00	スピアー!	Spear!
 M6_1_3FS.STR:1	0.00	4.18	えーい!ダンチャンさーんちぃぃぃぃぃー!	Hiyaaah!|Lovely Angel Punch!
-M6_1_3MS.STR:1	0.00	3.50	新幹線ビーストの振動部はここへ!	The Shinkansen Beast's heart is|right here!
+M6_1_3MS.STR:1	0.00	3.50	新幹線ビーストの振動部はここへ!	Right here's the Shinkansen|Beast's heart!
 M6_22FMS.STR:1	0.00	3.50	ううゅあああああ	-
 M6_22FMS.STR:2	15.34	16.40	うおう	-
 M6_22FMS.STR:3	16.40	18.28	ny	-
@@ -526,9 +526,9 @@ M7_2_3FS.STR:1	3.90	7.68	ラブリーエンジェルパンチ	Lovely Angel Punch
 M7_2_3MS.STR:1	1.22	4.06	ヒャンパツ!やったぜ!	Spirit times a hundred!|I'm gonna let 'em have it!
 M7_2_3MS.STR:2	4.78	7.76	凄い!通天閣パンチだ!	Tremendous|Tsutenkaku Punch!
 M8_1_1FS.STR:1	0.92	4.32	ゴッドシャイニングクラッシュ!	God Shining Crash!
-M8_1_1MS.STR:1	1.06	4.64	ゴーッドシャイニング、ク	God Shining
+M8_1_1MS.STR:1	1.06	4.64	ゴーッドシャイニング、ク	God Shining...
 M8_1_1MS.STR:2	5.78	8.06	ラッシュ!	Crash!
-M8_1_2FS.STR:1	0.00	3.94	今ね、行くわよ、クラッシーイリュージョン!	Now! Here I go!|Gravity Illusion!
+M8_1_2FS.STR:1	0.00	3.94	今ね、行くわよ、クラッシーイリュージョン!	Now! Here it comes!|Gravity Illusion!
 M8_1_2MS.STR:1	0.00	1.24	これでとどめだ!	This ends it.
 M8_1_2MS.STR:2	2.18	5.34	ナビティ、リュージョン!	Gravity Illusion!
 M8_1_3FS.STR:1	3.90	7.70	ラブリー、エンジェルパンチ!	Lovely Angel Punch!
@@ -613,19 +613,19 @@ TORIS.STR:1	29.70	30.70	エンジン音	-
 TORIS.STR:2	30.70	32.00	ありがとうございました	-
 USI_X1S.STR:1	0.00	1.60	とろっとろ!	-
 USI_X1S.STR:2	15.94	17.56	ば、爆弾はどこや!	Wh-Where's the bomb?!
-USI_X1S.STR:3	17.56	19.68	もしかしてこいつが…	Don't tell me it's this thing?!
+USI_X1S.STR:3	17.56	19.68	もしかしてこいつが…	Don't tell me... it's this thing...
 USI_X1S.STR:4	20.76	22.40	ゲッピーエックス!	Geppy-X!
 USI_X1S.STR:5	22.46	26.12	このウシビーストそのものが超核子爆弾だ!	This Bull Beast itself|is the super nucleon bomb!
 USI_X1S.STR:6	26.20	28.96	くそ!どうすれば…	Damn it!|What do we do?!
 USI_X2S.STR:1	0.00	7.50	バッ、バクナーのとこや! もしかして、こいつが!	-
 USI_X2S.STR:2	15.94	17.56	ば、爆弾はどこや!	Wh-Where's the bomb?!
-USI_X2S.STR:3	17.56	19.68	もしかしてこいつが…	Don't tell me it's this thing?!
+USI_X2S.STR:3	17.56	19.68	もしかしてこいつが…	Don't tell me... it's this thing...
 USI_X2S.STR:4	20.76	22.40	ゲッピーエックス!	Geppy-X!
 USI_X2S.STR:5	22.46	26.12	このウシビーストそのものが超核子爆弾だ!	This Bull Beast itself|is the super nucleon bomb!
 USI_X2S.STR:6	26.20	28.96	くそ!どうすれば…	Damn it!|What do we do?!
 USI_X3S.STR:1	0.00	2.00	バッハ	-
 USI_X3S.STR:2	15.94	17.56	ば、爆弾はどこや!	Wh-Where's the bomb?!
-USI_X3S.STR:3	17.56	19.68	もしかしてこいつが…	Don't tell me it's this thing?!
+USI_X3S.STR:3	17.56	19.68	もしかしてこいつが…	Don't tell me... it's this thing...
 USI_X3S.STR:4	20.76	22.40	ゲッピーエックス!	Geppy-X!
 USI_X3S.STR:5	22.46	26.10	このウシビーストそのものが超核子爆弾だ!	This Bull Beast itself|is the super nucleon bomb!
 USI_X3S.STR:6	26.10	28.80	クソ!どうすれば!	Damn it!|What do we do?!
@@ -633,7 +633,7 @@ YK2_1EXS.STR:1	0.00	2.54	なんてこった	-
 YK2_1EXS.STR:2	2.54	3.70	なんてこった。	Oh, man!
 YK2_1EXS.STR:3	4.20	6.50	魚屋の魚がみんな売り切れちまった。	The fish shop's|sold out of fish!
 YK2_1EXS.STR:4	6.94	10.52	海で宇宙ビーストが暴れて魚が獲れないらしいんだ。	They say a Space Beast's running wild|at sea, so nobody can catch any.
-YK2_1EXS.STR:5	10.52	13.98	てなわけで次回、深海悪魔作戦をたたけ。	And so, next time: Smash|Operation Deep-Sea Demon!
+YK2_1EXS.STR:5	10.52	13.98	てなわけで次回、深海悪魔作戦をたたけ。	So anyway, next time: Smash|Operation Deep-Sea Demon!
 YK2_1EXS.STR:6	14.44	17.36	君たちの食卓はゲッPが守るぜ。	Geppy will protect|your dinner table!
 YK3_1EXS.STR:1	0.00	5.24	立ち上がれ、勇気を胸に、と。	"Rise up now, with courage|in your heart..." There.
 YK3_1EXS.STR:2	5.60	8.60	公園で俺様のリサイタルをするからな。	I'm givin' a recital in the park!
@@ -655,7 +655,7 @@ YK5_1EXS.STR:1	0.44	3.16	おっちゃん、ゲッP人形くれへんか?	Hey, mi
 YK5_1EXS.STR:2	3.48	6.42	えっと、1800円やから。	Let's see, that'll be 1,800 yen.
 YK5_1EXS.STR:3	6.42	7.94	はい、2000円。	Here, 2,000 yen!
 YK5_1EXS.STR:4	7.96	10.46	はい、お釣り200万円。	And here's your change:|two million yen!
-YK5_1EXS.STR:5	10.46	11.56	こうよいな。	Man, that joke's ancient.
+YK5_1EXS.STR:5	10.46	11.56	こうよいな。	Aw, that joke's ancient.
 YK5_1EXS.STR:6	11.74	14.82	そういうわけで、次回、よみがえれ!	And that's why, next time:|Rise Again,
 YK5_1EXS.STR:7	14.82	16.30	ゲッP-X。	Geppy-X!
 YK5_1EXS.STR:8	16.30	18.72	おっちゃんって、何してる人?	Hey, mister, what do|ya do for a livin'?

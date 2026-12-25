@@ -18,7 +18,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
   GEPPY) or misspells a character (JERG).
 
 ## Style rules
-- Punctuation map: 「」 -> "...", 『』 -> '...', ・・・ and ・・・・ -> ..., ！？ -> !?, ～ -> drawn-out vowel or ~.
+- Punctuation map: 「」 -> "...", 『』 -> '...', ・・・ and ・・・・ -> ..., ！？ -> !? (or ?! where the line is first of all a question), ～ -> drawn-out vowel or ~.
 - ASCII punctuation in all English text.
 - On cards and plates a machine's own name is in capitals (RAPULASE III G), its kind above it is not (Bird Beast). In
   running text the name is capitalised normally (Rapulase III G).

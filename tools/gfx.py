@@ -18,7 +18,12 @@ The English is in script/gfx/<group>.json: {"entries": [entry, ...]}. No picture
            [x, y, w, h, "from", id, sx, sy]  copied from the picture `id`, whose rectangle starts at (sx, sy)
            [x, y, w, h, "#rrggbb"] filled with that colour;  [x, y, w, h, "clear"] made transparent
            ["poly", "#rrggbb", "x,y x,y x,y ..."]  the same for a tilted board: the polygon and its edges are filled
-    text   [{"box": [x, y, w, h], "style": "...", ...any style key...}, ...]
+           ["synth", [x, y, w, h, colour], ...]  textured art: the lettering of that colour (null = white, "all" = the
+                                  whole rectangle) is refilled with patches copied from the untouched art nearby
+           ["radial", cx, cy, r, [[x, y, w, h], ...], [[x, y, w, h], ...]]  a lens flare round (cx, cy): the first
+                                  rectangles' pixels within r are refilled from clean pixels at the same distance, never
+                                  from the second rectangles
+    text  [{"box": [x, y, w, h], "style": "...", ...any style key...}, ...]
     with   [id, ...]  pictures that continue this one below its bottom edge (a scrolling crawl in two files): draw as if
            the canvas were taller; several ids are copies of the same lower half
     twins  [id, ...]  pictures with the same art in other colours and white lettering elsewhere: "paint" takes the hidden
@@ -41,6 +46,7 @@ from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 import numpy as np
+from numpy.lib.stride_tricks import sliding_window_view
 from PIL import Image, ImageDraw, ImageFont
 
 sys.path.append(str(Path(__file__).resolve().parent))
@@ -168,14 +174,88 @@ def region(rule, shape):
         canvas = Image.new("L", (shape[1], shape[0]))
         ImageDraw.Draw(canvas).polygon(corners(rule), fill=1, outline=1)
         return np.asarray(canvas) > 0
-    x, y, w, h = rule[:4]
     out = np.zeros(shape, bool)
+    if rule[0] in ("synth", "radial"):
+        for x, y, w, h, *_ in (rule[1:] if rule[0] == "synth" else rule[4]):
+            out[y:y + h, x:x + w] = True
+        return out if rule[0] == "synth" else out & disc(shape, *rule[1:4])
+    x, y, w, h = rule[:4]
     out[y:y + h, x:x + w] = True
     return out
 
 
+def disc(shape, cx, cy, radius):
+    y, x = np.indices(shape)
+    return np.hypot(x - cx, y - cy) <= radius
+
+
+def synth(pic, rects, reach=4, search=40):
+    """Refill lettering over textured art: from the edge inwards, each hole takes the middle of the untouched patch
+    that best matches what is already known round it (Efros and Leung), so the grain of the art carries on."""
+    rgb = pic.rgb[pic.px].astype(np.float64)
+    bad = np.zeros(pic.px.shape, bool)
+    for x, y, w, h, ink in rects:
+        bad[y:y + h, x:x + w] |= True if ink == "all" else lettering(rgb, ink)[y:y + h, x:x + w]
+    height, width, size = *bad.shape, 2 * reach + 1
+    img = np.pad(rgb.astype(np.float32), ((reach, reach), (reach, reach), (0, 0)), mode="reflect")
+    known = np.pad(~bad, reach, mode="reflect")
+    clean = sliding_window_view(~bad, (size, size)).all((2, 3))        # where a source patch may start
+    patches = sliding_window_view(rgb.astype(np.float32), (size, size, 3))[:, :, 0]
+    todo = bad.copy()
+    while todo.any():
+        near = sliding_window_view(np.pad(known[reach:-reach, reach:-reach], reach), (size, size)).sum((2, 3))
+        ys, xs = np.nonzero(todo)
+        order = np.argsort(-near[ys, xs], kind="stable")[:max(1, len(ys) // 8)]
+        for y, x in zip(ys[order], xs[order]):
+            if not todo[y, x]:
+                continue
+            y1, x1 = min(clean.shape[0], y - reach + search + 1), min(clean.shape[1], x - reach + search + 1)
+            y0 = min(max(0, y - reach - search), max(0, y1 - 2 * search))
+            x0 = min(max(0, x - reach - search), max(0, x1 - 2 * search))
+            found = patches[y0:y1, x0:x1][clean[y0:y1, x0:x1]]
+            if not len(found):
+                found = patches[clean][::7]
+            mask = known[y:y + size, x:x + size].astype(np.float32)
+            best = found[int((((found - img[y:y + size, x:x + size]) ** 2).sum(3) * mask).sum((1, 2)).argmin())]
+            for yy in range(max(0, y - 2), min(height, y + 3)):
+                for xx in range(max(0, x - 2), min(width, x + 3)):
+                    if todo[yy, xx]:
+                        img[yy + reach, xx + reach] = best[reach + yy - y, reach + xx - x]
+                        known[yy + reach, xx + reach], todo[yy, xx] = True, False
+    pic.px[bad] = pic.nearest(img[reach:-reach, reach:-reach][bad])
+
+
+def radial(pic, cx, cy, radius, redraw, avoid):
+    """Refill part of a lens flare: each pixel takes the clean one at its distance from the centre whose angle is
+    nearest its mirror image's."""
+    shape = pic.px.shape
+    dirty = region(["radial", cx, cy, radius, redraw], shape)
+    spoilt = dirty.copy()
+    for x, y, w, h in avoid:
+        spoilt[y:y + h, x:x + w] |= disc(shape, cx, cy, radius)[y:y + h, x:x + w]
+    source, turn = pic.px.copy(), np.linspace(0, 2 * np.pi, 360, endpoint=False)
+    for y, x in zip(*np.nonzero(dirty)):
+        r, start = np.hypot(x - cx, y - cy), np.arctan2(y - cy, cx - x)
+        while True:         # the very middle may have no clean pixel at its own distance: take the next ring out
+            sx = np.round(cx + r * np.cos(turn)).astype(int)
+            sy = np.round(cy + r * np.sin(turn)).astype(int)
+            ok = (sx >= 0) & (sx < shape[1]) & (sy >= 0) & (sy < shape[0])
+            ok[ok] = ~spoilt[sy[ok], sx[ok]]
+            if ok.any():
+                break
+            r += 1
+        best = np.flatnonzero(ok)[np.abs(np.angle(np.exp(1j * (turn[ok] - start)))).argmin()]
+        pic.px[y, x] = source[sy[best], sx[best]]
+
+
 def wipe(pic, rule, twins=(), others=None):
     height, width = pic.px.shape
+    if rule[0] == "synth":
+        synth(pic, rule[1:])
+        return
+    if rule[0] == "radial":
+        radial(pic, *rule[1:])
+        return
     if rule[0] == "poly":
         if any(not (0 <= x < width and 0 <= y < height) for x, y in corners(rule)):
             raise ValueError(f"clear {rule[2]} is outside the {width} x {height} picture")
@@ -631,7 +711,7 @@ def stray(job):
         cover |= region(rule, shape)
     notes, px = [], [[tuple(v) for v in row] for row in before.tolist()]
     for rule in entry["clear"]:
-        if rule[0] == "poly" or rule[4:5] in (["paint"], ["flat"], ["from"]):
+        if rule[0] in ("poly", "synth", "radial") or rule[4:5] in (["paint"], ["flat"], ["from"]):
             continue
         x, y, w, h = rule[:4]
         left, right, top, bottom, art = spill(px, rule[:4], 4, 48)
@@ -640,7 +720,7 @@ def stray(job):
         if (wide & ~cover).any():
             notes.append(f"strokes run out of {rule[:4]}" + " (or join the art)" * art)
     drawn = int(((np.abs(before - after).max(2) > 0) & ~cover).sum())
-    if drawn and not any(rule[4:5] in (["paint"], ["flat"]) for rule in entry["clear"]):
+    if drawn and not any(rule[0] == "synth" or rule[4:5] in (["paint"], ["flat"]) for rule in entry["clear"]):
         notes.append(f"{drawn} pixels drawn outside the cleared part")
     return entry["id"], hashlib.md5(after.astype(np.uint8).tobytes()).hexdigest()[:8], "; ".join(notes[:3])
 
@@ -693,6 +773,7 @@ def stage_files(discs, target, draft=False):
             fresh = next(iter(swaps.values()))
             if len(fresh) > -(-len(blob) // 2048) * 2048:
                 errors.append(f"d{disc}/{rel}: {len(fresh)} bytes, {len(blob)} before")
+        fresh = fresh.ljust(len(blob), b"\0")      # a shorter file would pull every later one forward on the disc
         path = Path(target) / f"d{disc}" / rel
         path.parent.mkdir(parents=True, exist_ok=True)
         if not path.is_file() or path.read_bytes() != fresh:
