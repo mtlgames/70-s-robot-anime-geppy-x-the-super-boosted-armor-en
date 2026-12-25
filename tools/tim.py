@@ -7,8 +7,199 @@ TIZ pixel payload (decompressor at 0x80015A70 in SLPS_019.95):
     Stream byte c, n = (c & 0x3F) + 1:  00 RLE (one byte, n times)  40 pair n times  80 n literals
     C0 dictionary entry c & 0x3F.
 """
+from collections import Counter
 import struct
 import sys
+
+
+DICT_OFFSET = 6 + 128  # 0x86: right after u16 magic, u32 size, u16[64] table
+DICT_END_LIMIT = 0x400  # decompressor masks entry start with 0x3FF (0x80015C1C)
+DICT_MAX_ENTRIES = 64
+DICT_MAX_LEN = 15  # 4-bit length field in bits 12..15
+
+
+def _run1(data, i, n):
+    b = data[i]
+    j = i + 1
+    limit = min(n, i + 64)
+    while j < limit and data[j] == b:
+        j += 1
+    return j - i
+
+
+def _run2(data, i, n):
+    if i + 2 > n:
+        return 0
+    b0, b1 = data[i], data[i + 1]
+    j = i + 2
+    limit = min(n, i + 128)
+    while j + 2 <= limit and data[j] == b0 and data[j + 1] == b1:
+        j += 2
+    return (j - i) // 2
+
+
+def _build_dict(data):
+    """Select up to 64 repeated substrings (len 2..15) from non-RLE spans, fitting within offset < 0x400."""
+    n = len(data)
+    spans = []
+    lit_start = None
+    i = 0
+    while i < n:
+        r1 = _run1(data, i, n)
+        if r1 >= 3:
+            if lit_start is not None:
+                spans.append(data[lit_start:i])
+                lit_start = None
+            i += r1
+            continue
+        r2 = _run2(data, i, n)
+        if r2 >= 3:
+            if lit_start is not None:
+                spans.append(data[lit_start:i])
+                lit_start = None
+            i += r2 * 2
+            continue
+        if lit_start is None:
+            lit_start = i
+        i += 1
+    if lit_start is not None:
+        spans.append(data[lit_start:n])
+
+    # Count substrings of lengths 2..15 inside literal spans (cap length work for very large images).
+    counts = Counter()
+    for span in spans:
+        sn = len(span)
+        for length in range(2, min(DICT_MAX_LEN, sn) + 1):
+            for j in range(0, sn - length + 1):
+                counts[span[j:j + length]] += 1
+
+    # Score by approximate net bytes saved: each hit replaces `length` literal bytes with 1 code byte,
+    # minus the `length` bytes stored in the dictionary pool itself.
+    ranked = []
+    for word, cnt in counts.items():
+        if cnt < 2:
+            continue
+        score = cnt * (len(word) - 1) - len(word)
+        if score > 0:
+            ranked.append((score, len(word), word))
+    ranked.sort(reverse=True)
+
+    chosen = []
+    used_bytes = 0
+    budget = DICT_END_LIMIT - DICT_OFFSET
+    covered = set()
+    for _, length, word in ranked:
+        if len(chosen) >= DICT_MAX_ENTRIES:
+            break
+        if used_bytes + length > budget:
+            continue
+        # Avoid wasting slots on pure sub-slices of an already chosen word unless very frequent.
+        if word in covered:
+            continue
+        chosen.append(word)
+        used_bytes += length
+        # Mark identical word; allow overlapping words if they are still high-scoring.
+        covered.add(word)
+    return chosen
+
+
+def pack(data, use_dict=True):
+    """Compress raw pixel bytes into a TIZ payload starting with u16 0x0302."""
+    n = len(data)
+    if use_dict and n >= 16:
+        with_dict = _pack_impl(data, True)
+        if n <= 4096 or with_dict[6:134] != b"\x00" * 128:
+            # For small inputs (or when dict is marginal), keep no-dict if smaller.
+            without_dict = _pack_impl(data, False) if n <= 16384 else None
+            if without_dict is not None and len(without_dict) < len(with_dict):
+                return without_dict
+        return with_dict
+    return _pack_impl(data, False)
+
+
+def _pack_impl(data, use_dict):
+    n = len(data)
+    words = _build_dict(data) if use_dict and n >= 16 else []
+    table = [0] * DICT_MAX_ENTRIES
+    dict_bytes = bytearray()
+    by_prefix = {}
+    pos = DICT_OFFSET
+    for idx, word in enumerate(words):
+        table[idx] = (len(word) << 12) | pos
+        dict_bytes += word
+        pos += len(word)
+        by_prefix.setdefault(word[:2], []).append((len(word), idx, word))
+    for lst in by_prefix.values():
+        lst.sort(reverse=True)
+
+    stream = bytearray()
+    lit = bytearray()
+
+    def flush_lit():
+        p = 0
+        while p < len(lit):
+            chunk = lit[p:p + 64]
+            stream.append(0x80 | (len(chunk) - 1))
+            stream.extend(chunk)
+            p += len(chunk)
+        lit.clear()
+
+    i = 0
+    while i < n:
+        r1 = _run1(data, i, n)
+        r2 = _run2(data, i, n)
+        dlen, didx = 0, -1
+        if i + 2 <= n:
+            for length, idx, word in by_prefix.get(data[i:i + 2], ()):
+                if i + length <= n and data[i:i + length] == word:
+                    dlen, didx = length, idx
+                    break
+
+        # Choose the highest net byte saving among RLE1, RLE2, and dict match.
+        # Account for the extra 1-byte literal header if we interrupt an open literal run.
+        break_cost = 1 if lit else 0
+        best_kind = None
+        best_score = 0
+        if r1 >= 2:
+            score = r1 - 2 - break_cost
+            if score > best_score:
+                best_score, best_kind = score, "r1"
+        if r2 >= 2:
+            score = r2 * 2 - 3 - break_cost
+            if score > best_score:
+                best_score, best_kind = score, "r2"
+        if dlen >= 2:
+            score = dlen - 1 - break_cost
+            if score > best_score:
+                best_score, best_kind = score, "d"
+
+        if best_kind == "r1":
+            if lit:
+                flush_lit()
+            stream.append(r1 - 1)
+            stream.append(data[i])
+            i += r1
+        elif best_kind == "r2":
+            if lit:
+                flush_lit()
+            stream.append(0x40 | (r2 - 1))
+            stream += data[i:i + 2]
+            i += r2 * 2
+        elif best_kind == "d":
+            if lit:
+                flush_lit()
+            stream.append(0xC0 | didx)
+            i += dlen
+        else:
+            lit.append(data[i])
+            if len(lit) == 64:
+                flush_lit()
+            i += 1
+    if lit:
+        flush_lit()
+
+    header = struct.pack("<HI64H", 0x0302, n, *table)
+    return header + bytes(dict_bytes) + bytes(stream)
 
 
 def unpack(block):

@@ -9,3 +9,5 @@ One line each: the reference file it belongs in, then the fact.
 - emulator-qa.md: `scene_states.py` takes one `--rom` and no per-scene `--var`: a multi-disc game needs one scenes TSV per disc and event scenes named in warp.lua itself.
 - setup.md: `setup_repo.py --rom` takes one file; a multi-disc game's `rom.sha1` is written by hand, one line per .bin.
 - setup.md: an unattended harness on Windows can start a check with an invalid stdin handle, and `subprocess.run(capture_output=True)` then dies with `WinError 6`: pass `stdin=subprocess.DEVNULL` in every repo script that starts a child (`doctor.py` and `emu.py` do not; ours shield them by passing it on).
+- platform-ps1.md: `faster-whisper` 1.2.1 with `av` 19.1.0 crashes with `TypeError: open() got an unexpected keyword argument 'metadata_errors'`; decode audio to 16 kHz mono WAV with ffmpeg and pass a float32 numpy array loaded via stdlib `wave` instead.
+- pipeline.md: `jp_left.py --sjis --kanji-runs` skips short katakana-only strings in the data section (`0x068E88` `クリア` in Geppy-X); scan the whole EXE for Shift-JIS kana runs and cross-check `lui`/`addiu` refs too.

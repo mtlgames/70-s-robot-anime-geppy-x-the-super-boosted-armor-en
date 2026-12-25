@@ -1,0 +1,493 @@
+[
+ {
+  "id": "exe_002CA4",
+  "offset": "0x002CA4",
+  "ram": "0x800124A4",
+  "group": "memory_card",
+  "refs": [
+   "0x016628"
+  ],
+  "jp": "メモリーカードがメモリーカー{nl}{end}",
+  "en": "",
+  "raw_len": 30,
+  "max": 32,
+  "status": "todo",
+  "notes": "mc msg ids: 0"
+ },
+ {
+  "id": "exe_002CC4",
+  "offset": "0x002CC4",
+  "ram": "0x800124C4",
+  "group": "memory_card",
+  "refs": [
+   "0x01663C"
+  ],
+  "jp": "ド差込口１に差されていません。{nl}{end}",
+  "en": "",
+  "raw_len": 32,
+  "max": 32,
+  "status": "todo",
+  "notes": "mc msg ids: 0"
+ },
+ {
+  "id": "exe_002CE4",
+  "offset": "0x002CE4",
+  "ram": "0x800124E4",
+  "group": "memory_card",
+  "refs": [
+   "0x016650",
+   "0x016694",
+   "0x0166D8",
+   "0x01671C",
+   "0x016760",
+   "0x0167A4",
+   "0x01693C",
+   "0x016980",
+   "0x016A08"
+  ],
+  "jp": "　○ボタンを押してください。{nl}{end}",
+  "en": "",
+  "raw_len": 30,
+  "max": 32,
+  "status": "todo",
+  "notes": "mc msg ids: 0, 1, 2, 3, 4, 11, 12, 13, 20"
+ },
+ {
+  "id": "exe_002D04",
+  "offset": "0x002D04",
+  "ram": "0x80012504",
+  "group": "memory_card",
+  "refs": [
+   "0x01666C"
+  ],
+  "jp": "　　　メモリーカードの{nl}{end}",
+  "en": "",
+  "raw_len": 24,
+  "max": 24,
+  "status": "todo",
+  "notes": "mc msg ids: 1"
+ },
+ {
+  "id": "exe_002D1C",
+  "offset": "0x002D1C",
+  "ram": "0x8001251C",
+  "group": "memory_card",
+  "refs": [
+   "0x016680"
+  ],
+  "jp": "　　空きブロックが足りません{nl}{end}",
+  "en": "",
+  "raw_len": 30,
+  "max": 32,
+  "status": "todo",
+  "notes": "mc msg ids: 1"
+ },
+ {
+  "id": "exe_002D3C",
+  "offset": "0x002D3C",
+  "ram": "0x8001253C",
+  "group": "memory_card",
+  "refs": [
+   "0x0166B0"
+  ],
+  "jp": "　　　デ－タのセ－ブに{nl}{end}",
+  "en": "",
+  "raw_len": 24,
+  "max": 24,
+  "status": "todo",
+  "notes": "mc msg ids: 2"
+ },
+ {
+  "id": "exe_002D54",
+  "offset": "0x002D54",
+  "ram": "0x80012554",
+  "group": "memory_card",
+  "refs": [
+   "0x0166C4"
+  ],
+  "jp": "　　　　失敗しました。{nl}{end}",
+  "en": "",
+  "raw_len": 24,
+  "max": 24,
+  "status": "todo",
+  "notes": "mc msg ids: 2"
+ },
+ {
+  "id": "exe_002D6C",
+  "offset": "0x002D6C",
+  "ram": "0x8001256C",
+  "group": "memory_card",
+  "refs": [
+   "0x0166F4"
+  ],
+  "jp": "　　初期化できませんでした。{nl}{end}",
+  "en": "",
+  "raw_len": 30,
+  "max": 32,
+  "status": "todo",
+  "notes": "mc msg ids: 3"
+ },
+ {
+  "id": "exe_002D8C",
+  "offset": "0x002D8C",
+  "ram": "0x8001258C",
+  "group": "memory_card",
+  "refs": [
+   "0x016738"
+  ],
+  "jp": "　　　メモリーカードが{nl}{end}",
+  "en": "",
+  "raw_len": 24,
+  "max": 24,
+  "status": "todo",
+  "notes": "mc msg ids: 20"
+ },
+ {
+  "id": "exe_002DA4",
+  "offset": "0x002DA4",
+  "ram": "0x800125A4",
+  "group": "memory_card",
+  "refs": [
+   "0x01674C"
+  ],
+  "jp": "　　　破壊されています。{nl}{end}",
+  "en": "",
+  "raw_len": 26,
+  "max": 28,
+  "status": "todo",
+  "notes": "mc msg ids: 20"
+ },
+ {
+  "id": "exe_002DC0",
+  "offset": "0x002DC0",
+  "ram": "0x800125C0",
+  "group": "memory_card",
+  "refs": [
+   "0x01677C"
+  ],
+  "jp": "　　　　デ－タのロードに{nl}{end}",
+  "en": "",
+  "raw_len": 26,
+  "max": 28,
+  "status": "todo",
+  "notes": "mc msg ids: 4"
+ },
+ {
+  "id": "exe_002DDC",
+  "offset": "0x002DDC",
+  "ram": "0x800125DC",
+  "group": "memory_card",
+  "refs": [
+   "0x016790"
+  ],
+  "jp": "　　　　　失敗しました。{nl}{end}",
+  "en": "",
+  "raw_len": 26,
+  "max": 28,
+  "status": "todo",
+  "notes": "mc msg ids: 4"
+ },
+ {
+  "id": "exe_002DF8",
+  "offset": "0x002DF8",
+  "ram": "0x800125F8",
+  "group": "memory_card",
+  "refs": [
+   "0x0167C0"
+  ],
+  "jp": "セ－ブ中です。メモリーカード{nl}{end}",
+  "en": "",
+  "raw_len": 30,
+  "max": 32,
+  "status": "todo",
+  "notes": "mc msg ids: 7"
+ },
+ {
+  "id": "exe_002E18",
+  "offset": "0x002E18",
+  "ram": "0x80012618",
+  "group": "memory_card",
+  "refs": [
+   "0x0167D4",
+   "0x016818",
+   "0x01685C"
+  ],
+  "jp": "をメモリーカード差込口１から{nl}{end}",
+  "en": "",
+  "raw_len": 30,
+  "max": 32,
+  "status": "todo",
+  "notes": "mc msg ids: 7, 8, 9"
+ },
+ {
+  "id": "exe_002E38",
+  "offset": "0x002E38",
+  "ram": "0x80012638",
+  "group": "memory_card",
+  "refs": [
+   "0x0167E8",
+   "0x01682C",
+   "0x016870"
+  ],
+  "jp": "　　　抜かないでください。{nl}{end}",
+  "en": "",
+  "raw_len": 28,
+  "max": 28,
+  "status": "todo",
+  "notes": "mc msg ids: 7, 8, 9"
+ },
+ {
+  "id": "exe_002E54",
+  "offset": "0x002E54",
+  "ram": "0x80012654",
+  "group": "memory_card",
+  "refs": [
+   "0x016804"
+  ],
+  "jp": "ロード中です。メモリーカード{nl}{end}",
+  "en": "",
+  "raw_len": 30,
+  "max": 32,
+  "status": "todo",
+  "notes": "mc msg ids: 8"
+ },
+ {
+  "id": "exe_002E74",
+  "offset": "0x002E74",
+  "ram": "0x80012674",
+  "group": "memory_card",
+  "refs": [
+   "0x016848"
+  ],
+  "jp": "初期化中です。メモリーカード{nl}{end}",
+  "en": "",
+  "raw_len": 30,
+  "max": 32,
+  "status": "todo",
+  "notes": "mc msg ids: 9"
+ },
+ {
+  "id": "exe_002E94",
+  "offset": "0x002E94",
+  "ram": "0x80012694",
+  "group": "memory_card",
+  "refs": [
+   "0x01688C",
+   "0x0168D0"
+  ],
+  "jp": "メモリーカードが初期化されてい{nl}{end}",
+  "en": "",
+  "raw_len": 32,
+  "max": 32,
+  "status": "todo",
+  "notes": "mc msg ids: 10, 14"
+ },
+ {
+  "id": "exe_002EB4",
+  "offset": "0x002EB4",
+  "ram": "0x800126B4",
+  "group": "memory_card",
+  "refs": [
+   "0x0168A0",
+   "0x0168E4"
+  ],
+  "jp": "ません　初期化しますか？{nl}{end}",
+  "en": "",
+  "raw_len": 26,
+  "max": 28,
+  "status": "todo",
+  "notes": "mc msg ids: 10, 14"
+ },
+ {
+  "id": "exe_002ED0",
+  "offset": "0x002ED0",
+  "ram": "0x800126D0",
+  "group": "memory_card",
+  "refs": [
+   "0x0168B4",
+   "0x016A90",
+   "0x016B18",
+   "0x016BA0",
+   "0x016C28"
+  ],
+  "jp": "　　はい　　　　⇒いいえ{nl}{end}",
+  "en": "",
+  "raw_len": 26,
+  "max": 28,
+  "status": "todo",
+  "notes": "mc msg ids: 14, 17, 19, 23, 25"
+ },
+ {
+  "id": "exe_002EEC",
+  "offset": "0x002EEC",
+  "ram": "0x800126EC",
+  "group": "memory_card",
+  "refs": [
+   "0x0168F8",
+   "0x016AD4",
+   "0x016B5C",
+   "0x016BE4",
+   "0x016C6C"
+  ],
+  "jp": "　⇒はい　　　　　いいえ{nl}{end}",
+  "en": "",
+  "raw_len": 26,
+  "max": 28,
+  "status": "todo",
+  "notes": "mc msg ids: 10, 16, 18, 22, 24"
+ },
+ {
+  "id": "exe_002F08",
+  "offset": "0x002F08",
+  "ram": "0x80012708",
+  "group": "memory_card",
+  "refs": [
+   "0x016928"
+  ],
+  "jp": "　　　　　セ－ブ完了{nl}{end}",
+  "en": "",
+  "raw_len": 22,
+  "max": 24,
+  "status": "todo",
+  "notes": "mc msg ids: 11"
+ },
+ {
+  "id": "exe_002F20",
+  "offset": "0x002F20",
+  "ram": "0x80012720",
+  "group": "memory_card",
+  "refs": [
+   "0x01696C"
+  ],
+  "jp": "　　　　　ロード完了{nl}{end}",
+  "en": "",
+  "raw_len": 22,
+  "max": 24,
+  "status": "todo",
+  "notes": "mc msg ids: 12"
+ },
+ {
+  "id": "exe_002F38",
+  "offset": "0x002F38",
+  "ram": "0x80012738",
+  "group": "memory_card",
+  "refs": [
+   "0x01699C"
+  ],
+  "jp": "　　　メモリーカードを{nl}{end}",
+  "en": "",
+  "raw_len": 24,
+  "max": 24,
+  "status": "todo",
+  "notes": "mc msg ids: 5"
+ },
+ {
+  "id": "exe_002F50",
+  "offset": "0x002F50",
+  "ram": "0x80012750",
+  "group": "memory_card",
+  "refs": [
+   "0x0169B0"
+  ],
+  "jp": "　　　　チェック中．．．{nl}{end}",
+  "en": "",
+  "raw_len": 26,
+  "max": 28,
+  "status": "todo",
+  "notes": "mc msg ids: 5"
+ },
+ {
+  "id": "exe_002F6C",
+  "offset": "0x002F6C",
+  "ram": "0x8001276C",
+  "group": "memory_card",
+  "refs": [
+   "0x0169F4"
+  ],
+  "jp": "　　　　　初期化完了{nl}{end}",
+  "en": "",
+  "raw_len": 22,
+  "max": 24,
+  "status": "todo",
+  "notes": "mc msg ids: 13"
+ },
+ {
+  "id": "exe_002F84",
+  "offset": "0x002F84",
+  "ram": "0x80012784",
+  "group": "memory_card",
+  "refs": [
+   "0x016A38"
+  ],
+  "jp": "　　　　ＮＯ　ＤＡＴＡ{nl}{end}",
+  "en": "",
+  "raw_len": 24,
+  "max": 24,
+  "status": "todo",
+  "notes": "mc msg ids: 15"
+ },
+ {
+  "id": "exe_002F9C",
+  "offset": "0x002F9C",
+  "ram": "0x8001279C",
+  "group": "memory_card",
+  "refs": [
+   "0x016A68",
+   "0x016AAC"
+  ],
+  "jp": "　ここにセーブしますか？{nl}{end}",
+  "en": "",
+  "raw_len": 26,
+  "max": 28,
+  "status": "todo",
+  "notes": "mc msg ids: 16, 17"
+ },
+ {
+  "id": "exe_002FB8",
+  "offset": "0x002FB8",
+  "ram": "0x800127B8",
+  "group": "memory_card",
+  "refs": [
+   "0x016AF0",
+   "0x016B34"
+  ],
+  "jp": "　　　ロードしますか？{nl}{end}",
+  "en": "",
+  "raw_len": 24,
+  "max": 24,
+  "status": "todo",
+  "notes": "mc msg ids: 18, 19"
+ },
+ {
+  "id": "exe_002FD0",
+  "offset": "0x002FD0",
+  "ram": "0x800127D0",
+  "group": "memory_card",
+  "refs": [
+   "0x016B78",
+   "0x016BBC"
+  ],
+  "jp": "　上書きでセーブしますか？{nl}{end}",
+  "en": "",
+  "raw_len": 28,
+  "max": 28,
+  "status": "todo",
+  "notes": "mc msg ids: 22, 23"
+ },
+ {
+  "id": "exe_002FEC",
+  "offset": "0x002FEC",
+  "ram": "0x800127EC",
+  "group": "memory_card",
+  "refs": [
+   "0x016C00",
+   "0x016C44"
+  ],
+  "jp": "　すぐにゲームを始めますか？{nl}{end}",
+  "en": "",
+  "raw_len": 30,
+  "max": 36,
+  "status": "todo",
+  "notes": "mc msg ids: 24, 25"
+ }
+]

@@ -1,0 +1,94 @@
+[
+ {
+  "id": "exe_068E88",
+  "offset": "0x068E88",
+  "ram": "0x80078688",
+  "group": "save_parts",
+  "refs": [
+   "0x013E00",
+   "0x014020"
+  ],
+  "jp": "クリア{end}",
+  "en": "",
+  "raw_len": 7,
+  "max": 8,
+  "status": "todo",
+  "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
+ },
+ {
+  "id": "exe_068E90",
+  "offset": "0x068E90",
+  "ram": "0x80078690",
+  "group": "save_parts",
+  "refs": [
+   "0x01407C"
+  ],
+  "jp": "７{end}",
+  "en": "",
+  "raw_len": 3,
+  "max": 4,
+  "status": "todo",
+  "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
+ },
+ {
+  "id": "exe_068E94",
+  "offset": "0x068E94",
+  "ram": "0x80078694",
+  "group": "save_parts",
+  "refs": [
+   "0x014314",
+   "0x0146C4"
+  ],
+  "jp": "ゲッＰＸ{end}",
+  "en": "",
+  "raw_len": 9,
+  "max": 12,
+  "status": "todo",
+  "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
+ },
+ {
+  "id": "exe_068EA0",
+  "offset": "0x068EA0",
+  "ram": "0x800786A0",
+  "group": "save_parts",
+  "refs": [
+   "0x015EF0"
+  ],
+  "jp": "Ａ{end}",
+  "en": "",
+  "raw_len": 3,
+  "max": 4,
+  "status": "todo",
+  "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
+ },
+ {
+  "id": "exe_068EA4",
+  "offset": "0x068EA4",
+  "ram": "0x800786A4",
+  "group": "save_parts",
+  "refs": [
+   "0x015F20"
+  ],
+  "jp": "Ｂ{end}",
+  "en": "",
+  "raw_len": 3,
+  "max": 4,
+  "status": "todo",
+  "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
+ },
+ {
+  "id": "exe_068EA8",
+  "offset": "0x068EA8",
+  "ram": "0x800786A8",
+  "group": "save_parts",
+  "refs": [
+   "0x015F50"
+  ],
+  "jp": "Ｃ{end}",
+  "en": "",
+  "raw_len": 3,
+  "max": 4,
+  "status": "todo",
+  "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
+ }
+]

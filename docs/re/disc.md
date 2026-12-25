@@ -28,6 +28,11 @@ TIM header and CLUT are stored plain. The pixel block keeps its rect, then:
 Stream byte `c`, `n = (c & 0x3F) + 1`: `00` one byte n times, `40` a byte pair n times, `80` n literals,
 `C0` dictionary entry `c & 0x3F`.
 - Decompressor: 0x80015A70 (streaming, a slice per frame), setup 0x80015CA0; read in MIPS disassembly.
+- Dictionary lookup (`0x80015C1C`/`0x80015C20`): `start = entry & 0x3FF` (offset `< 0x400`), `length = entry >> 12` (1..15).
 - Stream start = table offset of the last non-zero entry plus its length (0x86 when the table is empty).
-- The block's length field can be short (`K_577.TIZ`); the game reads on.
-- No compressor yet (phase 3/4). The unpacked size is free; the file must still fit the archive and its load buffer.
+- In all 1,217 TIZ files, the TIM block length field holds the uncompressed `w*h*2+12` length (except `K_577.TIZ`,
+  where `plen=228` is shorter than `usize=240`); the game reads on.
+- Compressor: `tools/tim.py` `pack()` (dict + RLE1 + RLE2 + literal, no-dict fallback when smaller). Verified
+  byte-identical roundtrip on all 1,715 unique TIM/TIZ images across discs 1-4 (total TIZ payload 16,720,393 B vs
+  18,119,924 B original = 92.3%; 20 small files slightly larger, max +559 B). The unpacked size is free; the file
+  must still fit the archive and its load buffer.

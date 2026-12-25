@@ -1,0 +1,575 @@
+[
+ {
+  "id": "exe_002788",
+  "offset": "0x002788",
+  "ram": "0x80011F88",
+  "group": "save_titles",
+  "refs": [
+   "0x012C48",
+   "0x012ED8"
+  ],
+  "jp": "<GPX %02d>{end}",
+  "en": "",
+  "raw_len": 11,
+  "max": 12,
+  "status": "data",
+  "notes": "ASCII memory card filename format/fallback; do not translate"
+ },
+ {
+  "id": "exe_002794",
+  "offset": "0x002794",
+  "ram": "0x80011F94",
+  "group": "save_titles",
+  "refs": [
+   "0x013BD8"
+  ],
+  "jp": "ゲッＰＸ．００　　　　　　第　話　　　　　　　　図鑑　　　％{end}",
+  "en": "",
+  "raw_len": 61,
+  "max": 64,
+  "status": "todo",
+  "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
+ },
+ {
+  "id": "exe_0027D4",
+  "offset": "0x0027D4",
+  "ram": "0x80011FD4",
+  "group": "save_titles",
+  "refs": [
+   "0x013C10",
+   "0x013CB0"
+  ],
+  "jp": "（再）．{end}",
+  "en": "",
+  "raw_len": 9,
+  "max": 12,
+  "status": "todo",
+  "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
+ },
+ {
+  "id": "exe_0027E0",
+  "offset": "0x0027E0",
+  "ram": "0x80011FE0",
+  "group": "save_titles",
+  "refs": [
+   "0x013C78"
+  ],
+  "jp": "ゲッＰＸＸ．００　　　　　第　話　　　　　　　　図鑑　　　％{end}",
+  "en": "",
+  "raw_len": 61,
+  "max": 64,
+  "status": "todo",
+  "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
+ },
+ {
+  "id": "exe_002820",
+  "offset": "0x002820",
+  "ram": "0x80012020",
+  "group": "save_titles",
+  "refs": [
+   "0x013D5C"
+  ],
+  "jp": "ルートＡ{end}",
+  "en": "",
+  "raw_len": 9,
+  "max": 12,
+  "status": "todo",
+  "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
+ },
+ {
+  "id": "exe_00282C",
+  "offset": "0x00282C",
+  "ram": "0x8001202C",
+  "group": "save_titles",
+  "refs": [
+   "0x013D88"
+  ],
+  "jp": "ルートＢ{end}",
+  "en": "",
+  "raw_len": 9,
+  "max": 12,
+  "status": "todo",
+  "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
+ },
+ {
+  "id": "exe_002838",
+  "offset": "0x002838",
+  "ram": "0x80012038",
+  "group": "save_titles",
+  "refs": [
+   "0x013DB4"
+  ],
+  "jp": "ルートＣ{end}",
+  "en": "",
+  "raw_len": 9,
+  "max": 12,
+  "status": "todo",
+  "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
+ },
+ {
+  "id": "exe_002844",
+  "offset": "0x002844",
+  "ram": "0x80012044",
+  "group": "save_titles",
+  "refs": [
+   "0x013E28"
+  ],
+  "jp": "ゲッＰＸ．００　スターＧＰ　ＥＰＩＳＯＤＥ．　　図鑑　　　％{end}",
+  "en": "",
+  "raw_len": 61,
+  "max": 64,
+  "status": "todo",
+  "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
+ },
+ {
+  "id": "exe_002884",
+  "offset": "0x002884",
+  "ram": "0x80012084",
+  "group": "save_titles",
+  "refs": [
+   "0x013E88"
+  ],
+  "jp": "　　　クリア　　　{end}",
+  "en": "",
+  "raw_len": 19,
+  "max": 20,
+  "status": "todo",
+  "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
+ },
+ {
+  "id": "exe_002898",
+  "offset": "0x002898",
+  "ram": "0x80012098",
+  "group": "save_titles",
+  "refs": [
+   "0x013EB0"
+  ],
+  "jp": "ゲッＰＸ．００　アトランジャー　ＡＣＴ．　　　　図鑑　　　％{end}",
+  "en": "",
+  "raw_len": 61,
+  "max": 64,
+  "status": "todo",
+  "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
+ },
+ {
+  "id": "exe_0028D8",
+  "offset": "0x0028D8",
+  "ram": "0x800120D8",
+  "group": "save_titles",
+  "refs": [
+   "0x013F10",
+   "0x0140E0"
+  ],
+  "jp": "　クリア　{end}",
+  "en": "",
+  "raw_len": 11,
+  "max": 12,
+  "status": "todo",
+  "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
+ },
+ {
+  "id": "exe_0028E4",
+  "offset": "0x0028E4",
+  "ram": "0x800120E4",
+  "group": "save_titles",
+  "refs": [
+   "0x013F38"
+  ],
+  "jp": "ゲッＰＸ．００　　Ｗ・ジョン　ＴＡＲＧＥＴ＿　　図鑑　　　％{end}",
+  "en": "",
+  "raw_len": 61,
+  "max": 64,
+  "status": "todo",
+  "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
+ },
+ {
+  "id": "exe_002924",
+  "offset": "0x002924",
+  "ram": "0x80012124",
+  "group": "save_titles",
+  "refs": [
+   "0x013F98"
+  ],
+  "jp": "　　クリア　　　{end}",
+  "en": "",
+  "raw_len": 17,
+  "max": 20,
+  "status": "todo",
+  "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
+ },
+ {
+  "id": "exe_002938",
+  "offset": "0x002938",
+  "ram": "0x80012138",
+  "group": "save_titles",
+  "refs": [
+   "0x013FC0"
+  ],
+  "jp": "ゲッＰＸ．００　　Ｑ・フェアリー　　第　回　　　図鑑　　　％{end}",
+  "en": "",
+  "raw_len": 61,
+  "max": 64,
+  "status": "todo",
+  "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
+ },
+ {
+  "id": "exe_002978",
+  "offset": "0x002978",
+  "ram": "0x80012178",
+  "group": "save_titles",
+  "refs": [
+   "0x014048"
+  ],
+  "jp": "ゲッＰＸ．００　　Ｒ－６４　　作戦第＃号　　　　図鑑　　　％{end}",
+  "en": "",
+  "raw_len": 61,
+  "max": 64,
+  "status": "todo",
+  "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
+ },
+ {
+  "id": "exe_0029B8",
+  "offset": "0x0029B8",
+  "ram": "0x800121B8",
+  "group": "save_titles",
+  "refs": [
+   "0x014108"
+  ],
+  "jp": "ゲッＰＸ．００　　　　映画版クリア　　　　　　　図鑑　　　％{end}",
+  "en": "",
+  "raw_len": 61,
+  "max": 64,
+  "status": "todo",
+  "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
+ },
+ {
+  "id": "exe_0029F8",
+  "offset": "0x0029F8",
+  "ram": "0x800121F8",
+  "group": "save_titles",
+  "refs": [
+   "0x014E5C"
+  ],
+  "jp": "<GPX ??>{end}",
+  "en": "",
+  "raw_len": 9,
+  "max": 12,
+  "status": "data",
+  "notes": "ASCII memory card filename format/fallback; do not translate"
+ },
+ {
+  "id": "exe_002A04",
+  "offset": "0x002A04",
+  "ram": "0x80012204",
+  "group": "save_titles",
+  "refs": [
+   "0x0159C4"
+  ],
+  "jp": "　　　　　ゲッＰ－Ｘ　　　　　{end}",
+  "en": "",
+  "raw_len": 31,
+  "max": 32,
+  "status": "todo",
+  "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
+ },
+ {
+  "id": "exe_002A24",
+  "offset": "0x002A24",
+  "ram": "0x80012224",
+  "group": "save_titles",
+  "refs": [
+   "0x015A70"
+  ],
+  "jp": "　　　　　図鑑　　　％　　　　{end}",
+  "en": "",
+  "raw_len": 31,
+  "max": 32,
+  "status": "todo",
+  "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
+ },
+ {
+  "id": "exe_002A44",
+  "offset": "0x002A44",
+  "ram": "0x80012244",
+  "group": "save_titles",
+  "refs": [
+   "0x015DB4"
+  ],
+  "jp": "　　　ゲッＰ－Ｘ（再）　　　　{end}",
+  "en": "",
+  "raw_len": 31,
+  "max": 32,
+  "status": "todo",
+  "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
+ },
+ {
+  "id": "exe_002A64",
+  "offset": "0x002A64",
+  "ram": "0x80012264",
+  "group": "save_titles",
+  "refs": [
+   "0x015DE4"
+  ],
+  "jp": "　　　　ゲッＰ－ＸＸ　　　　　{end}",
+  "en": "",
+  "raw_len": 31,
+  "max": 32,
+  "status": "todo",
+  "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
+ },
+ {
+  "id": "exe_002A84",
+  "offset": "0x002A84",
+  "ram": "0x80012284",
+  "group": "save_titles",
+  "refs": [
+   "0x015E04"
+  ],
+  "jp": "　　　ゲッＰ－ＸＸ（再）　　　{end}",
+  "en": "",
+  "raw_len": 31,
+  "max": 32,
+  "status": "todo",
+  "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
+ },
+ {
+  "id": "exe_002AA4",
+  "offset": "0x002AA4",
+  "ram": "0x800122A4",
+  "group": "save_titles",
+  "refs": [
+   "0x015E30"
+  ],
+  "jp": "　　　　　　第Ｘ話　　　　　　{end}",
+  "en": "",
+  "raw_len": 31,
+  "max": 32,
+  "status": "todo",
+  "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
+ },
+ {
+  "id": "exe_002AC4",
+  "offset": "0x002AC4",
+  "ram": "0x800122C4",
+  "group": "save_titles",
+  "refs": [
+   "0x015E68"
+  ],
+  "jp": "　　　　ルート＠　クリア　　　{end}",
+  "en": "",
+  "raw_len": 31,
+  "max": 32,
+  "status": "todo",
+  "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
+ },
+ {
+  "id": "exe_002AE4",
+  "offset": "0x002AE4",
+  "ram": "0x800122E4",
+  "group": "save_titles",
+  "refs": [
+   "0x015E98"
+  ],
+  "jp": "　　　　第Ｘ話　ルート＠　　　{end}",
+  "en": "",
+  "raw_len": 31,
+  "max": 32,
+  "status": "todo",
+  "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
+ },
+ {
+  "id": "exe_002B04",
+  "offset": "0x002B04",
+  "ram": "0x80012304",
+  "group": "save_titles",
+  "refs": [
+   "0x015F7C"
+  ],
+  "jp": "ゲッＰＸ　　スターゲッピーズ　{end}",
+  "en": "",
+  "raw_len": 31,
+  "max": 32,
+  "status": "todo",
+  "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
+ },
+ {
+  "id": "exe_002B24",
+  "offset": "0x002B24",
+  "ram": "0x80012324",
+  "group": "save_titles",
+  "refs": [
+   "0x015F94"
+  ],
+  "jp": "　　　ＥＰＩＳＯＤＥ．０　　　{end}",
+  "en": "",
+  "raw_len": 31,
+  "max": 32,
+  "status": "todo",
+  "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
+ },
+ {
+  "id": "exe_002B44",
+  "offset": "0x002B44",
+  "ram": "0x80012344",
+  "group": "save_titles",
+  "refs": [
+   "0x015FCC"
+  ],
+  "jp": "ゲッＰＸ　　　アトランジャー　{end}",
+  "en": "",
+  "raw_len": 31,
+  "max": 32,
+  "status": "todo",
+  "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
+ },
+ {
+  "id": "exe_002B64",
+  "offset": "0x002B64",
+  "ram": "0x80012364",
+  "group": "save_titles",
+  "refs": [
+   "0x015FE4"
+  ],
+  "jp": "　　　　　ＡＣＴ．Ｘ　　　　　{end}",
+  "en": "",
+  "raw_len": 31,
+  "max": 32,
+  "status": "todo",
+  "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
+ },
+ {
+  "id": "exe_002B84",
+  "offset": "0x002B84",
+  "ram": "0x80012384",
+  "group": "save_titles",
+  "refs": [
+   "0x01601C"
+  ],
+  "jp": "ゲッＰＸ　　　ワイルドジョン　{end}",
+  "en": "",
+  "raw_len": 31,
+  "max": 32,
+  "status": "todo",
+  "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
+ },
+ {
+  "id": "exe_002BA4",
+  "offset": "0x002BA4",
+  "ram": "0x800123A4",
+  "group": "save_titles",
+  "refs": [
+   "0x016034"
+  ],
+  "jp": "　　　ＴＡＲＧＥＴ＿Ｘ　　　　{end}",
+  "en": "",
+  "raw_len": 31,
+  "max": 32,
+  "status": "todo",
+  "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
+ },
+ {
+  "id": "exe_002BC4",
+  "offset": "0x002BC4",
+  "ram": "0x800123C4",
+  "group": "save_titles",
+  "refs": [
+   "0x01606C"
+  ],
+  "jp": "ゲッＰＸ　　クイーンフェアリー{end}",
+  "en": "",
+  "raw_len": 31,
+  "max": 32,
+  "status": "todo",
+  "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
+ },
+ {
+  "id": "exe_002BE4",
+  "offset": "0x002BE4",
+  "ram": "0x800123E4",
+  "group": "save_titles",
+  "refs": [
+   "0x016084"
+  ],
+  "jp": "　　　　　　第Ｘ回　　　　　　{end}",
+  "en": "",
+  "raw_len": 31,
+  "max": 32,
+  "status": "todo",
+  "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
+ },
+ {
+  "id": "exe_002C04",
+  "offset": "0x002C04",
+  "ram": "0x80012404",
+  "group": "save_titles",
+  "refs": [
+   "0x0160D0"
+  ],
+  "jp": "ゲッＰＸ　　　　　Ｒ－６４　　{end}",
+  "en": "",
+  "raw_len": 31,
+  "max": 32,
+  "status": "todo",
+  "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
+ },
+ {
+  "id": "exe_002C24",
+  "offset": "0x002C24",
+  "ram": "0x80012424",
+  "group": "save_titles",
+  "refs": [
+   "0x0160F0"
+  ],
+  "jp": "ゲッＰＸ　　　　　Ｒ－７４　　{end}",
+  "en": "",
+  "raw_len": 31,
+  "max": 32,
+  "status": "todo",
+  "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
+ },
+ {
+  "id": "exe_002C44",
+  "offset": "0x002C44",
+  "ram": "0x80012444",
+  "group": "save_titles",
+  "refs": [
+   "0x016108"
+  ],
+  "jp": "　　　　　作戦第Ｘ号　　　　　{end}",
+  "en": "",
+  "raw_len": 31,
+  "max": 32,
+  "status": "todo",
+  "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
+ },
+ {
+  "id": "exe_002C64",
+  "offset": "0x002C64",
+  "ram": "0x80012464",
+  "group": "save_titles",
+  "refs": [
+   "0x016130"
+  ],
+  "jp": "　　　　映画版クリア　　　　　{end}",
+  "en": "",
+  "raw_len": 31,
+  "max": 32,
+  "status": "todo",
+  "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
+ },
+ {
+  "id": "exe_002C84",
+  "offset": "0x002C84",
+  "ram": "0x80012484",
+  "group": "save_titles",
+  "refs": [
+   "0x016178"
+  ],
+  "jp": "　　　　　　クリア　　　　　　{end}",
+  "en": "",
+  "raw_len": 31,
+  "max": 32,
+  "status": "todo",
+  "notes": "Keep full-width Shift-JIS; patched in-place by memcpy offsets in save builder"
+ }
+]
