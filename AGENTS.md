@@ -13,7 +13,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Seen:     `python -X utf8 tools/phase8.py` (smoke, tour younger than the build, every subtitle and picture seen, review verdicts; `--sheets` after a tour)
 - Smoke:    `python -X utf8 tools/smoke.py` (all 4 built discs in parallel; `--original` boots the dumps, `--disc N` picks one)
 - One run:  `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" "<disc>.cue" --out work/qa/<name> --frames 5400 --shot-every 300 --sheet`
-- Release:  `python -X utf8 tools/release.py --version X.Y` (planned, phase 9; never publish without the user)
+- Release:  `python -X utf8 tools/release.py --version X.Y` (-> release/; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 
 ## Paths
