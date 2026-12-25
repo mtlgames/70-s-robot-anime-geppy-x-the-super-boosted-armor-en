@@ -8,6 +8,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
   no file moves. It found that redrawn archives came out shorter and pulled later files forward; they are now padded to
   their old length (`gfx.py stage_files`). Two new ways to clear lettering in a picture: `synth` (patches over textured
   art) and `radial` (a lens flare), both in the `gfx.py` docstring.
+  The phase 7 review (2026-12-26) failed on two Important points, both fixed: `check.py` now runs `batches.py lint` and
+  `width_gate.py` (`phase7.py` the gate too), and `BG_B_310`/`345`/`347` are redrawn clean (new in `gfx.py`: a synth
+  `avoid` rectangle, a `poly` that copies art with `@dx,dy`). Its five Minors are open and do not block: `romcheck.py`
+  trusts staged files and misses unwritten movies; `engine.py`/`extract.py` do not assert original bytes before
+  patching; card texts allow `\ ~ @`; `EYE_K_907`'s short name is not in D17 (settle with the card order, phase 8);
+  `gfx.py` does not pin Pillow's layout engine.
 - **Everything is in English and reviewed:** 2136 subtitle cues (`script/movies.tsv`, `script/voices.tsv`), the memory card
   texts, about 620 pictures (`script/gfx/*.json`, drawn by `tools/gfx.py`, whose docstring is the manual). One command
   proves it: `python -X utf8 tools/phase6.py` (text lint; the real cues placed in every movie and in ENG.BIN on each disc;

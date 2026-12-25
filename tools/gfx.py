@@ -17,9 +17,11 @@ The English is in script/gfx/<group>.json: {"entries": [entry, ...]}. No picture
                                   the colour of the lettering (default white)
            [x, y, w, h, "from", id, sx, sy]  copied from the picture `id`, whose rectangle starts at (sx, sy)
            [x, y, w, h, "#rrggbb"] filled with that colour;  [x, y, w, h, "clear"] made transparent
-           ["poly", "#rrggbb", "x,y x,y x,y ..."]  the same for a tilted board: the polygon and its edges are filled
+           ["poly", "#rrggbb", "x,y x,y x,y ..."]  the same for a tilted board: the polygon and its edges are filled;
+                                  "@dx,dy" in place of the colour copies the picture's own art from that far away
            ["synth", [x, y, w, h, colour], ...]  textured art: the lettering of that colour (null = white, "all" = the
-                                  whole rectangle) is refilled with patches copied from the untouched art nearby
+                                  whole rectangle) is refilled with patches copied from the untouched art nearby;
+                                  colour "avoid" only keeps a rectangle from being copied (art that must not recur)
            ["radial", cx, cy, r, [[x, y, w, h], ...], [[x, y, w, h], ...]]  a lens flare round (cx, cy): the first
                                   rectangles' pixels within r are refilled from clean pixels at the same distance, never
                                   from the second rectangles
@@ -176,7 +178,7 @@ def region(rule, shape):
         return np.asarray(canvas) > 0
     out = np.zeros(shape, bool)
     if rule[0] in ("synth", "radial"):
-        for x, y, w, h, *_ in (rule[1:] if rule[0] == "synth" else rule[4]):
+        for x, y, w, h, *_ in ([r for r in rule[1:] if r[4] != "avoid"] if rule[0] == "synth" else rule[4]):
             out[y:y + h, x:x + w] = True
         return out if rule[0] == "synth" else out & disc(shape, *rule[1:4])
     x, y, w, h = rule[:4]
@@ -194,12 +196,16 @@ def synth(pic, rects, reach=4, search=40):
     that best matches what is already known round it (Efros and Leung), so the grain of the art carries on."""
     rgb = pic.rgb[pic.px].astype(np.float64)
     bad = np.zeros(pic.px.shape, bool)
+    keep_out = np.zeros(pic.px.shape, bool)
     for x, y, w, h, ink in rects:
-        bad[y:y + h, x:x + w] |= True if ink == "all" else lettering(rgb, ink)[y:y + h, x:x + w]
+        if ink == "avoid":
+            keep_out[y:y + h, x:x + w] = True
+        else:
+            bad[y:y + h, x:x + w] |= True if ink == "all" else lettering(rgb, ink)[y:y + h, x:x + w]
     height, width, size = *bad.shape, 2 * reach + 1
     img = np.pad(rgb.astype(np.float32), ((reach, reach), (reach, reach), (0, 0)), mode="reflect")
     known = np.pad(~bad, reach, mode="reflect")
-    clean = sliding_window_view(~bad, (size, size)).all((2, 3))        # where a source patch may start
+    clean = sliding_window_view(~(bad | keep_out), (size, size)).all((2, 3))   # where a source patch may start
     patches = sliding_window_view(rgb.astype(np.float32), (size, size, 3))[:, :, 0]
     todo = bad.copy()
     while todo.any():
@@ -259,7 +265,15 @@ def wipe(pic, rule, twins=(), others=None):
     if rule[0] == "poly":
         if any(not (0 <= x < width and 0 <= y < height) for x, y in corners(rule)):
             raise ValueError(f"clear {rule[2]} is outside the {width} x {height} picture")
-        pic.px[region(rule, pic.px.shape)] = pic.nearest(colour(rule[1])[None])[0]
+        mask = region(rule, pic.px.shape)
+        if not rule[1].startswith("@"):
+            pic.px[mask] = pic.nearest(colour(rule[1])[None])[0]
+            return
+        dx, dy = map(int, rule[1][1:].split(","))
+        ys, xs = np.nonzero(mask)
+        if not (0 <= xs.min() + dx and xs.max() + dx < width and 0 <= ys.min() + dy and ys.max() + dy < height):
+            raise ValueError(f"clear {rule}: the source of the polygon is outside the picture")
+        pic.px[ys, xs] = pic.px[ys + dy, xs + dx]
         return
     x, y, w, h = rule[:4]
     how = rule[4] if len(rule) > 4 else "rim"

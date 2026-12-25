@@ -3,9 +3,9 @@
 Small things reviews left open. Tick a line when it is done or ruled out; phase 7 ends with none open.
 
 ## Pictures
-- [x] BG_B_310 - the rebuilt lower half of the flare is slightly squared off, and a faint darker rectangle shows under the title -> fixed: flare refilled radially (`radial` rule)
-- [x] BG_B_347 - straight edges of copied foliage round the heart, blotches at the lower left of the wing -> fixed: foliage and wing refilled with patch synthesis (`synth` rule)
-- [x] BG_B_345 - pale flat patch at the lower-left tip of the wing -> fixed: `synth` rule
+- [x] BG_B_310 - the rebuilt lower half of the flare is slightly squared off, and a faint darker rectangle shows under the title -> fixed: flare refilled radially (`radial` rule), black sky transparent as in the original, no black blocks over the flare or the glow
+- [x] BG_B_347 - straight edges of copied foliage round the heart, blotches at the lower left of the wing -> fixed: `synth` on lettering colours only (the wing kept out of its sources), art copied over the last mesh (`@dx,dy` polygon), the hidden foot of the wing and the heart drawn with `poly` rules
+- [x] BG_B_345 - pale flat patch at the lower-left tip of the wing -> fixed: the hidden foot of the wing drawn with `flat` and `poly` rules
 - [x] BG_B_342 - faint patch edges in the haze between WILD and JOHN -> ruled out: faint; patch synthesis gave a worse block in the haze
 - [x] BG_B_340 - soft patch behind the old lettering -> fixed: `synth` rule
 - [x] BG_B_071 - streaks behind the old lettering -> ruled out: faint; patch synthesis was no better

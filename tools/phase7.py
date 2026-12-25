@@ -1,6 +1,7 @@
 """phase7.py: is everything inserted, fitting and checked? Exit 0 only when phase 7's done-when holds:
 
 - phase6.py: text lint (with control codes), cues and card texts placed on all four discs, pictures, story verdicts
+- tools/width_gate.py: every line of the English fits its box
 - the tests
 - tools/build.py builds the four discs, and tools/romcheck.py finds no write outside what may change
 - docs/polish.md has no unticked line"""
@@ -10,8 +11,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 PY = [sys.executable, "-X", "utf8"]
-STEPS = [("phase 6", ["tools/phase6.py"]), ("tests", ["-m", "pytest", "-q", "tests"]), ("build", ["tools/build.py"]),
-         ("writes", ["tools/romcheck.py"])]
+STEPS = [("phase 6", ["tools/phase6.py"]), ("box gate", ["tools/width_gate.py"]), ("tests", ["-m", "pytest", "-q", "tests"]),
+         ("build", ["tools/build.py"]), ("writes", ["tools/romcheck.py"])]
 
 
 def main():
