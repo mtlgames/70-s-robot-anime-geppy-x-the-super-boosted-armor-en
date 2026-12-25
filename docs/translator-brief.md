@@ -29,7 +29,8 @@ Voice cues (12-digit ids) are heard during a stage: judge the speaker from the w
 - `^` as the first letter puts the cue at the top of the screen: use it for songs whose lyrics or credits are burned in
   at the bottom, and wherever Japanese is burned in at the bottom.
 - `-` leaves the cue out: invented text, wordless shouts and laughter, an exact echo of the cue before, and songs sung
-  while a stage is being played (voice cues). Songs inside movies are translated, as singable-sounding plain lyrics.
+  while a stage is being played (voice cues). Exceptions, which get English: a villain's laugh that opens or closes a scene on
+  its own, and an announcement repeated on purpose. Songs inside movies are translated, as singable-sounding plain lyrics.
 - A sentence cut across cues: make each piece read in sequence. Don't move information to an earlier cue.
 - Two speakers in one cue: `-Line one.|-Line two.`
 

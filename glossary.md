@@ -101,6 +101,18 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 荒野のワイルドジョン | Wild John of the Wasteland | - | | |
 | B級ロボット大作戦 | B-Grade Robot Great Battle | - | | |
 | アローマ | Aroma | - | the maker | |
+| ビースト軍団 | Beast army / army of Space Beasts / Beast Legions | - | "Beast Legions" only in Devin's own proclamations; the narrator's 突然地球を侵略し始めた宇宙ビースト軍団 is always "the army of Space Beasts that had suddenly begun to invade the Earth" | |
+| 台風投げ | Typhoon Throw | - | attacks from the library pages: スクリューアタック -> Screw Attack, エックスリムーブ -> X Remove, マグマ大爆発投げ -> Magma Great Explosion Throw | |
+| ファイヤー剣 | Fire Sword | - | 天誅唐竹落とし -> Heaven's Judgment Bamboo Drop | |
+| ラブリーエンジェルパンチ | Lovely Angel Punch | - | Romi; ものすごい通天閣パンチ -> Tremendous Tsutenkaku Punch | |
+| サンダースマッシュ | Thunder Smash | - | Finale 2; 超六甲山おとし -> Super Rokko Otoshi | |
+| シャイニングハート | Shining Heart | - | the last attack, Finale 1 | |
+| シャインクラッシュ | Shine Crash | - | theme song; X Beam, X Drill, X Fire like X Missile | |
+| スタービースト | Star Beast | - | Star Geppies; スーパーデストロイ爆弾 -> Super Destroy Bomb, 地球破壊砲 -> Earth Destruction Cannon | |
+| R64作戦 | Operation R-64 | - | | |
+| 宇宙ロケットセンター | Space Rocket Center | - | 議会 -> the Diet | |
+| くるぶし玉太郎 | Tamataro Kurubushi | - | election winner; くるぶし村 -> Kurubushi Village, Aroma County; くるぶし合金 -> Kurubushi Alloy | |
+| あさってのクルブシ | Kurubushi of the Day After Tomorrow | - | Ashita no Joe parody; なみだ橋 -> Bridge of Tears, クルブシ野球軍 -> Kurubushi Baseball Team | |
 
 ## Machines (stage cards, library)
 | JP | EN | max | notes | Avoid |

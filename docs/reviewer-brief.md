@@ -3,7 +3,8 @@
 The text is subtitles (movies and in-stage voices) and text drawn in pictures. The game parodies a 1970s super robot TV
 show with a straight face. The JP of subtitle cues is speech recognition: full of mishearings, and the translator was
 told to reconstruct what is really said, so judge the English against the most plausible spoken line, not the literal
-transcript. `-` = left out on purpose (invented text over music, songs in stages). `|` breaks a line or separates
+transcript. `-` = left out on purpose (invented text over music, songs in stages, wordless shouts and laughter in passing, the same
+line heard twice by the recogniser); report one only when a real line is lost. `|` breaks a line or separates
 labels; a leading `^` moves a cue to the top.
 
 You review one batch of a JP->English fan translation. Read-only: no edits, no git, no subagents.

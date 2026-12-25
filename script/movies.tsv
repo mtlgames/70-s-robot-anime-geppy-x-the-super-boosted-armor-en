@@ -1,722 +1,726 @@
 id	start	end	jp	en
-BANDAX1S.STR:1	0.00	2.00	ドゥーン!	
-BANDAX1S.STR:2	6.00	8.00	なんだこいつは!	
-BANDAX1S.STR:3	8.00	11.00	これまでの宇宙ビーストと違うで!	
-BANDAX1S.STR:4	11.00	12.00	うわぁ!	
-BANDAX1S.STR:5	12.00	14.00	はっはっはっはっは!	
-BANDAX1S.STR:6	14.00	17.00	私はビーストの大幹部!	
-BANDAX1S.STR:7	17.00	19.00	メテオ防具なのだ!	
-BANDAX1S.STR:8	19.00	20.00	バンだよ!	
-BANDAX1S.STR:9	20.00	23.00	お前の力、存分に振るうがいい!	
-BANDAX1S.STR:10	23.00	24.00	ははっ!	
-BANDAX1S.STR:11	24.00	25.00	メッ!	
-BANDAX1S.STR:12	25.00	28.00	メテオ防具やて!	
-BANDAX1S.STR:13	29.02	31.54	大幹部だかおいちょこ部だか知らないが	
-BANDAX1S.STR:14	31.62	32.78	やってやるぜ	
-BANDAX1S.STR:15	32.78	33.94	来るがいい	
-BANDAX1S.STR:16	34.04	35.34	ケッピーX	
-BANDAX2S.STR:1	0.00	4.25	な、なんだコイツは!?	
-BANDAX2S.STR:2	4.88	6.66	な、なんだこいつは!	
-BANDAX2S.STR:3	8.20	10.82	これまでの宇宙ビーストと違うで!	
-BANDAX2S.STR:4	10.82	13.52	アッハハハハハ!	
-BANDAX2S.STR:5	13.52	18.58	わたしはビーストの大観、メテオボーグなのだ!	
-BANDAX2S.STR:6	18.58	22.88	バンダよ。おまえの力、存分に振るうがいい。	
-BANDAX2S.STR:7	22.88	23.88	ハハ!	
-BANDAX2S.STR:8	25.32	27.42	メテオ防具やって	
-BANDAX2S.STR:9	28.14	32.68	面白え大幹部だか何だか知らないがやってやるぜ	
-BANDAX2S.STR:10	32.86	34.10	来るがいい	
-BANDAX2S.STR:11	34.14	35.52	ケッピーX	
-BANDAX3S.STR:1	0.00	4.25	な、なんだこいつは!?	
-BANDAX3S.STR:2	5.00	6.82	な、なんだこいつは!	
-BANDAX3S.STR:3	8.02	10.36	これまでの宇宙ビーストと違うぞ!	
-BANDAX3S.STR:4	13.98	18.72	私はビーストの大幹部、メテオボーグなのだ!	
-BANDAX3S.STR:5	18.72	23.44	バンダよ、お前の力、存分に振るうがいい。	
-BANDAX3S.STR:6	23.44	25.88	おもしれえ	
-BANDAX3S.STR:7	25.88	27.26	面白え!	
-BANDAX3S.STR:8	28.56	31.76	大幹部だか何だか知らないがやってやるぜ	
-BANDAX3S.STR:9	31.76	32.78	来るがいい	
-BANDAX3S.STR:10	32.78	35.40	来るがいいケッピーX	
-BDBA_X1S.STR:1	6.80	7.80	見ろ!	
-BDBA_X1S.STR:2	8.46	10.30	な、なんやてぃ?	
-BDBA_X1S.STR:3	13.92	14.84	甘い!	
-BDBA_X1S.STR:4	14.84	16.50	甘いわけ、PX!	
-BDBA_X1S.STR:5	16.60	18.18	行くぞ、弟よ!	
-BDBA_X1S.STR:6	18.18	19.22	おう!	
-BDBA_X1S.STR:7	19.22	21.82	任せとけ、兄者!	
-BDBA_X1S.STR:8	22.72	25.48	兄弟フィールド!	
-BDBA_X2S.STR:1	0.00	3.12	うわああああ!!	
-BDBA_X2S.STR:2	5.18	7.18	や、やったぞ!	
-BDBA_X2S.STR:3	7.22	9.08	まだよ、見て!	
-BDBA_X2S.STR:4	9.10	11.16	な、なんやって!	
-BDBA_X2S.STR:5	11.60	13.82	フ、アハハハハハ	
-BDBA_X2S.STR:6	13.82	16.54	甘い、甘いわゲッP-X!	
-BDBA_X2S.STR:7	16.62	18.14	いくぞ!弟よ!	
-BDBA_X2S.STR:8	18.14	21.82	おう!任せとけ、兄じゃ!	
-BDBA_X2S.STR:9	22.48	25.40	兄弟ビーム!	
-BDBA_X2S.STR:10	30.00	32.00	ああああああああああ	
-BDBA_X3S.STR:1	0.00	4.80	ああああああああああああああああああああああああああ	
-BDBA_X3S.STR:2	4.80	7.20	いや、やったぞ	
-BDBA_X3S.STR:3	7.20	9.00	いや、見ろ!	
-BDBA_X3S.STR:4	9.00	11.40	な、何よこれ!	
-BDBA_X3S.STR:5	11.40	14.10	ふっ、アハハハハハ!	
-BDBA_X3S.STR:6	14.10	16.82	甘い、甘いわけPX!	
-BDBA_X3S.STR:7	16.82	18.10	行くぞ!弟よ!	
-BDBA_X3S.STR:8	18.10	20.60	おう!任せとけ!	
-BDBA_X3S.STR:9	20.60	21.84	兄者!	
-BDBA_X3S.STR:10	22.48	26.10	兄弟フィールド!	
-BDBA_X3S.STR:11	30.00	32.00	AHHHHHHHHHHHHHHHHHH	
-CG_OPNGS.STR:1	0.00	5.50	10-9-8-7-6-5-4-3	
-CG_OPNGS.STR:2	5.50	8.34	作詞・作曲・編	
-CG_OPNGS.STR:3	10.22	11.22	曲 初音ミ	
-CG_OPNGS.STR:4	13.24	14.24	ク	
-CG_OPNGS.STR:5	19.00	22.25	お疲れ様でした	
-CG_OPNGS.STR:6	56.60	58.84	おつかれさまでした	
-CG_OPNGS.STR:7	79.00	83.75	DXDN9N7654399	
-CG_OPNGS.STR:8	86.78	89.53	DXDNX	
-CG_OPNGS.STR:9	90.02	91.16	エックス	
-CGK_CM1S.STR:1	0.00	3.88	今完成する無敵のスーパーマシーン	
-CGK_CM1S.STR:2	3.88	9.78	今完成する無敵のスーパーマシーン、エックスパーエンジン。	
-CGK_CM1S.STR:3	12.38	15.32	君の手で地球を守れ。	
-CGK_CM1S.STR:4	16.52	18.92	X1号発売中。	
-CGK_CM2S.STR:1	0.66	3.76	今完成する無敵のスーパーマシン。	
-CGK_CM2S.STR:2	4.44	8.78	脅威の各関節可動、完全分離合体ギミック。	
-CGK_CM2S.STR:3	9.48	12.80	くるぶし号機モンタロウ、発売中!	
-CHG_F_1S.STR:1	0.00	3.32	チェンジファイヤー、パワーオン!	
-CHG_F_2S.STR:1	0.00	2.88	変わるわよ!チェンジエックスサンダー!	
-CHG_F_3S.STR:1	0.00	4.12	いくよー!チェンジトルネード!	
-CHG_M_1S.STR:1	0.00	1.74	チェンジファイヤー!	
-CHG_M_1S.STR:2	1.90	3.26	レッツゴー!	
-CHG_M_2S.STR:1	0.00	2.44	チェンジサンダーカモン!	
-CHG_M_3S.STR:1	0.00	3.08	チェンジトルネードジャー、やったぜ!	
-CHG_X1S.STR:1	0.00	2.82	行くぜ!チェンジエックスワン!	
-CHG_X1S.STR:2	2.82	4.14	レッツゴー!	
-d1_CHG_X2S.STR:1	0.00	2.94	チェンジエックスツー、カモン!	
-d1_CHG_X3S.STR:1	0.00	3.16	チェンジエックススリー、行くでー!	
-d2_CHG_X2S.STR:1	0.00	2.94	チェンジエックスツー、カモン!	
-d2_CHG_X3S.STR:1	0.00	3.16	チェンジエックススリー、行くでー!	
-DEV1_X1S.STR:1	9.30	13.80	ゲッピーXの処分	
-DEV1_X1S.STR:2	25.48	30.00	妥当でPXの任務を果たせなかったばかりか	
-DEV1_X1S.STR:3	30.00	35.82	やったばかりか、神たる私が向かった罰を、存分に討てもいい!	
-DEV1_X1S.STR:4	35.82	37.22	デビ…様…	
-DEV1_X1S.STR:5	37.22	38.22	やめろ!	
-DEV1_X1S.STR:6	38.24	41.06	誰が何と言おうと、お前はユウコだ!	
-DEV1_X2S.STR:1	9.30	13.80	ゲッピーXの処分	
-DEV1_X2S.STR:2	25.48	30.00	妥当でPXの任務を果たせなかったばかりか	
-DEV1_X2S.STR:3	30.00	35.82	やったばかりか、神たる私が向かった罰を、存分に討てもいい!	
-DEV1_X2S.STR:4	35.82	37.22	デビ…様…	
-DEV1_X2S.STR:5	37.22	38.22	やめろ!	
-DEV1_X2S.STR:6	38.24	41.06	誰が何と言おうと、お前はユウコだ!	
-DEV1_X3S.STR:1	9.30	13.80	ゲッピーXの処分	
-DEV1_X3S.STR:2	25.48	30.00	妥当でPXの任務を果たせなかったばかりか	
-DEV1_X3S.STR:3	30.00	35.82	やったばかりか、神たる私が向かった罰を、存分に討てもいい!	
-DEV1_X3S.STR:4	35.82	37.22	デビ…様…	
-DEV1_X3S.STR:5	37.22	38.22	やめろ!	
-DEV1_X3S.STR:6	38.24	41.06	誰が何と言おうと、お前はユウコだ!	
-DEV3S.STR:1	0.00	3.38	これで、勝ったと思うなよ!	
-DEV_X20S.STR:1	3.28	6.24	若者たち、この私に任せなさい	
-DEV_X20S.STR:2	7.08	10.92	私の体には超熱核融合炉が組み込まれている	
-DEV_X20S.STR:3	10.92	14.02	これをあのバーリアにぶつければ	
-DEV_X20S.STR:4	14.78	17.16	さらばだ、若者たちよ	
-DEV_X21S.STR:1	0.00	2.08	おのれ!	
-DEV_X21S.STR:2	2.16	7.70	わたしの真の威力を、とくと思い知るがゆえは!	
-DRES_CMS.STR:1	0.00	1.66	野菜嫌だよー!	
-DRES_CMS.STR:2	2.48	6.50	そんな時はゲッP-Xドレッシング。	
-DRES_CMS.STR:3	6.50	10.88	人影でオシャレなサラダに大変身!	
-DRES_CMS.STR:4	11.24	12.60	本当だー!	
-DRES_CMS.STR:5	13.06	15.98	これならお野菜も大好きやね。	
-DRES_CMS.STR:6	15.98	18.64	バニラ味も新発売だね。	
-EARQ_CMS.STR:1	0.00	1.86	予算やだよー。	
-EARQ_CMS.STR:2	2.38	3.88	そんなときは。	
-EARQ_CMS.STR:3	4.00	5.00	ビュー!	
-EIGABANS.STR:1	0.00	4.75	作詞・作曲・編曲 初音ミク	
-EIGABANS.STR:2	29.98	36.16	愛する者を守るために 躊躇いも涙も捨て	
-EIGABANS.STR:3	36.16	40.38	命を懸ける	
-EIGABANS.STR:4	42.72	48.10	悪を砕くぞ エクスロイル	
-EIGABANS.STR:5	48.10	54.38	キリスト軍団 殲滅だ	
-EIGABANS.STR:6	55.38	61.00	夏に手の命燃やして 火	
-EIGABANS.STR:7	62.78	66.14	に染んだ鋼の心	
-EIGABANS.STR:8	68.42	73.16	輝く未来 その手で掴め 結節を	
-EIGABANS.STR:9	74.66	77.16	インフィニック	
-EIGABANS.STR:10	78.50	79.50	ス	
-EIGABANS.STR:11	87.90	93.48	立ち上がれ 勇気を胸に 走	
-EIGABANS.STR:12	94.92	98.84	り出せ 俺は負けない	
-EIGABANS.STR:13	100.80	107.04	平和砕く 悪の使者を 迎え撃つぜ 無敵のパワ	
-EIGABANS.STR:14	107.04	111.34	ー 真っ赤に燃える	
-EIGABANS.STR:15	116.96	122.14	闇を切り裂け ゲッピービーム	
-EIGABANS.STR:16	122.16	128.80	今だとどめのシャインガー	
-EIGABANS.STR:17	130.52	135.44	三つの誓い合わせて 合	
-EIGABANS.STR:18	137.22	140.56	体だ不滅の力	
-EIGABANS.STR:19	142.72	147.52	さあ 青い地球の未来のために 行くぞ	
+BANDAX1S.STR:1	0.00	2.00	ドゥーン!	-
+BANDAX1S.STR:2	6.00	8.00	なんだこいつは!	What is this thing?
+BANDAX1S.STR:3	8.00	11.00	これまでの宇宙ビーストと違うで!	This ain't like them other Space Beasts!
+BANDAX1S.STR:4	11.00	12.00	うわぁ!	-
+BANDAX1S.STR:5	12.00	14.00	はっはっはっはっは!	-
+BANDAX1S.STR:6	14.00	17.00	私はビーストの大幹部!	I am a senior officer of the Beasts,
+BANDAX1S.STR:7	17.00	19.00	メテオ防具なのだ!	a Meteoborg!
+BANDAX1S.STR:8	19.00	20.00	バンだよ!	Banda,
+BANDAX1S.STR:9	20.00	23.00	お前の力、存分に振るうがいい!	unleash your power to the fullest.
+BANDAX1S.STR:10	23.00	24.00	ははっ!	As you command!
+BANDAX1S.STR:11	24.00	25.00	メッ!	A M-
+BANDAX1S.STR:12	25.00	28.00	メテオ防具やて!	A Meteoborg, ya say!?
+BANDAX1S.STR:13	29.02	31.54	大幹部だかおいちょこ部だか知らないが	High officer, high roller, whatever!
+BANDAX1S.STR:14	31.62	32.78	やってやるぜ	Let's do it!
+BANDAX1S.STR:15	32.78	33.94	来るがいい	Then come,
+BANDAX1S.STR:16	34.04	35.34	ケッピーX	Geppy-X!
+BANDAX2S.STR:1	0.00	4.25	な、なんだコイツは!?	-
+BANDAX2S.STR:2	4.88	6.66	な、なんだこいつは!	Wh-What is this thing!?
+BANDAX2S.STR:3	8.20	10.82	これまでの宇宙ビーストと違うで!	This ain't like them other Space Beasts!
+BANDAX2S.STR:4	10.82	13.52	アッハハハハハ!	-
+BANDAX2S.STR:5	13.52	18.58	わたしはビーストの大観、メテオボーグなのだ!	I am a senior officer of the Beasts,|a Meteoborg!
+BANDAX2S.STR:6	18.58	22.88	バンダよ。おまえの力、存分に振るうがいい。	Banda, unleash your power|to the fullest.
+BANDAX2S.STR:7	22.88	23.88	ハハ!	As you command!
+BANDAX2S.STR:8	25.32	27.42	メテオ防具やって	A M-Meteoborg, ya say!?
+BANDAX2S.STR:9	28.14	32.68	面白え大幹部だか何だか知らないがやってやるぜ	Now we're talking! Senior officer|or whatever you are, let's do it!
+BANDAX2S.STR:10	32.86	34.10	来るがいい	Then come,
+BANDAX2S.STR:11	34.14	35.52	ケッピーX	Geppy-X!
+BANDAX3S.STR:1	0.00	4.25	な、なんだこいつは!?	-
+BANDAX3S.STR:2	5.00	6.82	な、なんだこいつは!	Wh-What is this thing!?
+BANDAX3S.STR:3	8.02	10.36	これまでの宇宙ビーストと違うぞ!	This is no ordinary Space Beast.
+BANDAX3S.STR:4	13.98	18.72	私はビーストの大幹部、メテオボーグなのだ!	I am a senior officer of the Beasts,|a Meteoborg!
+BANDAX3S.STR:5	18.72	23.44	バンダよ、お前の力、存分に振るうがいい。	Banda, unleash your power|to the fullest.
+BANDAX3S.STR:6	23.44	25.88	おもしれえ	As you command!
+BANDAX3S.STR:7	25.88	27.26	面白え!	Now we're talking!
+BANDAX3S.STR:8	28.56	31.76	大幹部だか何だか知らないがやってやるぜ	Senior officer or whatever you are,|let's do it!
+BANDAX3S.STR:9	31.76	32.78	来るがいい	Then come,
+BANDAX3S.STR:10	32.78	35.40	来るがいいケッピーX	Geppy-X!
+BDBA_X1S.STR:1	6.80	7.80	見ろ!	No, look.
+BDBA_X1S.STR:2	8.46	10.30	な、なんやてぃ?	Wh-What the heck!?
+BDBA_X1S.STR:3	13.92	14.84	甘い!	Too soft!
+BDBA_X1S.STR:4	14.84	16.50	甘いわけ、PX!	Too soft, Geppy-X!
+BDBA_X1S.STR:5	16.60	18.18	行くぞ、弟よ!	Let's go, Brother!
+BDBA_X1S.STR:6	18.18	19.22	おう!	Right!
+BDBA_X1S.STR:7	19.22	21.82	任せとけ、兄者!	Leave it to me, Brother!
+BDBA_X1S.STR:8	22.72	25.48	兄弟フィールド!	Brother Beam!
+BDBA_X2S.STR:1	0.00	3.12	うわああああ!!	-
+BDBA_X2S.STR:2	5.18	7.18	や、やったぞ!	W-We did it!
+BDBA_X2S.STR:3	7.22	9.08	まだよ、見て!	Not yet! Look!
+BDBA_X2S.STR:4	9.10	11.16	な、なんやって!	Wh-What the heck!?
+BDBA_X2S.STR:5	11.60	13.82	フ、アハハハハハ	-
+BDBA_X2S.STR:6	13.82	16.54	甘い、甘いわゲッP-X!	Too soft! Too soft, Geppy-X!
+BDBA_X2S.STR:7	16.62	18.14	いくぞ!弟よ!	Let's go, Brother!
+BDBA_X2S.STR:8	18.14	21.82	おう!任せとけ、兄じゃ!	Right! Leave it to me, Brother!
+BDBA_X2S.STR:9	22.48	25.40	兄弟ビーム!	Brother Beam!
+BDBA_X2S.STR:10	30.00	32.00	ああああああああああ	-
+BDBA_X3S.STR:1	0.00	4.80	ああああああああああああああああああああああああああ	-
+BDBA_X3S.STR:2	4.80	7.20	いや、やったぞ	W-We did it!
+BDBA_X3S.STR:3	7.20	9.00	いや、見ろ!	No, look.
+BDBA_X3S.STR:4	9.00	11.40	な、何よこれ!	Wh-What is this!?
+BDBA_X3S.STR:5	11.40	14.10	ふっ、アハハハハハ!	-
+BDBA_X3S.STR:6	14.10	16.82	甘い、甘いわけPX!	Too soft! Too soft, Geppy-X!
+BDBA_X3S.STR:7	16.82	18.10	行くぞ!弟よ!	Let's go, Brother!
+BDBA_X3S.STR:8	18.10	20.60	おう!任せとけ!	Right! Leave it to me,
+BDBA_X3S.STR:9	20.60	21.84	兄者!	Brother!
+BDBA_X3S.STR:10	22.48	26.10	兄弟フィールド!	Brother Beam!
+BDBA_X3S.STR:11	30.00	32.00	AHHHHHHHHHHHHHHHHHH	-
+CG_OPNGS.STR:1	0.00	5.50	10-9-8-7-6-5-4-3	-
+CG_OPNGS.STR:2	5.50	8.34	作詞・作曲・編	-
+CG_OPNGS.STR:3	10.22	11.22	曲 初音ミ	-
+CG_OPNGS.STR:4	13.24	14.24	ク	-
+CG_OPNGS.STR:5	19.00	22.25	お疲れ様でした	Geppy! Geppy! Geppy!
+CG_OPNGS.STR:6	56.60	58.84	おつかれさまでした	-
+CG_OPNGS.STR:7	79.00	83.75	DXDN9N7654399	-
+CG_OPNGS.STR:8	86.78	89.53	ゲッP、ゲッP、ゲッP	Geppy! Geppy! Geppy!
+CG_OPNGS.STR:9	90.02	91.16	エックス	X!
+CGK_CM1S.STR:1	0.00	3.88	今完成する無敵のスーパーマシーン	-
+CGK_CM1S.STR:2	3.88	9.78	今完成する無敵のスーパーマシーン、エックスパーエンジン。	Completed at last: the invincible|super machine, X-One!
+CGK_CM1S.STR:3	12.38	15.32	君の手で地球を守れ。	Protect the Earth|with your own hands!
+CGK_CM1S.STR:4	16.52	18.92	X1号発売中。	^X Unit 1, now on sale!
+CGK_CM2S.STR:1	0.66	3.76	今完成する無敵のスーパーマシン。	Completed at last: the|invincible super machine!
+CGK_CM2S.STR:2	4.44	8.78	脅威の各関節可動、完全分離合体ギミック。	Astounding! Every joint moves, and it|splits and combines completely!
+CGK_CM2S.STR:3	9.48	12.80	くるぶし号機モンタロウ、発売中!	^Kurubushi Alloy Montaro,|now on sale!
+CHG_F_1S.STR:1	0.00	3.32	チェンジファイヤー、パワーオン!	Change! Fire! Power on!
+CHG_F_2S.STR:1	0.00	2.88	変わるわよ!チェンジエックスサンダー!	Switching forms!|Change! X Thunder!
+CHG_F_3S.STR:1	0.00	4.12	いくよー!チェンジトルネード!	Here I gooo!|Change! Tornado!
+CHG_M_1S.STR:1	0.00	1.74	チェンジファイヤー!	Change! Fire!
+CHG_M_1S.STR:2	1.90	3.26	レッツゴー!	Let's go!
+CHG_M_2S.STR:1	0.00	2.44	チェンジサンダーカモン!	Change! Thunder! Come on!
+CHG_M_3S.STR:1	0.00	3.08	チェンジトルネードジャー、やったぜ!	Change! Tornado!|I'm gonna let 'em have it!
+CHG_X1S.STR:1	0.00	2.82	行くぜ!チェンジエックスワン!	Here I go!|Change! X-One!
+CHG_X1S.STR:2	2.82	4.14	レッツゴー!	Let's go!
+d1_CHG_X2S.STR:1	0.00	2.94	チェンジエックスツー、カモン!	Change! X-Two! Come on!
+d1_CHG_X3S.STR:1	0.00	3.16	チェンジエックススリー、行くでー!	Change! X-Three!|Here we gooo!
+d2_CHG_X2S.STR:1	0.00	2.94	チェンジエックスツー、カモン!	Change! X-Two! Come on!
+d2_CHG_X3S.STR:1	0.00	3.16	チェンジエックススリー、行くでー!	Change! X-Three!|Here we go!
+DEV1_X1S.STR:1	9.30	13.80	ゲッピーXの処分	You have done well to come|this far, pilots of Geppy-XX.
+DEV1_X1S.STR:2	25.48	30.00	妥当でPXの任務を果たせなかったばかりか	Not only did you fail in|your mission to destroy Geppy-X,
+DEV1_X1S.STR:3	30.00	35.82	やったばかりか、神たる私が向かった罰を、存分に討てもいい!	you turned on me, a god! Suffer|your punishment to the full!
+DEV1_X1S.STR:4	35.82	37.22	デビ…様…	Lord... Devin...
+DEV1_X1S.STR:5	37.22	38.22	やめろ!	Stop it!
+DEV1_X1S.STR:6	38.24	41.06	誰が何と言おうと、お前はユウコだ!	I don't care what anyone says.|You are Yuko!
+DEV1_X2S.STR:1	9.30	13.80	ゲッピーXの処分	You have done well to come|this far, pilots of Geppy-XX.
+DEV1_X2S.STR:2	25.48	30.00	妥当でPXの任務を果たせなかったばかりか	Not only did you fail in|your mission to destroy Geppy-X,
+DEV1_X2S.STR:3	30.00	35.82	やったばかりか、神たる私が向かった罰を、存分に討てもいい!	you turned on me, a god! Suffer|your punishment to the full!
+DEV1_X2S.STR:4	35.82	37.22	デビ…様…	Lord... Devin...
+DEV1_X2S.STR:5	37.22	38.22	やめろ!	Stop it!
+DEV1_X2S.STR:6	38.24	41.06	誰が何と言おうと、お前はユウコだ!	I don't care what anyone says.|You are Yuko!
+DEV1_X3S.STR:1	9.30	13.80	ゲッピーXの処分	You have done well to come|this far, pilots of Geppy-XX.
+DEV1_X3S.STR:2	25.48	30.00	妥当でPXの任務を果たせなかったばかりか	Not only did you fail in|your mission to destroy Geppy-X,
+DEV1_X3S.STR:3	30.00	35.82	やったばかりか、神たる私が向かった罰を、存分に討てもいい!	you turned on me, a god! Suffer|your punishment to the full!
+DEV1_X3S.STR:4	35.82	37.22	デビ…様…	Lord... Devin...
+DEV1_X3S.STR:5	37.22	38.22	やめろ!	Stop it!
+DEV1_X3S.STR:6	38.24	41.06	誰が何と言おうと、お前はユウコだ!	I don't care what anyone says.|You are Yuko!
+DEV3S.STR:1	0.00	3.38	これで、勝ったと思うなよ!	Do not think that|you have won!
+DEV_X20S.STR:1	3.28	6.24	若者たち、この私に任せなさい	Young ones, leave this to me.
+DEV_X20S.STR:2	7.08	10.92	私の体には超熱核融合炉が組み込まれている	Within my body lies a|super thermonuclear reactor.
+DEV_X20S.STR:3	10.92	14.02	これをあのバーリアにぶつければ	If I hurl it against|that barrier...
+DEV_X20S.STR:4	14.78	17.16	さらばだ、若者たちよ	Farewell, young ones.
+DEV_X21S.STR:1	0.00	2.08	おのれ!	Curse you!
+DEV_X21S.STR:2	2.16	7.70	わたしの真の威力を、とくと思い知るがゆえは!	Now learn to the full|what my true power is!
+DRES_CMS.STR:1	0.00	1.66	野菜嫌だよー!	I don't wanna eat veggies!
+DRES_CMS.STR:2	2.48	6.50	そんな時はゲッP-Xドレッシング。	That's when you need|Geppy-X Dressing!
+DRES_CMS.STR:3	6.50	10.88	人影でオシャレなサラダに大変身!	One splash, and it's|a salad with style!
+DRES_CMS.STR:4	11.24	12.60	本当だー!	^Hey, it's true!
+DRES_CMS.STR:5	13.06	15.98	これならお野菜も大好きやね。	Now you're sure to love|your veggies, too!
+DRES_CMS.STR:6	15.98	18.64	バニラ味も新発売だね。	^Now in vanilla|flavor, too!
+EARQ_CMS.STR:1	0.00	1.86	予算やだよー。	I don't wanna eat veggies!
+EARQ_CMS.STR:2	2.38	3.88	そんなときは。	That's when you need...
+EARQ_CMS.STR:3	4.00	5.00	ビュー!	-
+EIGABANS.STR:1	0.00	4.75	作詞・作曲・編曲 初音ミク	-
+EIGABANS.STR:2	29.98	36.16	愛する者を守るために 躊躇いも涙も捨て	To protect the ones I love,|I cast off doubt and tears alike
+EIGABANS.STR:3	36.16	40.38	命を懸ける	and stake my life on it!
+EIGABANS.STR:4	42.72	48.10	悪を砕くぞ エクスロイル	I'll smash evil down!|X Drill!
+EIGABANS.STR:5	48.10	54.38	キリスト軍団 殲滅だ	The Beast army|is wiped out!
+EIGABANS.STR:6	55.38	61.00	夏に手の命燃やして 火	Three lives burn as one!
+EIGABANS.STR:7	62.78	66.14	に染んだ鋼の心	Transform! Heart of steel!
+EIGABANS.STR:8	68.42	73.16	輝く未来 その手で掴め 結節を	Seize the shining future with|your own hands! Here we go!
+EIGABANS.STR:9	74.66	77.16	インフィニック	Geppy...
+EIGABANS.STR:10	78.50	79.50	ス	...X!
+EIGABANS.STR:11	87.90	93.48	立ち上がれ 勇気を胸に 走	Rise up now, with|courage in your heart!
+EIGABANS.STR:12	94.92	98.84	り出せ 俺は負けない	Break into a run!|I will never lose!
+EIGABANS.STR:13	100.80	107.04	平和砕く 悪の使者を 迎え撃つぜ 無敵のパワ	Evil's envoys come to shatter peace.|I'll meet them with matchless power,
+EIGABANS.STR:14	107.04	111.34	ー 真っ赤に燃える	burning crimson red!
+EIGABANS.STR:15	116.96	122.14	闇を切り裂け ゲッピービーム	Slice through the darkness,|Geppy Beam!
+EIGABANS.STR:16	122.16	128.80	今だとどめのシャインガー	Now! Finish them off!|Shine Crash!!
+EIGABANS.STR:17	130.52	135.44	三つの誓い合わせて 合	Three vows joined as one!
+EIGABANS.STR:18	137.22	140.56	体だ不滅の力	Combine! The power|that never dies!
+EIGABANS.STR:19	142.72	147.52	さあ 青い地球の未来のために 行くぞ	For the future of this|blue Earth, here we go!
 EIGABANS.STR:20	149.16	150.88	G.P.	
 EIGABANS.STR:21	150.88	153.00	Get free!	
 EIGABANS.STR:22	153.16	154.16	X	
-EIGABANS.STR:23	164.16	169.06	燃え上がる 闘志を胸に	
-EIGABANS.STR:24	170.30	175.38	恐れるな 叩け 悪魔を	
-EIGABANS.STR:25	176.94	180.38	愛する者 守るために	
-EIGABANS.STR:26	180.38	187.82	ためらいも涙も捨て 命を賭ける	
-EIGABANS.STR:27	193.40	198.40	悪を砕くぞ エクスドリル	
-EIGABANS.STR:28	199.14	204.88	ビビスト軍団 全滅だ	
-EIGABANS.STR:29	206.60	211.66	熱の命燃やして 変	
-EIGABANS.STR:30	213.54	216.96	身だ 鋼の心	
-EIGABANS.STR:31	219.24	223.82	輝く未来 その手で掴め 行くぞ	
+EIGABANS.STR:23	164.16	169.06	燃え上がる 闘志を胸に	Burn bright now, with|fighting spirit in your heart!
+EIGABANS.STR:24	170.30	175.38	恐れるな 叩け 悪魔を	Have no fear!|Smite the Demons!
+EIGABANS.STR:25	176.94	180.38	愛する者 守るために	To protect the ones I love,
+EIGABANS.STR:26	180.38	187.82	ためらいも涙も捨て 命を賭ける	I cast off doubt and tears alike|and stake my life on it!
+EIGABANS.STR:27	193.40	198.40	悪を砕くぞ エクスドリル	I'll smash evil down!|X Drill!
+EIGABANS.STR:28	199.14	204.88	ビビスト軍団 全滅だ	The Beast army|is wiped out!
+EIGABANS.STR:29	206.60	211.66	熱の命燃やして 変	Three lives burn as one!
+EIGABANS.STR:30	213.54	216.96	身だ 鋼の心	Transform! Heart of steel!
+EIGABANS.STR:31	219.24	223.82	輝く未来 その手で掴め 行くぞ	Seize the shining future with|your own hands! Here we go!
 EIGABANS.STR:32	225.00	228.25	GET P-X	
 EIGABANS.STR:33	228.42	230.16	GPX	
-EIGABANS.STR:34	234.62	239.70	三つの誓い合わせて 合	
-EIGABANS.STR:35	241.62	244.96	体だ 不滅の力	
-EIGABANS.STR:36	247.18	251.86	青い地球の未来のために行くぞ	
+EIGABANS.STR:34	234.62	239.70	三つの誓い合わせて 合	Three vows joined as one!
+EIGABANS.STR:35	241.62	244.96	体だ 不滅の力	Combine! The power|that never dies!
+EIGABANS.STR:36	247.18	251.86	青い地球の未来のために行くぞ	For the future of this|blue Earth, here we go!
 EIGABANS.STR:37	253.50	255.38	GEPIDX	
 EIGABANS.STR:38	255.38	257.63	GPX	
-ENDING1S.STR:1	1.60	3.36	作詞・作曲・編	
-ENDING1S.STR:2	7.12	8.12	曲 初音ミク	
-ENDING1S.STR:3	11.38	17.82	尽きない力があるとしても	
-ENDING1S.STR:4	17.82	23.96	戦いはむなしく 果て	
-ENDING1S.STR:5	23.96	26.30	しない	
-ENDING1S.STR:6	27.30	33.74	みんなの笑顔 取り戻す	
-ENDING1S.STR:7	33.74	41.56	まで 今日も戦い続ける	
-ENDING1S.STR:8	44.38	51.90	でも俺の青春 二度と還らない季節	
-ENDING1S.STR:9	53.80	58.42	果たない蜃気楼	
-ENDING1S.STR:10	60.46	66.48	戦い疲れて 夜が	
-ENDING1S.STR:11	66.48	68.58	来ても	
-ENDING1S.STR:12	68.58	74.92	明日も 戦う 運命	
-ENDING1S.STR:13	74.92	76.98	の 俺	
-ENDING1S.STR:14	78.50	79.76	さ	
-ENDING2S.STR:1	2.68	8.92	果てない道をひと	
-ENDING2S.STR:2	8.92	14.94	りゆく 孤独な空	
-ENDING2S.STR:3	14.94	20.12	を今日も飛ぶ	
-ENDING2S.STR:4	20.12	24.70	羽をもがれた鳥	
-ENDING2S.STR:5	25.90	28.28	のように	
-ENDING2S.STR:6	28.88	29.98	明日の夢が消えてゆく	
-ENDING2S.STR:7	29.98	35.28	明日の夢が消えていく	
-ENDING2S.STR:8	38.60	45.88	でも俺の使命 暖かい母のぬくもり	
-ENDING2S.STR:9	49.42	52.08	儚い幻	
-ENDING2S.STR:10	54.12	60.18	戦い終わって 男が	
-ENDING2S.STR:11	60.18	66.52	ひとり 明日も戦う	
-ENDING2S.STR:12	66.52	69.32	ひとり	
-ENDING2S.STR:13	69.54	70.54	戦	
-ENDING2S.STR:14	72.50	74.10	う	
-FINALE1S.STR:1	0.00	2.00	第1回 戦争	
-FINALE1S.STR:2	2.00	4.00	第2回 戦争	
-FINALE1S.STR:3	10.00	13.00	くそ! もう使えるパワーが残ってね!	
-FINALE1S.STR:4	13.00	15.00	必殺技はもう打てないぜ!	
-FINALE1S.STR:5	15.00	20.00	くっそ! チェンジダブルX パルネードや!	
-FINALE1S.STR:6	20.00	25.50	なにわの小文字から見せたるわい!	
-FINALE1S.STR:7	26.00	31.00	ディタブリックス サンダー!	
-FINALE1S.STR:8	41.12	41.62	ブレイクアウト!	
-FINALE1S.STR:9	41.62	43.96	ギタブレイクサンダーウェイ!	
-FINALE1S.STR:10	56.00	60.00	そう、こんばんじゃ拉致が開かないぜ	
-FINALE1S.STR:11	60.00	61.54	こんなんじゃラチが開かないぜ	
-FINALE1S.STR:12	61.54	64.36	待って武器がもうないんや	
-FINALE1S.STR:13	67.10	70.20	よくやったと褒めてんだろう	
-FINALE1S.STR:14	70.20	74.30	だが私も倒すことはできんのだ	
-FINALE1S.STR:15	74.30	79.14	いや武器はまだあるユウコユウコ	
-FINALE1S.STR:16	79.14	82.96	あいつはゲッピーXのエネルギー源を最も恐れていた	
-FINALE1S.STR:17	82.96	87.08	ゲッピーXXのエンジンに私の全エネルギーをかけて	
-FINALE1S.STR:18	87.08	89.68	エネルギーの安定を崩して暴走	
-FINALE1S.STR:19	89.68	90.84	そうさせんのか	
-FINALE1S.STR:20	90.84	95.26	そうか、即席の爆弾ちゅうわけやな	
-FINALE1S.STR:21	95.44	98.36	しかしそんなことして、ゆう子お前	
-FINALE1S.STR:22	99.52	105.26	大丈夫だ、それにもうそうするしか、ない	
-FINALE1S.STR:23	106.56	108.14	おしばかりだ	
-FINALE1S.STR:24	108.14	111.26	私のエネルギーを解放する	
-FINALE1S.STR:25	111.26	114.88	私のエネルギーを解放する、受け止めてくれ	
-FINALE1S.STR:26	115.10	116.10	ああ	
-FINALE1S.STR:27	116.10	120.35	ゲッピーダブルXの心臓	
-FINALE1S.STR:28	124.20	128.20	ギャッピーダブルXの心臓	
-FINALE1S.STR:29	128.48	130.54	これが最後の武器だ	
-FINALE1S.STR:30	134.98	135.98	おー!	
-FINALE1S.STR:31	136.20	137.54	くらいやがれ	
-FINALE1S.STR:32	137.54	143.94	ギャッピーダブルXシャイニングハートやめろ	
-FINALE1S.STR:33	146.62	148.68	愛のエラジー	
-FINALE1S.STR:34	148.68	151.08	アタック!	
-FINALE1S.STR:35	164.98	171.98	もう大気圏に突入するエネルギーも残ってねえや	
-FINALE1S.STR:36	186.98	190.50	もう大気圏に突入するエネルギーも残ってねえや	
-FINALE1S.STR:37	190.64	193.48	空気もあと30分か	
-FINALE1S.STR:38	193.68	194.74	しゃあな	
-FINALE1S.STR:39	194.74	196.99	ユーコ	
-FINALE1S.STR:40	197.50	198.50	ユウコ	
-FINALE1S.STR:41	198.90	200.42	ワイルドジョーン	
-FINALE1S.STR:42	200.42	201.74	アトランジャー	
-FINALE1S.STR:43	201.94	203.02	ミオちゃん	
-FINALE1S.STR:44	204.56	206.06	そしてユウコさん	
-FINALE1S.STR:45	206.78	210.10	戦いはこれは、むなしいもんやな。	
-FINALE1S.STR:46	210.10	213.10	ジーこっちよ	
-FINALE1S.STR:47	214.68	216.60	ジー、こっちよ!	
-FINALE1S.STR:48	217.10	218.68	待て、ユコ!	
-FINALE1S.STR:49	218.68	220.93	ユーコ	
-FINALE1S.STR:50	221.10	222.16	ユコ!	
-FINALE1S.STR:51	223.44	225.44	ヒューカー	
-FINALE1S.STR:52	231.34	232.64	おっと!	
-FINALE1S.STR:53	232.64	235.42	みーたちを忘れてもらっちゃ困るね!	
-FINALE1S.STR:54	235.50	237.68	みんな生きとったのか	
-FINALE1S.STR:55	237.72	242.14	この先も未熟なお前たちだけに地球を任せてはおけんからな	
-FINALE1S.STR:56	242.14	244.76	さあ最後のエネルギー補給よ	
-FINALE1S.STR:57	245.00	247.08	これでみんなで帰りましょう	
-FINALE1S.STR:58	247.34	250.68	地球にエネルギーが入ってくるでいい	
-FINALE1S.STR:59	250.68	253.30	これで地球に帰れるんや	
-FINALE1S.STR:60	253.68	255.74	また死に損なっちまったな	
-FINALE1S.STR:61	255.74	256.54	ユコ	
-FINALE1S.STR:62	256.54	259.56	ユコ地球に帰ろう	
-FINALE1S.STR:63	260.68	262.22	地球に帰ったら	
-FINALE1S.STR:64	262.52	265.48	そこでゆっくり眠るんだジン	
-FINALE1S.STR:65	265.48	267.32	ジンハン	
-FINALE1S.STR:66	269.08	272.70	さあ行こうよーし	
-FINALE1S.STR:67	273.16	277.54	ゲッピーXX 地球に向けて発進	
-FINALE2S.STR:1	0.00	2.00	第1回 シャイニングクラッシュ	
-FINALE2S.STR:2	2.00	4.00	第2回 シャイニングクラッシュ	
-FINALE2S.STR:3	6.00	8.00	第3回 シャイニングクラッシュ	
-FINALE2S.STR:4	8.00	9.00	くそ!	
-FINALE2S.STR:5	9.00	12.00	もう使えるパワーが残ってないぜ!	
-FINALE2S.STR:6	12.26	14.70	シャイニングクラッシュ、サンダースマッシュ、	
-FINALE2S.STR:7	14.70	18.68	超六光斬オタシも必殺技使用不可です。	
-FINALE2S.STR:8	18.68	20.00	くそ!	
-FINALE2S.STR:9	20.00	23.00	チェンジダブルX パルネードや!	
-FINALE2S.STR:10	24.00	27.00	何話の底力見せたかい!	
-FINALE2S.STR:11	30.00	31.00	大当り!	
-FINALE2S.STR:12	31.00	32.00	ん?	
-FINALE2S.STR:13	32.00	33.00	お!	
-FINALE2S.STR:14	33.00	34.00	う!	
-FINALE2S.STR:15	34.00	36.00	お!	
-FINALE2S.STR:16	36.00	37.00	う!	
-FINALE2S.STR:17	37.00	38.00	お!	
-FINALE2S.STR:18	38.00	39.00	う!	
-FINALE2S.STR:19	43.70	45.54	チェンジ!バブレーク!	
-FINALE2S.STR:20	45.54	46.54	ジャンプ!	
-FINALE2S.STR:21	46.54	48.00	シャンダー!	
-FINALE2S.STR:22	48.00	49.00	う!	
-FINALE2S.STR:23	59.00	61.25	ダメ!	
-FINALE2S.STR:24	61.60	62.60	ダメ!	
-FINALE2S.STR:25	63.02	65.50	こんなんじゃ確実なダメージは与えられない!	
-FINALE2S.STR:26	65.50	67.82	見て!武器がもうないんや!	
-FINALE2S.STR:27	71.16	74.12	よくやったと褒めてるだろう	
-FINALE2S.STR:28	74.12	78.88	だが、わしを通すことはできんのだ	
-FINALE2S.STR:29	79.86	81.72	いや、武器はまだある	
-FINALE2S.STR:30	82.30	83.48	ケイキくん!	
-FINALE2S.STR:31	83.48	85.26	チェンジダメックス!	
-FINALE2S.STR:32	85.70	86.76	ファイヤー!	
-FINALE2S.STR:33	87.48	88.54	まだ……!	
-FINALE2S.STR:34	88.84	90.76	XXの命がある!	
-FINALE2S.STR:35	90.76	91.92	XX……	
-FINALE2S.STR:36	91.92	93.54	命当て……	
-FINALE2S.STR:37	93.54	97.46	そうだ!XXの命、みんなの命!	
-FINALE2S.STR:38	97.46	98.96	俺が貰った!	
-FINALE2S.STR:39	98.98	102.06	よっしゃー!ケアニー、頼んだでぃ!	
-FINALE2S.STR:40	103.66	106.44	これがゲッピーXXの心臓!	
-FINALE2S.STR:41	106.94	109.48	これが最後の武器だ!!	
-FINALE2S.STR:42	109.48	111.98	あまわあ	
-FINALE2S.STR:43	119.90	122.02	げんぷなブレイクション	
-FINALE2S.STR:44	122.02	124.38	アイニングハート	
-FINALE2S.STR:45	124.38	126.63	やめろ	
-FINALE2S.STR:46	130.84	132.78	おおせ	
-FINALE2S.STR:47	132.78	134.32	アチャー	
-FINALE2S.STR:48	164.48	168.42	もう、大気圏に突入するエネルギーも残ってないか	
-FINALE2S.STR:49	168.62	172.44	残存酸素量、あと30分です	
-FINALE2S.STR:50	173.60	175.18	ま、しゃあないな、	
-FINALE2S.STR:51	175.86	177.26	腹を決めるか	
-FINALE2S.STR:52	177.28	178.56	なあ、スズ	
-FINALE2S.STR:53	178.56	182.02	なあスズ、どこに落ちたい?	
-FINALE2S.STR:54	182.76	188.66	このままの軌道だと、大西洋上空1万メートルぐらいで燃え尽きます	
-FINALE2S.STR:55	188.66	189.66	そっか	
-FINALE2S.STR:56	190.44	197.20	そっか、すまなかったな、こんな戦いに連れてきちまって	
-FINALE2S.STR:57	197.86	201.56	いいんです、ケイチさんと一緒に戦えたから	
-FINALE2S.STR:58	201.78	204.28	じゃあな	
-FINALE2S.STR:59	204.32	207.38	じゃあな、鈴鹿	
-FINALE2S.STR:60	207.38	209.63	おっと	
-FINALE2S.STR:61	212.76	216.32	おっと、みーたちを忘れてもらっちゃ困るね	
-FINALE2S.STR:62	216.32	217.38	みなさん	
-FINALE2S.STR:63	217.38	218.86	生きとったんか	
-FINALE2S.STR:64	218.94	223.42	この先も未熟なお前たちだけに地球を任せたらおけんからな	
-FINALE2S.STR:65	223.42	226.10	さあ、最後のエネルギー補給よ	
-FINALE2S.STR:66	226.94	228.58	これでみんなで帰りましょう	
-FINALE2S.STR:67	228.58	230.46	さあ、地球に	
-FINALE2S.STR:68	235.26	238.36	結局、最後まで言えなかった	
-FINALE2S.STR:69	238.98	241.12	ん?何を言えなかったんだ?	
-FINALE2S.STR:70	241.40	243.38	え?あ、何でもない	
-FINALE2S.STR:71	243.38	246.64	その、後で	
-FINALE2S.STR:72	247.32	250.98	ケガニー、エネルギー充填完了やで!	
-FINALE2S.STR:73	251.46	252.30	よーし!	
-FINALE2S.STR:74	252.30	257.34	よし、SPWX、地球に向けて発進!	
-FINALE3S.STR:1	0.00	2.50	次回予告	
-FINALE3S.STR:2	7.82	12.16	くそっ。もう使えるパワーが残ってないぜ!	
-FINALE3S.STR:3	13.34	15.76	必殺技はもう撃てないぜ。	
-FINALE3S.STR:4	15.76	20.42	いぃい!チェンジXXトリネード!	
-FINALE3S.STR:5	26.88	28.88	くぅぅぅぅ!	
-FINALE3S.STR:6	30.00	34.50	ディカブリックサンダー!	
-FINALE3S.STR:7	38.16	40.38	ギンガブレイク、スタンダード!	
-FINALE3S.STR:8	54.14	55.66	このまんじゃ、ラチが開かないで!	
-FINALE3S.STR:9	55.66	58.48	だって、武器がもうないんだもん!	
-FINALE3S.STR:10	60.00	64.84	ふんふん、よくやったと褒めてるだろう	
-FINALE3S.STR:11	65.02	69.86	だが、わしを倒すことはできんのだ	
-FINALE3S.STR:12	70.28	72.50	いや、武器はまだある	
-FINALE3S.STR:13	72.50	73.72	チェンジラン!	
-FINALE3S.STR:14	73.72	75.60	チェンジダブルエックス!	
-FINALE3S.STR:15	75.60	77.12	ファイヤー!	
-FINALE3S.STR:16	78.22	80.82	まだ、ダブルエックスの命がある	
-FINALE3S.STR:17	80.82	83.26	ダブルエックスの…命?	
-FINALE3S.STR:18	83.70	84.96	どういうこと?	
-FINALE3S.STR:19	84.96	88.12	そうだ、ダブルエックスの命、みんなの命!	
-FINALE3S.STR:20	88.12	89.94	俺が貰った!	
-FINALE3S.STR:21	90.24	92.90	これがゲッピーXXの心臓!	
-FINALE3S.STR:22	93.40	95.74	これが最後の武器だ!	
-FINALE3S.STR:23	105.06	107.84	これが最後の超必殺技!	
-FINALE3S.STR:24	107.84	109.18	ゲッピーXX!	
-FINALE3S.STR:25	109.18	110.68	シャイニングハート!	
-FINALE3S.STR:26	110.68	113.98	や、やめろー!	
-FINALE3S.STR:27	116.32	120.10	猛王戦、アタック!	
-FINALE3S.STR:28	141.00	144.25	テロで塗ろう…	
-FINALE3S.STR:29	148.36	150.44	セルセンス	
-FINALE3S.STR:30	151.36	154.10	みんな、大丈夫?	
-FINALE3S.STR:31	154.18	157.52	ねえ、ジンちゃん、ケイちゃん	
-FINALE3S.STR:32	157.72	160.30	ケイちゃん、どうしたんだよ	
-FINALE3S.STR:33	164.08	168.18	死んじゃったんだね、ケイちゃんも	
-FINALE3S.STR:34	173.30	176.10	ペッピーダブルエックス	
-FINALE3S.STR:35	177.26	183.10	私をここまで追い詰めたのは貴様らが初めてだ	
-FINALE3S.STR:36	183.50	187.24	だが私は地球に降下し	
-FINALE3S.STR:37	187.24	194.00	今度は私自身の手で地球を死の星に変えてやる	
-FINALE3S.STR:38	194.96	198.16	戦う力もなくなった貴様らは	
-FINALE3S.STR:39	198.16	205.44	そこで故郷が滅びる様をゆっくりと見ているがいい	
-FINALE3S.STR:40	205.82	208.94	あいつ、生きてたよ	
-FINALE3S.STR:41	209.20	212.45	ベビーは地球へ	
-FINALE3S.STR:42	213.28	215.34	デイビーは地球へ	
-FINALE3S.STR:43	216.04	220.22	私にはもう戦う力は残ってない	
-FINALE3S.STR:44	221.36	224.86	どうすればいいんだよ、一体	
-FINALE3S.STR:45	230.50	233.18	まだ全部諦めることはないじゃないか	
-FINALE3S.STR:46	233.18	235.10	チンちゃん	
-FINALE3S.STR:47	235.10	239.78	そうそうロミンお前にはまだ命があるじゃないか命	
-FINALE3S.STR:48	240.40	244.96	そうや人の命は最大最強の武器なんや	
-FINALE3S.STR:49	244.96	247.40	MPXXの心だよ心	
-FINALE3S.STR:50	247.40	252.36	お前らは死んでXXの心になったんや	
-FINALE3S.STR:51	252.52	256.20	XXには俺たちの心がある	
-FINALE3S.STR:52	257.80	259.92	そして、君という命が	
-FINALE3S.STR:53	259.92	262.82	それが最後の武器だ	
-FINALE3S.STR:54	263.08	265.24	見てみろよ、外	
-FINALE3S.STR:55	265.24	269.76	見える、見えるよ	
-FINALE3S.STR:56	270.18	272.50	みんなの心が	
-FINALE3S.STR:57	281.88	285.70	分かったよ、このままじっとしてても	
-FINALE3S.STR:58	285.78	287.52	何も始まんないもんね	
-FINALE3S.STR:59	287.52	291.40	一緒に帰ろう地球へ	
-JARG_X1S.STR:1	30.00	33.75	ゲッピーダブルXよ	
-JARG_X1S.STR:2	34.50	36.54	ゲッピーダブルXよ	
-JARG_X1S.STR:3	36.70	39.06	ここから先は行かせるぞ	
-JARG_X2S.STR:1	30.00	33.75	ゲッピーダブルXよ	
-JARG_X2S.STR:2	34.50	36.54	ゲッピーダブルXよ	
-JARG_X2S.STR:3	36.70	39.06	ここから先は行かせるぞ	
-JARG_X3S.STR:1	30.00	33.75	ゲッピーダブルXよ	
-JARG_X3S.STR:2	34.50	36.54	ゲッピーダブルXよ	
-JARG_X3S.STR:3	36.70	39.06	ここから先は行かせるぞ	
-KLU_CMS.STR:1	0.00	3.72	舐めた橋を渡って、あの男が帰ってきた。	
-KLU_CMS.STR:2	3.72	8.08	壮絶なる男のキックボクシング漫画	
-KLU_CMS.STR:3	8.08	10.92	壮絶なる男のキックボクシング漫画。	
-KLU_CMS.STR:4	11.38	13.24	あさってのために立て。	
-KLU_CMS.STR:5	13.98	15.52	辰んだくるぶし。	
-KLU_CMS.STR:6	18.64	22.76	同時上映は、第二期、くるぶし野球軍。	
-KLU_CMS.STR:7	30.00	32.00	ありがとうございました。	
-M01_1_1S.STR:1	0.00	2.86	エックスブレイド	
-M01_1_1S.STR:2	2.86	7.06	エックスブリート、ブーメイド。	
-M01_1_2S.STR:1	1.06	2.46	一発で決めるぜ。	
-M01_1_2S.STR:2	2.66	4.96	エックスミサイル!	
-M01_1_3S.STR:1	0.00	1.64	特大!	
-M01_1_3S.STR:2	1.64	4.62	特大キャンディーフォーチャー	
-M01_2_1S.STR:1	0.00	5.06	シャイニングバードクラッシュ!	
-M02_1_1S.STR:1	0.00	5.08	シャイニングバードクラッシュ!	
-M02_1_2S.STR:1	1.06	2.46	一発で決めるぜ!	
-M02_1_2S.STR:2	2.66	4.96	エックスミサイル!	
-M02_1_3S.STR:1	0.00	2.18	一切耐えられないでよ!	
-M02_1_3S.STR:2	3.50	5.00	UrGibibibibibibibibibibibibibab!	
-M02_1_3S.STR:3	8.00	10.00	うううううううううううううううううut	
-M02_2_1S.STR:1	0.00	5.10	シャイニングバードクラッシュ!	
-M02_2_2S.STR:1	0.00	3.54	宇宙アタック!	
-M02_2_3S.STR:1	1.22	4.38	ご視聴有難う御座いました。	
-M02_2_3S.STR:2	6.06	7.76	次回予告	
-M02_2_3S.STR:3	7.76	8.90	次回予告	
-M02_2_3S.STR:4	10.92	13.62	次回予告	
-M03_1_1S.STR:1	0.00	3.88	行くぜ、ギギ、エックスリモーヴァン!	
-M03_1_1S.STR:2	15.56	20.34	カンタロウは、元に戻って幸せやったんやろか。	
-M03_1_1S.STR:3	20.34	21.60	さあな。	
-M03_1_1S.STR:4	22.08	26.46	でもこんなひどいことをする宇宙悪魔帝国を、俺は許さん!	
-M03_1_1S.STR:5	26.46	29.80	サイゼルガン太郎	
-M03_1_2S.STR:1	0.92	2.46	一発で決めるぜ!	
-M03_1_2S.STR:2	2.56	4.96	エックスミサイル!	
-M03_2_1S.STR:1	0.00	5.16	シャイニングバードクラッシュ!	
-M03_2_2S.STR:1	1.04	2.46	一発で決めるぜ。	
-M03_2_2S.STR:2	2.68	4.96	エックスミサイル!	
-M03_2_3S.STR:1	0.00	3.48	必殺六光斎ウルシジャー!	
-M04_1_1S.STR:1	0.00	3.60	トゥー、エックスワン、キック。	
-M04_1_1S.STR:2	6.08	9.54	宇宙悪魔帝国、バッドアイ!	
-M04_1_2S.STR:1	1.04	2.46	一発で決めるぜ。	
-M04_1_2S.STR:2	2.66	4.96	エックスミサイル!	
-M5_1_1FS.STR:1	0.00	7.80	イチケン、ハイアーケン、テンジュウカラタケオトシー!	
-M5_1_1FS.STR:2	7.80	11.40	エンディング	
-M5_1_1FS.STR:3	11.40	14.40	エンディング弟よ!	
-M5_1_1MS.STR:1	0.00	2.50	次回予告	
-M5_1_1MS.STR:2	17.92	18.92	ありがとうございました。	
-M5_1_2FS.STR:1	0.00	1.46	とろめよ!	
-M5_1_2FS.STR:2	1.46	4.84	サンダーイリュージョンスピアー!	
-M5_1_2MS.STR:1	0.00	1.38	これでとどめだ!	
-M5_1_2MS.STR:2	2.06	5.08	ダイリュージョン、スピアー!	
-M5_1_3FS.STR:1	3.90	7.70	ラブリー、エンジェルパンチ!	
-M5_1_3MS.STR:1	1.28	2.54	いや、100発!	
-M5_1_3MS.STR:2	2.54	4.06	やったぜ!	
-M5_1_3MS.STR:3	4.70	7.76	ものすごい通天閣パンチだ!	
-M6_1_1FS.STR:1	0.86	4.30	ゴッドシャイニングクラッシュ!	
-M6_1_1MS.STR:1	1.00	8.40	ゴーッドシャイニングクラッシュ!	
-M6_1_2FS.STR:1	0.50	4.96	とどめよ、サンダーイリュージョンスピアー!	
-M6_1_2MS.STR:1	0.00	1.34	これでとどめだ!	
-M6_1_2MS.STR:2	1.78	4.80	ザ・ダイリュージョン、スピア!	
-M6_1_2MS.STR:3	4.80	6.00	スピアー!	
-M6_1_3FS.STR:1	0.00	4.18	えーい!ダンチャンさーんちぃぃぃぃぃー!	
-M6_1_3MS.STR:1	0.00	3.50	新幹線ビーストの振動部はここへ!	
-M6_22FMS.STR:1	0.00	3.50	ううゅあああああ	
-M6_22FMS.STR:2	15.34	16.40	うおう	
-M6_22FMS.STR:3	16.40	18.28	ny	
-M6_22FMS.STR:4	18.28	19.70	うわあ	
-M6_22FMS.STR:5	19.70	22.70	backwards	
-M6_22FMS.STR:6	22.70	24.70	ありがとうございました	
-M6_2_1FS.STR:1	0.92	4.32	ゴッドシャイニングクラッシュ!	
-M6_2_1MS.STR:1	0.00	4.42	ゴールドシャイニング、ク	
-M6_2_1MS.STR:2	5.82	8.12	ラッシュ!	
-M6_2_3FS.STR:1	0.00	4.06	バブリー!エンジェルパンチー!	
-M6_2_3FS.STR:2	4.06	7.94	エンジェルパンジー	
-M6_2_3MS.STR:1	1.50	2.80	ヤイ、ヒャッパツ!	
-M6_2_3MS.STR:2	2.96	4.16	ヤッタンゼ!	
-M6_2_3MS.STR:3	4.96	7.86	オーナスゴイツーテンカグパッシャー!	
-M7_1_1FS.STR:1	0.92	4.32	ゴッドシャイニングクラッシュ!	
-M7_1_1MS.STR:1	0.00	4.00	おーっとしちゃいぬ!	
-M7_1_1MS.STR:2	4.50	7.50	クラッシュ!	
-M7_1_2FS.STR:1	0.50	4.98	とどめよ、スンダーイリュージョンスピアー!	
-M7_1_2MS.STR:1	0.00	1.20	これでとどめだ!	
-M7_1_2MS.STR:2	1.54	4.86	サンダーイリュージョン、スピアー!	
-M7_1_2MS.STR:3	4.86	6.00	スピアー!	
-M7_1_3FS.STR:1	0.84	5.36	行くよー!マママ大爆発だねー!	
-M7_1_3FS.STR:2	5.68	7.96	あっち行ってー!	
-M7_1_3MS.STR:1	0.00	1.40	行くで!	
-M7_1_3MS.STR:2	1.68	5.12	マグマ大爆発投げじゃ!	
-M7_1_3MS.STR:3	5.80	7.66	ウリャー!	
-M7_2_1FS.STR:1	0.00	1.00	行くぜ!	
-M7_2_1FS.STR:2	6.94	10.20	宇宙悪魔帝国、行くわれ!	
-M7_2_1MS.STR:1	0.40	2.96	行くぞ!エックスファイヤー!	
-M7_2_1MS.STR:2	3.90	6.26	全弾、一斉発射!	
-M7_2_1MS.STR:3	6.92	10.18	宇宙悪魔帝国に、行くわれ!	
-M7_2_2FS.STR:1	0.52	4.76	とどめよ、スナーイリュージョンスピア!	
-M7_2_2MS.STR:1	0.00	1.20	これでとどめだ!	
-M7_2_2MS.STR:2	1.60	4.84	スンダーイリュージョン、スピアー!	
-M7_2_2MS.STR:3	4.84	6.00	スピアー!	
-M7_2_3FS.STR:1	3.90	7.68	ラブリーエンジェルパンチ	
-M7_2_3MS.STR:1	1.22	4.06	ヒャンパツ!やったぜ!	
-M7_2_3MS.STR:2	4.78	7.76	凄い!通天閣パンチだ!	
-M8_1_1FS.STR:1	0.92	4.32	ゴッドシャイニングクラッシュ!	
-M8_1_1MS.STR:1	1.06	4.64	ゴーッドシャイニング、ク	
-M8_1_1MS.STR:2	5.78	8.06	ラッシュ!	
-M8_1_2FS.STR:1	0.00	3.94	今ね、行くわよ、クラッシーイリュージョン!	
-M8_1_2MS.STR:1	0.00	1.24	これでとどめだ!	
-M8_1_2MS.STR:2	2.18	5.34	ナビティ、リュージョン!	
-M8_1_3FS.STR:1	3.90	7.70	ラブリー、エンジェルパンチ!	
-M8_1_3MS.STR:1	1.40	3.84	100発!やった!	
-M8_1_3MS.STR:2	4.82	7.58	凄い!通天閣パンチ!	
-MGZINCMS.STR:1	0.94	5.10	楽しいテレビ用5月号はゲッP-X大特集号だ。	
-MGZINCMS.STR:2	5.10	7.28	漫画も大好評連載中。	
-MGZINCMS.STR:3	7.28	10.66	空飛ぶゲッP-X基地が付録についてるよ。	
-MGZINCMS.STR:4	10.66	13.26	楽しいテレビ用5月号。	
+ENDING1S.STR:1	1.60	3.36	作詞・作曲・編	-
+ENDING1S.STR:2	7.12	8.12	曲 初音ミク	-
+ENDING1S.STR:3	11.38	17.82	尽きない力があるとしても	^Though I may have a power|that will never run dry,
+ENDING1S.STR:4	17.82	23.96	戦いはむなしく 果て	^battle is an empty thing,
+ENDING1S.STR:5	23.96	26.30	しない	^and it never ends.
+ENDING1S.STR:6	27.30	33.74	みんなの笑顔 取り戻す	^Till the day I bring back|the smile on every face,
+ENDING1S.STR:7	33.74	41.56	まで 今日も戦い続ける	^today, once more,|I go on fighting.
+ENDING1S.STR:8	44.38	51.90	でも俺の青春 二度と還らない季節	^But oh, my youth... a season|that will never return,
+ENDING1S.STR:9	53.80	58.42	果たない蜃気楼	^a fleeting mirage.
+ENDING1S.STR:10	60.46	66.48	戦い疲れて 夜が	^Though I am weary of battle|and the night
+ENDING1S.STR:11	66.48	68.58	来ても	^comes falling down,
+ENDING1S.STR:12	68.58	74.92	明日も 戦う 運命	^tomorrow, too, I'll fight.
+ENDING1S.STR:13	74.92	76.98	の 俺	^That is my destiny.
+ENDING1S.STR:14	78.50	79.76	さ	-
+ENDING2S.STR:1	2.68	8.92	果てない道をひと	^Down a road that never ends,
+ENDING2S.STR:2	8.92	14.94	りゆく 孤独な空	^I walk alone. And through|the lonely skies,
+ENDING2S.STR:3	14.94	20.12	を今日も飛ぶ	^today, once more, I fly.
+ENDING2S.STR:4	20.12	24.70	羽をもがれた鳥	^Like a bird whose wings
+ENDING2S.STR:5	25.90	28.28	のように	^have been torn away,
+ENDING2S.STR:6	28.88	29.98	明日の夢が消えてゆく	-
+ENDING2S.STR:7	29.98	35.28	明日の夢が消えていく	^my dream of tomorrow|fades from sight.
+ENDING2S.STR:8	38.60	45.88	でも俺の使命 暖かい母のぬくもり	^But oh, my mission... a mother's|warm and gentle touch,
+ENDING2S.STR:9	49.42	52.08	儚い幻	^a fleeting vision.
+ENDING2S.STR:10	54.12	60.18	戦い終わって 男が	^The battle over,
+ENDING2S.STR:11	60.18	66.52	ひとり 明日も戦う	^one man stands alone.|Tomorrow, too, I'll fight.
+ENDING2S.STR:12	66.52	69.32	ひとり	^All alone,
+ENDING2S.STR:13	69.54	70.54	戦	^I'll fight.
+ENDING2S.STR:14	72.50	74.10	う	-
+FINALE1S.STR:1	0.00	2.00	第1回 戦争	-
+FINALE1S.STR:2	2.00	4.00	第2回 戦争	-
+FINALE1S.STR:3	10.00	13.00	くそ! もう使えるパワーが残ってね!	Damn it! We've got no|usable power left!
+FINALE1S.STR:4	13.00	15.00	必殺技はもう打てないぜ!	Can't fire any more|special attacks, either.
+FINALE1S.STR:5	15.00	20.00	くっそ! チェンジダブルX パルネードや!	Dammit all! Change!|Double X Tornado!
+FINALE1S.STR:6	20.00	25.50	なにわの底力見せたるわい!	I'll show ya the grit|o' good ol' Naniwa!
+FINALE1S.STR:7	26.00	31.00	ディタブリックス サンダー!	-
+FINALE1S.STR:8	41.12	41.62	ブレイクアウト!	Change!
+FINALE1S.STR:9	41.62	43.96	ダブルエックスサンダー!	Double X Thunder!
+FINALE1S.STR:10	56.00	60.00	そう、こんばんじゃ拉致が開かないぜ	-
+FINALE1S.STR:11	60.00	61.54	こんなんじゃラチが開かないぜ	Damn. This is|getting us nowhere.
+FINALE1S.STR:12	61.54	64.36	待って武器がもうないんや	But we ain't got|no weapons left!
+FINALE1S.STR:13	67.10	70.20	よくやったと褒めてんだろう	You have fought well.|That much I grant you.
+FINALE1S.STR:14	70.20	74.30	だがわしを倒すことはできんのだ	But to defeat me|is beyond your power.
+FINALE1S.STR:15	74.30	79.14	いや武器はまだあるユウコユウコ	-No. There is still a weapon.|-Yuko! -Yuko-han!
+FINALE1S.STR:16	79.14	82.96	あいつはゲッピーXのエネルギー源を最も恐れていた	What he feared above all was|the energy source of Geppy-X.
+FINALE1S.STR:17	82.96	87.08	ゲッピーXXのエンジンに私の全エネルギーをかけて	If I pour all of my energy into|the engine of Geppy-XX
+FINALE1S.STR:18	87.08	89.68	エネルギーの安定を崩して暴走	and upset the|balance of its energy...
+FINALE1S.STR:19	89.68	90.84	そうさせんのか	You'd make it run wild?!
+FINALE1S.STR:20	90.84	95.26	そうか、即席の爆弾ちゅうわけやな	I get it! Ya mean we rig up|a bomb right here an' now!
+FINALE1S.STR:21	95.44	98.36	しかしそんなことして、ゆう子お前	But if you do that...|Yuko, you'll...
+FINALE1S.STR:22	99.52	105.26	大丈夫だ、それにもうそうするしか、ない	It is all right. And besides,|there is no other way left.
+FINALE1S.STR:23	106.56	108.14	おしばかりだ	All right. I understand.
+FINALE1S.STR:24	108.14	111.26	私のエネルギーを解放する	I will release my energy.
+FINALE1S.STR:25	111.26	114.88	私のエネルギーを解放する、受け止めてくれ	I will release it all.|Please, take it!
+FINALE1S.STR:26	115.10	116.10	ああ	Yeah!
+FINALE1S.STR:27	116.10	120.35	ゲッピーダブルXの心臓	-
+FINALE1S.STR:28	124.20	128.20	ギャッピーダブルXの心臓	The heart of Geppy-XX!
+FINALE1S.STR:29	128.48	130.54	これが最後の武器だ	This is our final weapon!
+FINALE1S.STR:30	134.98	135.98	おー!	-
+FINALE1S.STR:31	136.20	137.54	くらいやがれ	Eat this!
+FINALE1S.STR:32	137.54	143.94	ギャッピーダブルXシャイニングハートやめろ	-Geppy-XX! Shining Heart!|-S-Stop!
+FINALE1S.STR:33	146.62	148.68	もう遅いぜ!	Too late!
+FINALE1S.STR:34	148.68	151.08	アタック!	Attack!
+FINALE1S.STR:35	164.98	171.98	もう大気圏に突入するエネルギーも残ってねえや	-
+FINALE1S.STR:36	186.98	190.50	もう大気圏に突入するエネルギーも残ってねえや	We don't even have the energy left|to enter the atmosphere.
+FINALE1S.STR:37	190.64	193.48	空気もあと30分か	And 30 minutes of air, huh.
+FINALE1S.STR:38	193.68	194.74	しゃあな	Ah, well.
+FINALE1S.STR:39	194.74	196.99	ユーコ	-
+FINALE1S.STR:40	197.50	198.50	ユウコ	Yuko...
+FINALE1S.STR:41	198.90	200.42	ワイルドジョーン	Wild John...
+FINALE1S.STR:42	200.42	201.74	アトランジャー	Atlanger...
+FINALE1S.STR:43	201.94	203.02	ミオちゃん	Mio-chan...
+FINALE1S.STR:44	204.56	206.06	そしてユウコさん	And Yuko-san...
+FINALE1S.STR:45	206.78	210.10	戦いはこれは、むなしいもんやな。	Fightin' sure is|an empty thing, ain't it.
+FINALE1S.STR:46	210.10	213.10	ジーこっちよ	-
+FINALE1S.STR:47	214.68	216.60	ジー、こっちよ!	This way, Jin!
+FINALE1S.STR:48	217.10	218.68	待て、ユコ!	Wait, Yuko!
+FINALE1S.STR:49	218.68	220.93	ユーコ	-
+FINALE1S.STR:50	221.10	222.16	ユコ!	Yuko...
+FINALE1S.STR:51	223.44	225.44	ヒューカー	Yukooo!
+FINALE1S.STR:52	231.34	232.64	おっと!	Whoa there!
+FINALE1S.STR:53	232.64	235.42	みーたちを忘れてもらっちゃ困るね!	Don't you go|forgetting about us!
+FINALE1S.STR:54	235.50	237.68	みんな生きとったのか	You're all alive?!
+FINALE1S.STR:55	237.72	242.14	この先も未熟なお前たちだけに地球を任せてはおけんからな	I could hardly leave the Earth to you|alone, green as you still are.
+FINALE1S.STR:56	242.14	244.76	さあ最後のエネルギー補給よ	Now, here is our|last energy supply!
+FINALE1S.STR:57	245.00	247.08	これでみんなで帰りましょう	Now we can all|go home together,
+FINALE1S.STR:58	247.34	250.68	地球にエネルギーが入ってくるでいい	-to the Earth.|-The energy's comin' in!
+FINALE1S.STR:59	250.68	253.30	これで地球に帰れるんや	Now we can get|back to Earth!
+FINALE1S.STR:60	253.68	255.74	また死に損なっちまったな	Cheated death again, it seems.
+FINALE1S.STR:61	255.74	256.54	ユコ	Yuko.
+FINALE1S.STR:62	256.54	259.56	ユコ地球に帰ろう	Let's go home to Earth.
+FINALE1S.STR:63	260.68	262.22	地球に帰ったら	Once we're home,
+FINALE1S.STR:64	262.52	265.48	そこでゆっくり眠るんだジン	-you can sleep there in peace.|-Jin...
+FINALE1S.STR:65	265.48	267.32	ジンハン	Jin-han...
+FINALE1S.STR:66	269.08	272.70	さあ行こうよーし	-Come on. Let's go.|-All right!
+FINALE1S.STR:67	273.16	277.54	ゲッピーXX 地球に向けて発進	Geppy-XX,|set off for Earth!
+FINALE2S.STR:1	0.00	2.00	第1回 シャイニングクラッシュ	-
+FINALE2S.STR:2	2.00	4.00	第2回 シャイニングクラッシュ	-
+FINALE2S.STR:3	6.00	8.00	第3回 シャイニングクラッシュ	-
+FINALE2S.STR:4	8.00	9.00	くそ!	Damn it!
+FINALE2S.STR:5	9.00	12.00	もう使えるパワーが残ってないぜ!	We've got no|usable power left!
+FINALE2S.STR:6	12.26	14.70	シャイニングクラッシュ、サンダースマッシュ、	Shining Crash, Thunder Smash,
+FINALE2S.STR:7	14.70	18.68	超六光斬オタシも必殺技使用不可です。	and Super Rokko Otoshi: all of our|special attacks are unavailable!
+FINALE2S.STR:8	18.68	20.00	くそ!	Dammit all!
+FINALE2S.STR:9	20.00	23.00	チェンジダブルX パルネードや!	Change!|Double X Tornado!
+FINALE2S.STR:10	24.00	27.00	なにわの底力見せたるわい!	I'll show ya the grit|o' good ol' Naniwa!
+FINALE2S.STR:11	30.00	31.00	大当り!	-
+FINALE2S.STR:12	31.00	32.00	ん?	-
+FINALE2S.STR:13	32.00	33.00	お!	-
+FINALE2S.STR:14	33.00	34.00	う!	-
+FINALE2S.STR:15	34.00	36.00	お!	-
+FINALE2S.STR:16	36.00	37.00	う!	-
+FINALE2S.STR:17	37.00	38.00	お!	-
+FINALE2S.STR:18	38.00	39.00	う!	-
+FINALE2S.STR:19	43.70	45.54	チェンジ!ダブルエックス!	Change! Double X!
+FINALE2S.STR:20	45.54	46.54	ジャンプ!	-
+FINALE2S.STR:21	46.54	48.00	シャンダー!	Thunder!
+FINALE2S.STR:22	48.00	49.00	う!	-
+FINALE2S.STR:23	59.00	61.25	ダメ!	-
+FINALE2S.STR:24	61.60	62.60	ダメ!	It is no use!
+FINALE2S.STR:25	63.02	65.50	こんなんじゃ確実なダメージは与えられない!	This will not do him|any reliable damage!
+FINALE2S.STR:26	65.50	67.82	見て!武器がもうないんや!	But we ain't got|no weapons left!
+FINALE2S.STR:27	71.16	74.12	よくやったと褒めてるだろう	You have fought well.|That much I grant you.
+FINALE2S.STR:28	74.12	78.88	だが、わしを通すことはできんのだ	But to defeat me|is beyond your power.
+FINALE2S.STR:29	79.86	81.72	いや、武器はまだある	No! We've still got a weapon!
+FINALE2S.STR:30	82.30	83.48	ケイイチくん!	Keiichi-kun!
+FINALE2S.STR:31	83.48	85.26	チェンジダメックス!	Change! Double X!
+FINALE2S.STR:32	85.70	86.76	ファイヤー!	Fire!
+FINALE2S.STR:33	87.48	88.54	まだ……!	We've still...
+FINALE2S.STR:34	88.84	90.76	XXの命がある!	got Double X's life!
+FINALE2S.STR:35	90.76	91.92	ダブルエックスの……	Double X's...
+FINALE2S.STR:36	91.92	93.54	命やて?	...life, ya say?!
+FINALE2S.STR:37	93.54	97.46	そうだ!XXの命、みんなの命!	That's right! Double X's life!|The lives of us all!
+FINALE2S.STR:38	97.46	98.96	俺が貰った!	I'm taking them with me!
+FINALE2S.STR:39	98.98	102.06	よっしゃー!ケアニー、頼んだでぃ!	All right! We're countin'|on ya, Kei-nii!
+FINALE2S.STR:40	103.66	106.44	これがゲッピーXXの心臓!	This is the heart of Geppy-XX!
+FINALE2S.STR:41	106.94	109.48	これが最後の武器だ!!	This is our final weapon!
+FINALE2S.STR:42	109.48	111.98	あまわあ	-
+FINALE2S.STR:43	119.90	122.02	ゲッP-XX!	Geppy-XX!
+FINALE2S.STR:44	122.02	124.38	シャイニングハート!	Shining Heart!
+FINALE2S.STR:45	124.38	126.63	やめろ	Stop!
+FINALE2S.STR:46	130.84	132.78	もう遅ぇ!	Too late!
+FINALE2S.STR:47	132.78	134.32	アタック!	Attack!
+FINALE2S.STR:48	164.48	168.42	もう、大気圏に突入するエネルギーも残ってないか	So we don't even have the energy|left to enter the atmosphere.
+FINALE2S.STR:49	168.62	172.44	残存酸素量、あと30分です	Remaining oxygen: 30 minutes.
+FINALE2S.STR:50	173.60	175.18	ま、しゃあないな、	Ah, well. Nothin' for it.
+FINALE2S.STR:51	175.86	177.26	腹を決めるか	Time to face the music.
+FINALE2S.STR:52	177.28	178.56	なあ、スズ	Hey, Suzuka.
+FINALE2S.STR:53	178.56	182.02	なあスズ、どこに落ちたい?	Where would you like to fall?
+FINALE2S.STR:54	182.76	188.66	このままの軌道だと、大西洋上空1万メートルぐらいで燃え尽きます	On our present course, at about 10,000|meters above the Atlantic, we will burn up.
+FINALE2S.STR:55	188.66	189.66	そっか	I see.
+FINALE2S.STR:56	190.44	197.20	そっか、すまなかったな、こんな戦いに連れてきちまって	I'm sorry. For dragging you|into a fight like this.
+FINALE2S.STR:57	197.86	201.56	いいんです、ケイチさんと一緒に戦えたから	It is all right. I was able to fight|by your side, Keiichi-san.
+FINALE2S.STR:58	201.78	204.28	じゃあな	-
+FINALE2S.STR:59	204.32	207.38	じゃあな、鈴鹿	So long, Suzuka.
+FINALE2S.STR:60	207.38	209.63	おっと	-
+FINALE2S.STR:61	212.76	216.32	おっと、みーたちを忘れてもらっちゃ困るね	Whoa there! Don't you go|forgetting about us!
+FINALE2S.STR:62	216.32	217.38	みなさん	Everyone!
+FINALE2S.STR:63	217.38	218.86	生きとったんか	You're alive?!
+FINALE2S.STR:64	218.94	223.42	この先も未熟なお前たちだけに地球を任せたらおけんからな	I could hardly leave the Earth to you|alone, green as you still are.
+FINALE2S.STR:65	223.42	226.10	さあ、最後のエネルギー補給よ	Now, here is our|last energy supply!
+FINALE2S.STR:66	226.94	228.58	これでみんなで帰りましょう	Now we can all|go home together,
+FINALE2S.STR:67	228.58	230.46	さあ、地球に	to the Earth.
+FINALE2S.STR:68	235.26	238.36	結局、最後まで言えなかった	In the end, right to the last,|I could not say it.
+FINALE2S.STR:69	238.98	241.12	ん?何を言えなかったんだ?	Hm? What couldn't you say?
+FINALE2S.STR:70	241.40	243.38	え?あ、何でもない	Huh? Oh! It is nothing.
+FINALE2S.STR:71	243.38	246.64	その、後で	I, um... Later.
+FINALE2S.STR:72	247.32	250.98	ケガニー、エネルギー充填完了やで!	Kei-nii! We're all|charged up with energy!
+FINALE2S.STR:73	251.46	252.30	よーし!	All right!
+FINALE2S.STR:74	252.30	257.34	よし、SPWX、地球に向けて発進!	Geppy-XX,|set off for Earth!
+FINALE3S.STR:1	0.00	2.50	次回予告	-
+FINALE3S.STR:2	7.82	12.16	くそっ。もう使えるパワーが残ってないぜ!	Damn it! We've got no|usable power left!
+FINALE3S.STR:3	13.34	15.76	必殺技はもう撃てないぜ。	Can't fire any more|special attacks, either.
+FINALE3S.STR:4	15.76	20.42	いぃい!チェンジXXトリネード!	Eeeeei! Change!|Double X Tornado!
+FINALE3S.STR:5	26.88	28.88	くぅぅぅぅ!	-
+FINALE3S.STR:6	30.00	34.50	ディカブリックサンダー!	-
+FINALE3S.STR:7	38.16	40.38	チェンジ!ダブルエックスサンダー!	Change!|Double X Thunder!
+FINALE3S.STR:8	54.14	55.66	このまんじゃ、ラチが開かないで!	This is getting us nowhere.
+FINALE3S.STR:9	55.66	58.48	だって、武器がもうないんだもん!	But we don't have|any weapons left!
+FINALE3S.STR:10	60.00	64.84	ふんふん、よくやったと褒めてるだろう	You have fought well.|That much I grant you.
+FINALE3S.STR:11	65.02	69.86	だが、わしを倒すことはできんのだ	But to defeat me|is beyond your power.
+FINALE3S.STR:12	70.28	72.50	いや、武器はまだある	No! We've still got a weapon!
+FINALE3S.STR:13	72.50	73.72	ケイちゃん!	Kei-chan!
+FINALE3S.STR:14	73.72	75.60	チェンジダブルエックス!	Change! Double X!
+FINALE3S.STR:15	75.60	77.12	ファイヤー!	Fire!
+FINALE3S.STR:16	78.22	80.82	まだ、ダブルエックスの命がある	We've still got|Double X's life!
+FINALE3S.STR:17	80.82	83.26	ダブルエックスの…命?	Double X's... life?
+FINALE3S.STR:18	83.70	84.96	どういうこと?	What do you mean?
+FINALE3S.STR:19	84.96	88.12	そうだ、ダブルエックスの命、みんなの命!	That's right! Double X's life!|The lives of us all!
+FINALE3S.STR:20	88.12	89.94	俺が貰った!	I'm taking them with me!
+FINALE3S.STR:21	90.24	92.90	これがゲッピーXXの心臓!	This is the heart of Geppy-XX!
+FINALE3S.STR:22	93.40	95.74	これが最後の武器だ!	This is our final weapon!
+FINALE3S.STR:23	105.06	107.84	これが最後の超必殺技!	This is our final|super special attack!
+FINALE3S.STR:24	107.84	109.18	ゲッピーXX!	Geppy-XX!
+FINALE3S.STR:25	109.18	110.68	シャイニングハート!	Shining Heart!
+FINALE3S.STR:26	110.68	113.98	や、やめろー!	S-Stop!
+FINALE3S.STR:27	116.32	120.10	もう遅ぇ!アタック!	Too late! Attack!
+FINALE3S.STR:28	141.00	144.25	テロで塗ろう…	-
+FINALE3S.STR:29	148.36	150.44	セルセンス	-
+FINALE3S.STR:30	151.36	154.10	みんな、大丈夫?	Is everyone okay?
+FINALE3S.STR:31	154.18	157.52	ねえ、ジンちゃん、ケイちゃん	Hey... Jin-chan? Kei-chan?
+FINALE3S.STR:32	157.72	160.30	ケイちゃん、どうしたんだよ	Kei-chan, what's wrong?
+FINALE3S.STR:33	164.08	168.18	死んじゃったんだね、ケイちゃんも	You're dead, aren't you.|You too, Kei-chan.
+FINALE3S.STR:34	173.30	176.10	ペッピーダブルエックス	To Geppy-XX.
+FINALE3S.STR:35	177.26	183.10	私をここまで追い詰めたのは貴様らが初めてだ	You are the first who have ever|driven me this far.
+FINALE3S.STR:36	183.50	187.24	だが私は地球に降下し	But I shall now|descend to the Earth,
+FINALE3S.STR:37	187.24	194.00	今度は私自身の手で地球を死の星に変えてやる	and this time, by my own hand,|I shall turn it into a planet of death.
+FINALE3S.STR:38	194.96	198.16	戦う力もなくなった貴様らは	You wretches, who no longer have|the strength to fight,
+FINALE3S.STR:39	198.16	205.44	そこで故郷が滅びる様をゆっくりと見ているがいい	may stay there and watch at your leisure|as your homeland perishes.
+FINALE3S.STR:40	205.82	208.94	あいつ、生きてたよ	He's still alive.
+FINALE3S.STR:41	209.20	212.45	ベビーは地球へ	-
+FINALE3S.STR:42	213.28	215.34	デービンは地球へ	Devin's going to Earth.
+FINALE3S.STR:43	216.04	220.22	私にはもう戦う力は残ってない	And I don't have any|strength left to fight.
+FINALE3S.STR:44	221.36	224.86	どうすればいいんだよ、一体	What am I supposed to do?
+FINALE3S.STR:45	230.50	233.18	まだ全部諦めることはないじゃないか	It's too soon to give up|on everything.
+FINALE3S.STR:46	233.18	235.10	チンちゃん	Jin-chan...
+FINALE3S.STR:47	235.10	239.78	そうそうロミンお前にはまだ命があるじゃないか命	-That's right. Romi, you still have a life.|-A life?
+FINALE3S.STR:48	240.40	244.96	そうや人の命は最大最強の武器なんや	That's right! A human life's the biggest,|strongest weapon there is!
+FINALE3S.STR:49	244.96	247.40	MPXXの心だよ心	-And there's Double X's heart.|-Heart?
+FINALE3S.STR:50	247.40	252.36	わいらは死んでXXの心になったんや	We died, an' we became|the heart o' Double X!
+FINALE3S.STR:51	252.52	256.20	XXには俺たちの心がある	Double X has our hearts.
+FINALE3S.STR:52	257.80	259.92	そして、君という命が	And it has you. A life.
+FINALE3S.STR:53	259.92	262.82	それが最後の武器だ	That is the final weapon.
+FINALE3S.STR:54	263.08	265.24	見てみろよ、外	Take a look. Outside.
+FINALE3S.STR:55	265.24	269.76	見える、見えるよ	I can see it... I can see it!
+FINALE3S.STR:56	270.18	272.50	みんなの心が	Everyone's hearts...
+FINALE3S.STR:57	281.88	285.70	分かったよ、このままじっとしてても	I understand now.|If I just sit here,
+FINALE3S.STR:58	285.78	287.52	何も始まんないもんね	nothing will ever begin.
+FINALE3S.STR:59	287.52	291.40	一緒に帰ろう地球へ	Let's go home together.|To Earth.
+JARG_X1S.STR:1	30.00	33.75	ゲッピーダブルXよ	-
+JARG_X1S.STR:2	34.50	36.54	ゲッピーダブルXよ	Geppy-XX.
+JARG_X1S.STR:3	36.70	39.06	ここから先は行かせるぞ	You shall go no farther.
+JARG_X2S.STR:1	30.00	33.75	ゲッピーダブルXよ	-
+JARG_X2S.STR:2	34.50	36.54	ゲッピーダブルXよ	Geppy-XX.
+JARG_X2S.STR:3	36.70	39.06	ここから先は行かせるぞ	You shall go no farther.
+JARG_X3S.STR:1	30.00	33.75	ゲッピーダブルXよ	-
+JARG_X3S.STR:2	34.50	36.54	ゲッピーダブルXよ	Geppy-XX.
+JARG_X3S.STR:3	36.70	39.06	ここから先は行かせるぞ	You shall go no farther.
+KLU_CMS.STR:1	0.00	3.72	舐めた橋を渡って、あの男が帰ってきた。	Across the Bridge of Tears,|that man has returned.
+KLU_CMS.STR:2	3.72	8.08	壮絶なる男のキックボクシング漫画	^"Kurubushi of the Day After Tomorrow"|The Trailer
+KLU_CMS.STR:3	8.08	10.92	壮絶なる男のキックボクシング漫画。	One man's fierce and furious|kickboxing manga!
+KLU_CMS.STR:4	11.38	13.24	あさってのために立て。	Rise, for the day|after tomorrow!
+KLU_CMS.STR:5	13.98	15.52	辰んだくるぶし。	Stand up, Kurubushi!
+KLU_CMS.STR:6	18.64	22.76	同時上映は、第二期、くるぶし野球軍。	^Also showing: the smash hit|Kurubushi Baseball Team!
+KLU_CMS.STR:7	30.00	32.00	ありがとうございました。	Coming soon to theaters!!|(planned)
+M01_1_1S.STR:1	0.00	2.86	エックスブレイド	-
+M01_1_1S.STR:2	2.86	7.06	エックスブーメラン!	X Boomerang!
+M01_1_2S.STR:1	1.06	2.46	一発で決めるぜ。	One shot will do it.
+M01_1_2S.STR:2	2.66	4.96	エックスミサイル!	X Missile!
+M01_1_3S.STR:1	0.00	1.64	特大!	Extra-large...
+M01_1_3S.STR:2	1.64	4.62	エックスキャノン砲じゃ!	X Cannon, comin' at ya!
+M01_2_1S.STR:1	0.00	5.06	シャイニングバードクラッシュ!	Shining Bird Crash!
+M02_1_1S.STR:1	0.00	5.08	シャイニングバードクラッシュ!	Shining Bird Crash!
+M02_1_2S.STR:1	1.06	2.46	一発で決めるぜ!	One shot will do it.
+M02_1_2S.STR:2	2.66	4.96	エックスミサイル!	X Missile!
+M02_1_3S.STR:1	0.00	2.18	必殺、台風投げじゃ!	Deadly Typhoon Throw!
+M02_1_3S.STR:2	3.50	5.00	UrGibibibibibibibibibibibibibab!	-
+M02_1_3S.STR:3	8.00	10.00	うううううううううううううううううut	-
+M02_2_1S.STR:1	0.00	5.10	シャイニングバードクラッシュ!	Shining Bird Crash!
+M02_2_2S.STR:1	0.00	3.54	スクリューアタック!	Screw Attack!
+M02_2_3S.STR:1	1.22	4.38	特大、エックスキャノン砲じゃ!	Extra-large X Cannon,|comin' at ya!
+M02_2_3S.STR:2	6.06	7.76	次回予告	-
+M02_2_3S.STR:3	7.76	8.90	次回予告	-
+M02_2_3S.STR:4	10.92	13.62	次回予告	-
+M03_1_1S.STR:1	0.00	3.88	行くぜ、ギギ、エックスリムーブ!	Here I go!|Deadly X Remove!
+M03_1_1S.STR:2	15.56	20.34	カンタロウは、元に戻って幸せやったんやろか。	Ya think Kantaro's happy,|now he's back to his old self?
+M03_1_1S.STR:3	20.34	21.60	さあな。	Who knows.
+M03_1_1S.STR:4	22.08	26.46	でもこんなひどいことをする宇宙悪魔帝国を、俺は許さん!	But I'll never forgive the Space Demon|Empire for doing something this cruel!
+M03_1_1S.STR:5	26.46	29.80	サイゼルガン太郎	Farewell, Kantaro!
+M03_1_2S.STR:1	0.92	2.46	一発で決めるぜ!	One shot will do it.
+M03_1_2S.STR:2	2.56	4.96	エックスミサイル!	X Missile!
+M03_2_1S.STR:1	0.00	5.16	シャイニングバードクラッシュ!	Shining Bird Crash!
+M03_2_2S.STR:1	1.04	2.46	一発で決めるぜ。	One shot will do it.
+M03_2_2S.STR:2	2.68	4.96	エックスミサイル!	X Missile!
+M03_2_3S.STR:1	0.00	3.48	必殺、六甲山おろしじゃあ!	Deadly Rokko Oroshi!
+M04_1_1S.STR:1	0.00	3.60	トゥー、エックスワン、キック。	Haaah! X-One Kick!
+M04_1_1S.STR:2	6.08	9.54	宇宙悪魔帝国、万歳!	Long live the|Space Demon Empire!
+M04_1_2S.STR:1	1.04	2.46	一発で決めるぜ。	One shot will do it.
+M04_1_2S.STR:2	2.66	4.96	エックスミサイル!	X Missile!
+M5_1_1FS.STR:1	5.36	7.80	イチケン、ハイアーケン、テンジュウカラタケオトシー!	Here I go!|Fire Sword!
+M5_1_1FS.STR:2	7.80	11.40	エンディング	Heaven's Judgment|Bamboo Splitter!
+M5_1_1FS.STR:3	11.40	14.40	エンディング弟よ!	B-Brother!!
+M5_1_1MS.STR:1	0.00	2.50	次回予告	-
+M5_1_1MS.STR:3	5.36	7.84	行くぞ!ファイヤー剣!	Here I go!|Fire Sword!
+M5_1_1MS.STR:4	7.88	11.20	天誅唐竹落とし!	Heaven's Judgment|Bamboo Splitter!
+M5_1_1MS.STR:5	12.50	14.40	弟よ!	B-Brother!!
+M5_1_1MS.STR:2	17.92	18.92	ありがとうございました。	-
+M5_1_2FS.STR:1	0.00	1.46	とろめよ!	This ends it!
+M5_1_2FS.STR:2	1.46	4.84	サンダーイリュージョンスピアー!	Thunder Illusion Spear!
+M5_1_2MS.STR:1	0.00	1.38	これでとどめだ!	This ends it.
+M5_1_2MS.STR:2	2.06	5.08	ダイリュージョン、スピアー!	Thunder Illusion Spear!
+M5_1_3FS.STR:1	3.90	7.70	ラブリー、エンジェルパンチ!	Lovely Angel Punch!
+M5_1_3MS.STR:1	1.28	2.54	いや、100発!	Spirit times a hundred!
+M5_1_3MS.STR:2	2.54	4.06	やったぜ!	I'm gonna let 'em have it!
+M5_1_3MS.STR:3	4.70	7.76	ものすごい通天閣パンチだ!	Tremendous|Tsutenkaku Punch!
+M6_1_1FS.STR:1	0.86	4.30	ゴッドシャイニングクラッシュ!	God Shining Crash!
+M6_1_1MS.STR:1	1.00	8.40	ゴーッドシャイニングクラッシュ!	God Shining Crash!
+M6_1_2FS.STR:1	0.50	4.96	とどめよ、サンダーイリュージョンスピアー!	This ends it!|Thunder Illusion Spear!
+M6_1_2MS.STR:1	0.00	1.34	これでとどめだ!	This ends it.
+M6_1_2MS.STR:2	1.78	4.80	ザ・ダイリュージョン、スピア!	Thunder Illusion
+M6_1_2MS.STR:3	4.80	6.00	スピアー!	Spear!
+M6_1_3FS.STR:1	0.00	4.18	えーい!ダンチャンさーんちぃぃぃぃぃー!	Hiyaaah!|Angel Punch!
+M6_1_3MS.STR:1	0.00	3.50	新幹線ビーストの振動部はここへ!	The Shinkansen Beast's heart|is right here!
+M6_22FMS.STR:1	0.00	3.50	ううゅあああああ	-
+M6_22FMS.STR:2	15.34	16.40	うおう	-
+M6_22FMS.STR:3	16.40	18.28	ny	-
+M6_22FMS.STR:4	18.28	19.70	うわあ	-
+M6_22FMS.STR:5	19.70	22.70	backwards	-
+M6_22FMS.STR:6	22.70	24.70	ありがとうございました	-
+M6_2_1FS.STR:1	0.92	4.32	ゴッドシャイニングクラッシュ!	God Shining Crash!
+M6_2_1MS.STR:1	0.00	4.42	ゴールドシャイニング、ク	God Shining
+M6_2_1MS.STR:2	5.82	8.12	ラッシュ!	Crash!
+M6_2_3FS.STR:1	0.00	4.06	バブリー!エンジェルパンチー!	-
+M6_2_3FS.STR:2	4.06	7.94	エンジェルパンジー	Lovely Angel Punch!
+M6_2_3MS.STR:1	1.50	2.80	ヤイ、ヒャッパツ!	Spirit times a hundred!
+M6_2_3MS.STR:2	2.96	4.16	ヤッタンゼ!	I'm gonna let 'em have it!
+M6_2_3MS.STR:3	4.96	7.86	オーナスゴイツーテンカグパッシャー!	Tremendous|Tsutenkaku Punch!
+M7_1_1FS.STR:1	0.92	4.32	ゴッドシャイニングクラッシュ!	God Shining Crash!
+M7_1_1MS.STR:1	0.00	4.00	おーっとしちゃいぬ!	God Shining
+M7_1_1MS.STR:2	4.50	7.50	クラッシュ!	Crash!
+M7_1_2FS.STR:1	0.50	4.98	とどめよ、スンダーイリュージョンスピアー!	This ends it!|Thunder Illusion Spear!
+M7_1_2MS.STR:1	0.00	1.20	これでとどめだ!	This ends it.
+M7_1_2MS.STR:2	1.54	4.86	サンダーイリュージョン、スピアー!	Thunder Illusion
+M7_1_2MS.STR:3	4.86	6.00	スピアー!	Spear!
+M7_1_3FS.STR:1	0.84	5.36	行くよー!マママ大爆発だねー!	Here gooooes!|Magma Great Explosion Throw!
+M7_1_3FS.STR:2	5.68	7.96	あっち行ってー!	Go awaaay!
+M7_1_3MS.STR:1	0.00	1.40	行くで!	Here goes!
+M7_1_3MS.STR:2	1.68	5.12	マグマ大爆発投げじゃ!	Magma Great|Explosion Throw!
+M7_1_3MS.STR:3	5.80	7.66	ウリャー!	-
+M7_2_1FS.STR:1	0.00	1.00	行くぜ!	Let's go!
+M7_2_1FS.STR:2	6.94	10.20	宇宙悪魔帝国、行くわれ!	-
+M7_2_1MS.STR:1	0.40	2.96	行くぞ!エックスファイヤー!	Here I go!|X Fire!
+M7_2_1MS.STR:2	3.90	6.26	全弾、一斉発射!	All weapons, fire at once!
+M7_2_1MS.STR:3	6.92	10.18	宇宙悪魔帝国に、行くわれ!	-
+M7_2_2FS.STR:1	0.52	4.76	とどめよ、スナーイリュージョンスピア!	This ends it!|Thunder Illusion Spear!
+M7_2_2MS.STR:1	0.00	1.20	これでとどめだ!	This ends it.
+M7_2_2MS.STR:2	1.60	4.84	スンダーイリュージョン、スピアー!	Thunder Illusion
+M7_2_2MS.STR:3	4.84	6.00	スピアー!	Spear!
+M7_2_3FS.STR:1	3.90	7.68	ラブリーエンジェルパンチ	Lovely Angel Punch!
+M7_2_3MS.STR:1	1.22	4.06	ヒャンパツ!やったぜ!	Spirit times a hundred!|I'm gonna let 'em have it!
+M7_2_3MS.STR:2	4.78	7.76	凄い!通天閣パンチだ!	Tremendous|Tsutenkaku Punch!
+M8_1_1FS.STR:1	0.92	4.32	ゴッドシャイニングクラッシュ!	God Shining Crash!
+M8_1_1MS.STR:1	1.06	4.64	ゴーッドシャイニング、ク	God Shining
+M8_1_1MS.STR:2	5.78	8.06	ラッシュ!	Crash!
+M8_1_2FS.STR:1	0.00	3.94	今ね、行くわよ、クラッシーイリュージョン!	Now, here I go!|Gravity Illusion!
+M8_1_2MS.STR:1	0.00	1.24	これでとどめだ!	This ends it.
+M8_1_2MS.STR:2	2.18	5.34	ナビティ、リュージョン!	Gravity Illusion!
+M8_1_3FS.STR:1	3.90	7.70	ラブリー、エンジェルパンチ!	Lovely Angel Punch!
+M8_1_3MS.STR:1	1.40	3.84	100発!やった!	Spirit times a hundred!|I'm gonna let 'em have it!
+M8_1_3MS.STR:2	4.82	7.58	凄い!通天閣パンチ!	Tremendous|Tsutenkaku Punch!
+MGZINCMS.STR:1	0.94	5.10	楽しいテレビ用5月号はゲッP-X大特集号だ。	The May issue of Fun TV King|is a giant Geppy-X special!
+MGZINCMS.STR:2	5.10	7.28	漫画も大好評連載中。	With hit manga series, too!
+MGZINCMS.STR:3	7.28	10.66	空飛ぶゲッP-X基地が付録についてるよ。	And it comes with a|flying Geppy-X base!
+MGZINCMS.STR:4	10.66	13.26	楽しいテレビ用5月号。	Fun TV King, May issue!
 OPNG_XS.STR:1	0.00	2.00	POMB	
-OPNG_XS.STR:2	17.50	22.00	立ち上がれ! 勇気を胸に	
-OPNG_XS.STR:3	23.50	28.00	走り出せ! 俺は負けない	
-OPNG_XS.STR:4	30.00	36.04	平和砕く 悪の使者を 迎え撃つぜ 無敵のパワー	
-OPNG_XS.STR:5	36.04	40.24	悪化に 飛べる	
-OPNG_XS.STR:6	42.80	47.82	闇を切り裂け ヘッピービーム	
-OPNG_XS.STR:7	48.80	51.88	未だとどめの	
-OPNG_XS.STR:8	52.08	56.22	シャインクラッシュ	
-OPNG_XS.STR:9	56.22	60.24	三つの誓い合わせて	
-OPNG_XS.STR:10	62.24	66.12	厄介だ不滅の力	
-OPNG_XS.STR:11	68.04	72.96	あの一球の見守りのために行くぞ	
+OPNG_XS.STR:2	17.50	22.00	立ち上がれ! 勇気を胸に	^Rise up now, with|courage in your heart!
+OPNG_XS.STR:3	23.50	28.00	走り出せ! 俺は負けない	^Break into a run!|I will never lose!
+OPNG_XS.STR:4	30.00	36.04	平和砕く 悪の使者を 迎え撃つぜ 無敵のパワー	^Evil's envoys come to shatter peace.|I'll meet them with matchless power,
+OPNG_XS.STR:5	36.04	40.24	悪化に 飛べる	^burning crimson red!
+OPNG_XS.STR:6	42.80	47.82	闇を切り裂け ヘッピービーム	^Slice through the darkness,|Geppy Beam!
+OPNG_XS.STR:7	48.80	51.88	未だとどめの	^Now! Finish them off!
+OPNG_XS.STR:8	52.08	56.22	シャインクラッシュ	^Shine Crash!!
+OPNG_XS.STR:9	56.22	60.24	三つの誓い合わせて	^Three vows joined as one!
+OPNG_XS.STR:10	62.24	66.12	厄介だ不滅の力	^Combine! The power|that never dies!
+OPNG_XS.STR:11	68.04	72.96	あの一球の見守りのために行くぞ	^For the future of this|blue Earth, here we go!
 OPNG_XS.STR:12	74.72	76.10	Yippee!	
-OPNG_XS.STR:13	76.10	78.60	ユッピー!	
-OPNG_XS.STR:14	78.60	80.40	ヘイ!	
-OPNG_XXS.STR:1	18.00	21.34	宇宙人の戦い	
-OPNG_XXS.STR:2	23.12	24.86	宇宙戦略	
-OPNG_XXS.STR:3	26.06	26.60	宇宙戦略	
-OPNG_XXS.STR:4	26.60	27.34	宇宙戦略	
-OPNG_XXS.STR:5	27.34	28.10	宇宙戦略	
-OPNG_XXS.STR:6	28.10	29.18	宇宙戦略	
-OPNG_XXS.STR:7	29.18	32.92	愛する者を守るために	
-OPNG_XXS.STR:8	32.92	36.00	ためらいを 涙も捨て	
-OPNG_XXS.STR:9	36.00	40.28	命を 懸ける	
-OPNG_XXS.STR:10	42.58	45.76	悪を砕くぞ	
-OPNG_XXS.STR:11	45.85	48.12	敵を知る	
-OPNG_XXS.STR:12	48.75	51.82	キリスト軍団	
-OPNG_XXS.STR:13	52.18	60.28	殲滅だラクミックの命燃やして	
-OPNG_XXS.STR:14	62.10	66.12	火に死んだ鋼の心	
-OPNG_XXS.STR:15	68.58	73.14	輝く未来 その手で掴め現実を	
+OPNG_XS.STR:13	76.10	78.60	ユッピー!	^Geppy...
+OPNG_XS.STR:14	78.60	80.40	ヘイ!	^...X!
+OPNG_XXS.STR:1	18.00	21.34	宇宙人の戦い	^Burn bright now, with|fighting spirit in your heart!
+OPNG_XXS.STR:2	23.12	24.86	宇宙戦略	^Have no fear!
+OPNG_XXS.STR:3	26.06	26.60	宇宙戦略	-
+OPNG_XXS.STR:4	26.60	27.34	宇宙戦略	^Smite the Demons!
+OPNG_XXS.STR:5	27.34	28.10	宇宙戦略	^Smite the Demons!
+OPNG_XXS.STR:6	28.10	29.18	宇宙戦略	^Smite the Demons!
+OPNG_XXS.STR:7	29.18	32.92	愛する者を守るために	^To protect the ones I love,
+OPNG_XXS.STR:8	32.92	36.00	ためらいを 涙も捨て	^I cast off doubt and tears alike
+OPNG_XXS.STR:9	36.00	40.28	命を 懸ける	^and stake my life on it!
+OPNG_XXS.STR:10	42.58	45.76	悪を砕くぞ	^I'll smash evil down!
+OPNG_XXS.STR:11	45.85	48.12	敵を知る	^X Drill!
+OPNG_XXS.STR:12	48.75	51.82	キリスト軍団	^The Beast army
+OPNG_XXS.STR:13	52.18	60.28	殲滅だラクミックの命燃やして	^is wiped out!|Three lives burn as one!
+OPNG_XXS.STR:14	62.10	66.12	火に死んだ鋼の心	^Transform! Heart of steel!
+OPNG_XXS.STR:15	68.58	73.14	輝く未来 その手で掴め現実を	^Seize the shining future with|your own hands! Here we go!
 OPNG_XXS.STR:16	74.56	75.94	GIFT	
-OPNG_XXS.STR:17	75.94	78.70	ギュッピー!	
-OPNG_XXS.STR:18	78.70	80.20	ギュッ!	
-PROLOGS.STR:1	29.98	33.54	宇宙悪魔帝国のビースト軍団の威力の前に	
-PROLOGS.STR:2	33.54	35.04	ヒレフスがいい	
-QFS.STR:1	17.32	18.32	ありがとうございました	
-S51NM1S.STR:1	3.00	4.94	今じゃ、Gボタンを押して、	
-S51NM1S.STR:2	4.94	8.28	フェニックス・チェンジ・ダブルXと叫ぶのじゃ!	
-S51NM1S.STR:3	8.28	9.40	このボタンか。	
-S51NM1S.STR:4	9.72	13.26	行くぜ!フェニックス・チェンジ・ダブルX!	
-S51NM1S.STR:5	13.98	17.50	フェニックス・チェンジ・ダブルXや!	
-S51NM1S.STR:6	30.00	33.00	な、なに!?	
-S51NM1S.STR:7	37.20	39.92	なに	
-S51NM2S.STR:1	0.00	4.60	今じゃGボタンを押してフェニックスチェンジダブルXの掛け物じゃ	
-S51NM2S.STR:2	4.60	8.28	フェニックス・チェンジ・ダブルエックスとさげものじゃ!	
-S51NM2S.STR:3	8.28	9.50	え、このボタンか。	
-S51NM2S.STR:4	9.82	14.38	いくぞ! フェニックス・チェンジ・ダブルエックス!	
-S51NM2S.STR:5	14.38	17.42	フェニックス・チェンジ・ダブルエックスや!	
-S51NM2S.STR:6	30.00	33.00	な、なに!?	
-S51NM2S.STR:7	38.48	40.28	な、なに!?	
-S51NM3S.STR:1	3.04	4.98	今じゃ、Gボタンを押して、	
-S51NM3S.STR:2	4.98	8.30	フェニックス・チェンジ・ダブルXと作りものじゃ。	
-S51NM3S.STR:3	8.30	9.48	このボタンか。	
-S51NM3S.STR:4	9.88	13.96	行くぞ!フェニックス・チェンジ・ダブルX!	
-S51NM3S.STR:5	14.36	17.56	フェニックス・チェンジ・ダブルXです!	
-S51NM3S.STR:6	30.00	33.00	な、なに!?	
-S51NM3S.STR:7	38.00	39.92	な、なに!?	
-SHAP_CMS.STR:1	0.00	1.84	シャンプー嫌だよー!	
-SHAP_CMS.STR:2	2.50	6.94	そんな時はゲッP-Xシャンプー!	
-SHAP_CMS.STR:3	7.40	10.46	目に入っても痛くないのよ!	
-SHAP_CMS.STR:4	11.12	12.76	ほんとだー!	
-SHAP_CMS.STR:5	13.12	16.30	これならシャンプーも大好きやね!	
-SHAP_CMS.STR:6	16.30	18.90	ソース味も新発売だねー!	
-ST3_EPS.STR:1	2.62	5.56	うむ、もうゲッP-Xだ。	
-ST3_EPS.STR:2	5.70	7.50	もう暦だし。	
-ST3_EPS.STR:3	7.76	12.06	お兄たま、待って、待ってください。	
-ST3_EPS.STR:4	12.78	15.28	えほーい	
-ST3_EPS.STR:5	19.28	21.46	おいさーっと	
-ST3_EPS.STR:6	21.50	28.00	高豊利勢を払って、宇宙悪魔帝国の日本氷河期作戦は阻止	
-ST3_EPS.STR:7	28.00	29.00	された。	
-ST3_EPS.STR:8	29.14	36.18	太郎くんは大自然から使わされた山の妖精だったのかもしれない	
-TORIS.STR:1	29.70	30.70	エンジン音	
-TORIS.STR:2	30.70	32.00	ありがとうございました	
-USI_X1S.STR:1	0.00	1.60	とろっとろ!	
-USI_X1S.STR:2	15.94	17.56	バクナロン届け!	
-USI_X1S.STR:3	17.56	19.68	もしかしてこいつが…	
-USI_X1S.STR:4	20.76	22.40	ゲッピーエックス!	
-USI_X1S.STR:5	22.46	26.12	このウシビーストそのものが超隠しバクナロンだ!	
-USI_X1S.STR:6	26.20	28.96	くそ!どうすれば…	
-USI_X2S.STR:1	0.00	7.50	バッ、バクナーのとこや! もしかして、こいつが!	
-USI_X2S.STR:2	15.94	17.56	バクナロン届け!	
-USI_X2S.STR:3	17.56	19.68	もしかしてこいつが…	
-USI_X2S.STR:4	20.76	22.40	ゲッピーエックス!	
-USI_X2S.STR:5	22.46	26.12	このウシビーストそのものが超隠しバクナロンだ!	
-USI_X2S.STR:6	26.20	28.96	くそ!どうすれば…	
-USI_X3S.STR:1	0.00	2.00	バッハ	
-USI_X3S.STR:2	15.94	17.56	バクナロン届け!	
-USI_X3S.STR:3	17.56	19.68	もしかしてこいつが…	
-USI_X3S.STR:4	20.76	22.40	ゲッピーエックス!	
-USI_X3S.STR:5	22.46	26.10	このウシビーストそのものが超隠しバクナロンだ!	
-USI_X3S.STR:6	26.10	28.80	クソ!どうすれば!	
-YK2_1EXS.STR:1	0.00	2.54	なんてこった	
-YK2_1EXS.STR:2	2.54	3.70	なんてこった。	
-YK2_1EXS.STR:3	4.20	6.50	魚屋の魚がみんな売り切れちまった。	
-YK2_1EXS.STR:4	6.94	10.52	海で宇宙ビーストが暴れて魚が獲れないらしいんだ。	
-YK2_1EXS.STR:5	10.52	13.98	てなわけで次回、深海悪魔作戦をたたけ。	
-YK2_1EXS.STR:6	14.44	17.36	君たちの食卓はゲッPが守るぜ。	
-YK3_1EXS.STR:1	0.00	5.24	立ち上がれ、勇気を胸に、と。	
-YK3_1EXS.STR:2	5.60	8.60	公園で俺様のリサイタルをするからな。	
-YK3_1EXS.STR:3	8.60	12.50	絶対来いよな。来なかったらぶーっとばすぞ。	
-YK3_1EXS.STR:4	12.92	16.62	次回、うなれ必殺、六甲山卸。	
-YK3_1EXS.STR:5	16.92	18.28	頼むでー。	
-YK4_1EXS.STR:1	0.00	2.08	おたよりコーナー。	
-YK4_1EXS.STR:2	2.30	4.94	奈良市のペンネームミシェールさんから。	
-YK4_1EXS.STR:3	5.26	8.96	好きな女の子のスリッパを枕にしてる僕は変でしょうか?	
-YK4_1EXS.STR:4	8.96	10.12	だって。	
-YK4_1EXS.STR:5	10.68	12.08	その通り。	
-YK4_1EXS.STR:6	12.28	16.00	次回、さらば友よ、富士山爆発。	
-YK4_1EXS.STR:7	16.46	18.88	えーと、なんだっけ。	
-YK51EXS2.STR:1	0.54	2.06	終わった!	
-YK51EXS2.STR:2	3.32	9.56	かけがえのない友を失い、そしてゲッPも宇宙に消えた。	
-YK51EXS2.STR:3	9.88	11.74	次回は、よみがえれ!	
-YK51EXS2.STR:4	11.74	15.18	ゲッDX。俺はもう死んでいる。	
-YK5_1EXS.STR:1	0.44	3.16	おっちゃん、ゲッP人形くれへんか?	
-YK5_1EXS.STR:2	3.48	6.42	えっと、1800円やから。	
-YK5_1EXS.STR:3	6.42	7.94	はい、2000円。	
-YK5_1EXS.STR:4	7.96	10.46	はい、お釣り200万円。	
-YK5_1EXS.STR:5	10.46	11.56	こうよいな。	
-YK5_1EXS.STR:6	11.74	14.82	そういうわけで、次回、よみがえれ!	
-YK5_1EXS.STR:7	14.82	16.30	ゲッP-X。	
-YK5_1EXS.STR:8	16.30	18.72	おっちゃんって、何してる人?	
-YK_2_1S.STR:1	0.00	4.92	石油を運ぶタンカーが次々と謎の沈没を遂げていた。	
-YK_2_1S.STR:2	5.06	6.74	おかげで物価は上がるし、	
-YK_2_1S.STR:3	6.74	11.16	トイレットペーパーはないから新聞紙使ったりしてもう大変だぜ。	
-YK_2_1S.STR:4	11.52	15.44	次週のゲッP-Xは深海悪魔作戦を叩け、	
-YK_2_1S.STR:5	15.44	18.66	日本の経済は俺たちが守る!	
-YK_3_1S.STR:1	0.74	3.00	北海道に氷河期がやってきたんや。	
-YK_3_1S.STR:2	3.00	6.98	街は凍り、カップ麺は出来上がる前にカチンコチンや。	
-YK_3_1S.STR:3	7.02	10.66	うひゃー、寒いのは苦手や。	
-YK_3_1S.STR:4	10.66	13.46	次回のゲッP-Xは、うなれ!	
-YK_3_1S.STR:5	13.46	15.80	必殺六甲山卸。	
-YK_3_1S.STR:6	15.88	17.56	見たってやー。	
-YK_4_1S.STR:1	1.44	4.80	富士山に超隠し爆弾が仕掛けられてしまった。	
-YK_4_1S.STR:2	5.42	9.74	富士山大爆発を阻止するため、俺たちゲッP-Xが出撃する。	
-YK_4_1S.STR:3	10.18	14.14	次回、さらば友よ、富士山爆発5秒前。	
-YK_4_1S.STR:4	14.70	18.24	ゲッP-Xのような真似は危ないから絶対にしないでね。	
-YK_5_1S.STR:1	0.48	5.18	ゲッP-X不在の地球に巨大な侵略の魔の手が伸びる。	
-YK_5_1S.STR:2	5.88	10.20	新たなメンバーの加わったチームは試作ロボでの不利な戦闘を余儀	
-YK_5_1S.STR:3	10.20	11.20	なくされます。	
-YK_5_1S.STR:4	12.04	16.56	次回、よみがえれゲッP-X、不死鳥のように。	
-YK_5_1S.STR:5	17.74	19.00	見てくださいね。	
-YK_6_1S.STR:1	0.80	4.60	そろそろ話のネタも尽きてきたゲッP-XX。	
-YK_6_1S.STR:2	4.60	6.92	次回は修学旅行の子供たちが、	
-YK_6_1S.STR:3	6.92	10.96	まぬけにも新幹線ビーストに閉じ込められてしまった。	
-YK_6_1S.STR:4	10.96	13.90	俺たちXXチームは京都に飛んだ。	
-YK_6_1S.STR:5	13.90	16.52	恐怖、死を呼ぶ修学旅行。	
-YK_6_1S.STR:6	16.52	19.16	こいつはすごいらしいぜ。	
-YK_6_2S.STR:1	0.98	4.50	そろそろ話のネタも尽きてきたゲッP-XX。	
-YK_6_2S.STR:2	4.90	6.44	修学旅行の子供たちが、	
-YK_6_2S.STR:3	6.44	9.62	まぬけにも新幹線ビーストに閉じ込められちまった。	
-YK_6_2S.STR:4	10.04	12.68	あたしたちXXチームは京都に飛んだ。	
-YK_6_2S.STR:5	13.26	15.86	恐怖!死を呼ぶ修学旅行!	
-YK_6_2S.STR:6	15.94	18.24	こいつは、すごいらしいぜ!	
-YK_6_3S.STR:1	0.80	4.60	そろそろ話のネタも尽きてきたゲッP-XX。	
-YK_6_3S.STR:2	4.60	6.92	次回は修学旅行の子供たちが、	
-YK_6_3S.STR:3	6.92	10.96	まぬけにも新幹線ビーストに閉じ込められてしまった。	
-YK_6_3S.STR:4	10.96	13.90	俺たちXXチームは京都に飛んだ。	
-YK_6_3S.STR:5	13.90	16.52	恐怖、死を呼ぶ修学旅行。	
-YK_6_3S.STR:6	16.52	19.16	こいつはすごいらしいぜ。	
-YK_6_4S.STR:1	0.00	3.74	やあ、ロボットも新型になったし、絶好調だよね。	
-YK_6_4S.STR:2	4.70	6.04	ん?そうね。	
-YK_6_4S.STR:3	6.26	10.64	なんか後半になってラブコメなんかしちゃって、憎いねこの。	
-YK_6_4S.STR:4	10.90	11.80	はいはい。	
-YK_6_4S.STR:5	11.80	16.24	さて次週は、恐怖、死を呼ぶ修学旅行。	
-YK_6_4S.STR:6	16.54	19.44	そろそろストーリーにも飽きてくる頃だよね。	
-YK_7_1S.STR:1	2.42	5.36	東の空に宵の明星が輝くとき、	
-YK_7_1S.STR:2	5.36	8.64	一機のロボットが宇宙へと上がっていく。	
-YK_7_1S.STR:3	10.98	16.60	次回、宇宙悪魔法の恐怖、羽ばたけゲッP-XXX。	
-YK_7_1S.STR:4	16.78	20.12	地球滅亡まで、あと24時間。	
-YK_7_1S.STR:5	20.12	23.00	あと24時間しかないや。	
-YK_7_2S.STR:1	0.00	2.62	東の空に宵の明星が輝く時	
-YK_7_2S.STR:2	2.62	5.02	東の空に宵の明星が輝くとき、	
-YK_7_2S.STR:3	5.02	8.28	一機のロボットが宇宙へと昇っていく。	
-YK_7_2S.STR:4	8.28	10.92	次回宇宙悪魔法の恐怖	
-YK_7_2S.STR:5	10.92	15.64	次回、宇宙悪魔法の恐怖、羽ばたけゲッP-XXX。	
-YK_7_2S.STR:6	15.64	18.12	地球滅亡まであと24時間	
-YK_7_2S.STR:7	18.12	22.18	地球滅亡まであと24時間、あと24時間しかないんです!	
-YK_7_3S.STR:1	2.22	5.22	東の空に宵の明星が輝くとき、	
-YK_7_3S.STR:2	5.22	8.20	一機のロボットが宇宙へと昇っていく。	
-YK_7_3S.STR:3	9.92	15.42	次回、宇宙悪魔法の恐怖、羽ばたけゲッP-XX。	
-YK_7_3S.STR:4	16.86	19.94	地球滅亡まで、あと24時間。	
-YK_7_3S.STR:5	20.40	22.38	あと24時間しかないんだ!	
-YK_7_4S.STR:1	1.80	6.38	ところで、なかなか進まない地球侵略ですが、艦長、	
-YK_7_4S.STR:2	6.38	9.48	僕はどうしたらいいんでしょうか。	
-YK_7_4S.STR:3	10.12	13.20	宇宙悪魔砲で撃て!	
-YK_7_4S.STR:4	13.36	19.14	そういうわけで、次回、宇宙悪魔砲の恐怖、羽ばたけゲッP-X。	
-YK_7_4S.STR:5	19.34	21.48	さようなら!	
-YK_8_1S.STR:1	1.78	5.36	今までゲッP-XXを応援してくれたみんな、ありがとう。	
-YK_8_1S.STR:2	5.86	11.24	次週、宇宙悪魔帝国の最後、ゲッP-XXを永遠に、で、	
-YK_8_1S.STR:3	11.24	12.56	最終回だ。	
-YK_8_1S.STR:4	13.04	17.22	さよなら、そしてありがとう、ゲッP-XX。	
-YK_8_1S.STR:5	17.80	21.72	ゲッP-XXは、永久に不滅のマシンだぜ。	
-YK_8_2S.STR:1	1.78	5.62	今までゲッP-XXを応援してくれたみんな、ありがとう。	
-YK_8_2S.STR:2	5.92	12.00	次週、宇宙悪魔帝国の最後、ゲッP-XXを永遠にで最終回だ。	
-YK_8_2S.STR:3	12.02	15.38	さようなら、そしてありがとう、ゲッP-XX。	
-YK_8_2S.STR:4	15.80	19.64	ゲッP-XXは永久に不滅の魔神だぜ。	
-YK_8_3S.STR:1	1.74	6.12	今までゲッP-XXを応援してくれたみんな、ありがとう。	
-YK_8_3S.STR:2	6.46	11.76	次週、宇宙悪魔帝国の最後、ゲッP-XXよ永遠に、	
-YK_8_3S.STR:3	11.76	13.76	で最終回です。	
-YK_8_3S.STR:4	13.90	18.28	さようなら、そしてありがとう、ゲッP-XX。	
-YK_8_3S.STR:5	18.28	22.50	ゲッP-XXは永久に不滅のマシンです。	
-YK_8_4S.STR:1	0.00	6.52	我が宇宙悪魔帝国も、次回で最後だ。	
-YK_8_4S.STR:2	6.84	12.56	しかし、人の心に争いや憎しみがある限り、	
-YK_8_4S.STR:3	12.56	16.44	我々はまた蘇るだろう。	
-YK_8_4S.STR:4	16.44	20.28	その日を楽しみに待っておるがいい。	
+OPNG_XXS.STR:17	75.94	78.70	ギュッピー!	^Geppy...
+OPNG_XXS.STR:18	78.70	80.20	ギュッ!	^...X!
+PROLOGS.STR:3	27.90	29.90	愚かな地球人どもよ	Foolish Earthlings!
+PROLOGS.STR:1	29.98	33.54	宇宙悪魔帝国のビースト軍団の威力の前に	Before the might of the Space|Demon Empire's Beast Legions,
+PROLOGS.STR:2	33.54	35.04	ひれ伏すがいい	you shall grovel!
+QFS.STR:1	17.32	18.32	ありがとうございました	-
+S51NM1S.STR:1	3.00	4.94	今じゃ、Gボタンを押して、	Now! Press the G Button,
+S51NM1S.STR:2	4.94	8.28	フェニックス・チェンジ・ダブルXと叫ぶのじゃ!	and shout "Phoenix Change!|Double X!"
+S51NM1S.STR:3	8.28	9.40	このボタンか。	This button?
+S51NM1S.STR:4	9.72	13.26	行くぜ!フェニックス・チェンジ・ダブルX!	Let's go!|Phoenix Change! Double X!
+S51NM1S.STR:5	13.98	17.50	フェニックス・チェンジ・ダブルXや!	Phoenix Change! Double X!
+S51NM1S.STR:6	30.00	33.00	な、なに!?	-
+S51NM1S.STR:7	37.20	39.92	なに	Wh-What!?
+S51NM2S.STR:1	0.00	4.60	今じゃGボタンを押してフェニックスチェンジダブルXの掛け物じゃ	Now! Press the G Button,
+S51NM2S.STR:2	4.60	8.28	フェニックス・チェンジ・ダブルエックスとさげものじゃ!	and shout "Phoenix Change!|Double X!"
+S51NM2S.STR:3	8.28	9.50	え、このボタンか。	This button?
+S51NM2S.STR:4	9.82	14.38	いくぞ! フェニックス・チェンジ・ダブルエックス!	Let's go!|Phoenix Change! Double X!
+S51NM2S.STR:5	14.38	17.42	フェニックス・チェンジ・ダブルエックスや!	Phoenix Change! Double X!
+S51NM2S.STR:6	30.00	33.00	な、なに!?	-
+S51NM2S.STR:7	38.48	40.28	な、なに!?	Wh-What!?
+S51NM3S.STR:1	3.04	4.98	今じゃ、Gボタンを押して、	Now! Press the G Button,
+S51NM3S.STR:2	4.98	8.30	フェニックス・チェンジ・ダブルXと作りものじゃ。	and shout "Phoenix Change!|Double X!"
+S51NM3S.STR:3	8.30	9.48	このボタンか。	This button?
+S51NM3S.STR:4	9.88	13.96	行くぞ!フェニックス・チェンジ・ダブルX!	Let's go!|Phoenix Change! Double X!
+S51NM3S.STR:5	14.36	17.56	フェニックス・チェンジ・ダブルXです!	Phoenix Change! Double X!
+S51NM3S.STR:6	30.00	33.00	な、なに!?	-
+S51NM3S.STR:7	38.00	39.92	な、なに!?	Wh-What!?
+SHAP_CMS.STR:1	0.00	1.84	シャンプー嫌だよー!	I don't wanna shampoo!
+SHAP_CMS.STR:2	2.50	6.94	そんな時はゲッP-Xシャンプー!	That's when you need|Geppy-X Shampoo!
+SHAP_CMS.STR:3	7.40	10.46	目に入っても痛くないのよ!	^It doesn't even hurt|when it gets in your eyes!
+SHAP_CMS.STR:4	11.12	12.76	ほんとだー!	^Hey, it's true!
+SHAP_CMS.STR:5	13.12	16.30	これならシャンプーも大好きやね!	Now you're sure to love|your shampoo, too!
+SHAP_CMS.STR:6	16.30	18.90	ソース味も新発売だねー!	^Now in Worcester sauce|flavor, too!
+ST3_EPS.STR:1	2.62	5.56	んもう、ゲッP-Xめ。	Ooh, that darn Geppy-X!
+ST3_EPS.STR:2	5.70	7.50	もう暦だし。	Let's just go home.
+ST3_EPS.STR:3	7.76	12.06	お兄たま、待って、待ってください。	Big Brother! Wait!|Please wait for me!
+ST3_EPS.STR:4	12.78	15.28	えほーい	Heave!
+ST3_EPS.STR:5	19.28	21.46	おいさーっと	Ho!
+ST3_EPS.STR:6	21.50	28.00	尊い犠牲を払って、宇宙悪魔帝国の日本氷河期作戦は阻止	At the cost of a noble sacrifice, the Space|Demon Empire's Operation Japan Ice Age
+ST3_EPS.STR:7	28.00	29.00	された。	was foiled.
+ST3_EPS.STR:8	29.14	36.18	太郎くんは大自然から使わされた山の妖精だったのかもしれない	Perhaps Taro-kun was a mountain sprite,|sent to us by Mother Nature herself...
+TORIS.STR:1	29.70	30.70	エンジン音	-
+TORIS.STR:2	30.70	32.00	ありがとうございました	-
+USI_X1S.STR:1	0.00	1.60	とろっとろ!	-
+USI_X1S.STR:2	15.94	17.56	ば、爆弾はどこや!	Wh-Where's the bomb?!
+USI_X1S.STR:3	17.56	19.68	もしかしてこいつが…	Don't tell me it's this thing?!
+USI_X1S.STR:4	20.76	22.40	ゲッピーエックス!	Geppy-X!
+USI_X1S.STR:5	22.46	26.12	このウシビーストそのものが超核子爆弾だ!	This Bull Beast itself|is the super nucleon bomb!
+USI_X1S.STR:6	26.20	28.96	くそ!どうすれば…	Damn it!|What do we do?!
+USI_X2S.STR:1	0.00	7.50	バッ、バクナーのとこや! もしかして、こいつが!	-
+USI_X2S.STR:2	15.94	17.56	ば、爆弾はどこや!	Wh-Where's the bomb?!
+USI_X2S.STR:3	17.56	19.68	もしかしてこいつが…	Don't tell me it's this thing?!
+USI_X2S.STR:4	20.76	22.40	ゲッピーエックス!	Geppy-X!
+USI_X2S.STR:5	22.46	26.12	このウシビーストそのものが超核子爆弾だ!	This Bull Beast itself|is the super nucleon bomb!
+USI_X2S.STR:6	26.20	28.96	くそ!どうすれば…	Damn it!|What do we do?!
+USI_X3S.STR:1	0.00	2.00	バッハ	-
+USI_X3S.STR:2	15.94	17.56	ば、爆弾はどこや!	Wh-Where's the bomb?!
+USI_X3S.STR:3	17.56	19.68	もしかしてこいつが…	Don't tell me it's this thing?!
+USI_X3S.STR:4	20.76	22.40	ゲッピーエックス!	Geppy-X!
+USI_X3S.STR:5	22.46	26.10	このウシビーストそのものが超核子爆弾だ!	This Bull Beast itself|is the super nucleon bomb!
+USI_X3S.STR:6	26.10	28.80	クソ!どうすれば!	Damn it!|What do we do?!
+YK2_1EXS.STR:1	0.00	2.54	なんてこった	-
+YK2_1EXS.STR:2	2.54	3.70	なんてこった。	Oh, man!
+YK2_1EXS.STR:3	4.20	6.50	魚屋の魚がみんな売り切れちまった。	The fish shop's|sold out of fish!
+YK2_1EXS.STR:4	6.94	10.52	海で宇宙ビーストが暴れて魚が獲れないらしいんだ。	They say a Space Beast's running wild|at sea, so nobody can catch any.
+YK2_1EXS.STR:5	10.52	13.98	てなわけで次回、深海悪魔作戦をたたけ。	And so, next time: Smash|Operation Deep-Sea Demon!
+YK2_1EXS.STR:6	14.44	17.36	君たちの食卓はゲッPが守るぜ。	Geppy will protect|your dinner table!
+YK3_1EXS.STR:1	0.00	5.24	立ち上がれ、勇気を胸に、と。	"Stand up, with courage|in your heart..." There.
+YK3_1EXS.STR:2	5.60	8.60	公園で俺様のリサイタルをするからな。	I'm givin' a recital in the park!
+YK3_1EXS.STR:3	8.60	12.50	絶対来いよな。来なかったらぶーっとばすぞ。	Ya better be there!|If ya ain't, I'll clobber ya!
+YK3_1EXS.STR:4	12.92	16.62	次回、うなれ必殺、六甲山卸。	Next time: Roar!|Deadly Rokko Oroshi!
+YK3_1EXS.STR:5	16.92	18.28	頼むでー。	I'm countin' on ya!
+YK4_1EXS.STR:1	0.00	2.08	おたよりコーナー。	Time for your letters.
+YK4_1EXS.STR:2	2.30	4.94	奈良市のペンネームミシェールさんから。	From Nara City,|pen name Michelle.
+YK4_1EXS.STR:3	5.26	8.96	好きな女の子のスリッパを枕にしてる僕は変でしょうか?	"I use the slippers of the girl I like|as my pillow. Am I strange?"
+YK4_1EXS.STR:4	8.96	10.12	だって。	So it says.
+YK4_1EXS.STR:5	10.68	12.08	その通り。	Yes, you are.
+YK4_1EXS.STR:6	12.28	16.00	次回、さらば友よ、富士山爆発。	Next time: Farewell, Friend!|Mount Fuji Explodes...
+YK4_1EXS.STR:7	16.46	18.88	えーと、なんだっけ。	Uh... how did it go again?
+YK51EXS2.STR:1	0.54	2.06	終わった!	It's all over!
+YK51EXS2.STR:2	3.32	9.56	かけがえのない友を失い、そしてゲッPも宇宙に消えた。	We lost a friend we can never replace,|and Geppy vanished into space.
+YK51EXS2.STR:3	9.88	11.74	次回は、よみがえれ!	Next time: Rise Again,
+YK51EXS2.STR:4	11.74	15.18	ゲッDX。俺はもう死んでいる。	Geppy-X!|I am already dead.
+YK5_1EXS.STR:1	0.44	3.16	おっちゃん、ゲッP人形くれへんか?	Hey, mister! Can I get|a Geppy doll?
+YK5_1EXS.STR:2	3.48	6.42	えっと、1800円やから。	Let's see, that'll be 1,800 yen.
+YK5_1EXS.STR:3	6.42	7.94	はい、2000円。	Here, 2,000 yen!
+YK5_1EXS.STR:4	7.96	10.46	はい、お釣り200万円。	And here's your change:|two million yen!
+YK5_1EXS.STR:5	10.46	11.56	こうよいな。	That joke's ancient.
+YK5_1EXS.STR:6	11.74	14.82	そういうわけで、次回、よみがえれ!	And that's why, next time:|Rise Again,
+YK5_1EXS.STR:7	14.82	16.30	ゲッP-X。	Geppy-X!
+YK5_1EXS.STR:8	16.30	18.72	おっちゃんって、何してる人?	Say, mister, what do|you do for a living?
+YK_2_1S.STR:1	0.00	4.92	石油を運ぶタンカーが次々と謎の沈没を遂げていた。	Oil tankers have been sinking one after|another, and nobody knows why.
+YK_2_1S.STR:2	5.06	6.74	おかげで物価は上がるし、	So prices are up,
+YK_2_1S.STR:3	6.74	11.16	トイレットペーパーはないから新聞紙使ったりしてもう大変だぜ。	there's no toilet paper, we're using|newspaper... It's a nightmare!
+YK_2_1S.STR:4	11.52	15.44	次週のゲッP-Xは深海悪魔作戦を叩け、	Next week on Geppy-X: Smash|Operation Deep-Sea Demon!
+YK_2_1S.STR:5	15.44	18.66	日本の経済は俺たちが守る!	^We'll protect|Japan's economy!
+YK_3_1S.STR:1	0.74	3.00	北海道に氷河期がやってきたんや。	An ice age's come|to Hokkaido!
+YK_3_1S.STR:2	3.00	6.98	街は凍り、カップ麺は出来上がる前にカチンコチンや。	The town's froze! Cup noodles|turn to ice before they're done!
+YK_3_1S.STR:3	7.02	10.66	うひゃー、寒いのは苦手や。	Brrr! I can't stand the cold!
+YK_3_1S.STR:4	10.66	13.46	次回のゲッP-Xは、うなれ!	Next time on Geppy-X: Roar!
+YK_3_1S.STR:5	13.46	15.80	必殺六甲山卸。	Deadly Rokko Oroshi!
+YK_3_1S.STR:6	15.88	17.56	見たってやー。	^Ya gotta watch it!
+YK_4_1S.STR:1	1.44	4.80	富士山に超隠し爆弾が仕掛けられてしまった。	A super nucleon bomb has been|planted in Mount Fuji.
+YK_4_1S.STR:2	5.42	9.74	富士山大爆発を阻止するため、俺たちゲッP-Xが出撃する。	To stop Mount Fuji from blowing up,|we of Geppy-X are heading out.
+YK_4_1S.STR:3	10.18	14.14	次回、さらば友よ、富士山爆発5秒前。	Next time: Farewell, Friend! 5 Seconds|Until Mount Fuji Explodes!
+YK_4_1S.STR:4	14.70	18.24	ゲッP-Xのような真似は危ないから絶対にしないでね。	^Copying Geppy-X is dangerous.|So never, ever do it.
+YK_5_1S.STR:1	0.48	5.18	ゲッP-X不在の地球に巨大な侵略の魔の手が伸びる。	With Geppy-X gone, the evil clutches|of a massive invasion reach for Earth!
+YK_5_1S.STR:2	5.88	10.20	新たなメンバーの加わったチームは試作ロボでの不利な戦闘を余儀	The team has a new member, but they are|forced into an uphill battle
+YK_5_1S.STR:3	10.20	11.20	なくされます。	in a prototype robot.
+YK_5_1S.STR:4	12.04	16.56	次回、よみがえれゲッP-X、不死鳥のように。	Next time: Rise Again, Geppy-X!|Like a Phoenix!
+YK_5_1S.STR:5	17.74	19.00	見てくださいね。	Please tune in!
+YK_6_1S.STR:1	0.80	4.60	そろそろ話のネタも尽きてきたゲッP-XX。	Geppy-XX is just about|out of story ideas.
+YK_6_1S.STR:2	4.60	6.92	次回は修学旅行の子供たちが、	Next time, kids on a school trip
+YK_6_1S.STR:3	6.92	10.96	まぬけにも新幹線ビーストに閉じ込められてしまった。	go and get themselves trapped,|the dopes, in a Shinkansen Beast!
+YK_6_1S.STR:4	10.96	13.90	俺たちXXチームは京都に飛んだ。	So we, the XX Team, fly off to Kyoto!
+YK_6_1S.STR:5	13.90	16.52	恐怖、死を呼ぶ修学旅行。	Terror! The School Trip|That Brings Death!
+YK_6_1S.STR:6	16.52	19.16	こいつはすごいらしいぜ。	I hear this one's amazing!
+YK_6_2S.STR:1	0.98	4.50	そろそろ話のネタも尽きてきたゲッP-XX。	Geppy-XX is just about|out of story ideas.
+YK_6_2S.STR:2	4.90	6.44	修学旅行の子供たちが、	Kids on a school trip
+YK_6_2S.STR:3	6.44	9.62	まぬけにも新幹線ビーストに閉じ込められちまった。	go and get themselves trapped,|the dopes, in a Shinkansen Beast!
+YK_6_2S.STR:4	10.04	12.68	あたしたちXXチームは京都に飛んだ。	So we, the XX Team, fly off to Kyoto!
+YK_6_2S.STR:5	13.26	15.86	恐怖!死を呼ぶ修学旅行!	Terror! The School Trip|That Brings Death!
+YK_6_2S.STR:6	15.94	18.24	こいつは、すごいらしいぜ!	I hear this one's amazing!
+YK_6_3S.STR:1	0.80	4.60	そろそろ話のネタも尽きてきたゲッP-XX。	Geppy-XX is just about|out of story ideas.
+YK_6_3S.STR:2	4.60	6.92	次回は修学旅行の子供たちが、	Next time, kids on a school trip
+YK_6_3S.STR:3	6.92	10.96	まぬけにも新幹線ビーストに閉じ込められてしまった。	go and get themselves trapped,|the dopes, in a Shinkansen Beast!
+YK_6_3S.STR:4	10.96	13.90	俺たちXXチームは京都に飛んだ。	So we, the XX Team, fly off to Kyoto!
+YK_6_3S.STR:5	13.90	16.52	恐怖、死を呼ぶ修学旅行。	Terror! The School Trip|That Brings Death!
+YK_6_3S.STR:6	16.52	19.16	こいつはすごいらしいぜ。	I hear this one's amazing!
+YK_6_4S.STR:1	0.00	3.74	やあ、ロボットも新型になったし、絶好調だよね。	Hey, we got a new robot and all.|We're on a roll, huh?
+YK_6_4S.STR:2	4.70	6.04	ん?そうね。	Hm? Yeah, sure.
+YK_6_4S.STR:3	6.26	10.64	なんか後半になってラブコメなんかしちゃって、憎いねこの。	And in the second half you go and turn it|into a rom-com... You sly dog, you!
+YK_6_4S.STR:4	10.90	11.80	はいはい。	Yeah, yeah.
+YK_6_4S.STR:5	11.80	16.24	さて次週は、恐怖、死を呼ぶ修学旅行。	Anyway, next week: Terror!|The School Trip That Brings Death!
+YK_6_4S.STR:6	16.54	19.44	そろそろストーリーにも飽きてくる頃だよね。	Right about when folks|get sick of the story, huh?
+YK_7_1S.STR:1	2.42	5.36	東の空に宵の明星が輝くとき、	When the evening star shines|in the eastern sky,
+YK_7_1S.STR:2	5.36	8.64	一機のロボットが宇宙へと上がっていく。	a lone robot rises|into outer space.
+YK_7_1S.STR:3	10.98	16.60	次回、宇宙悪魔法の恐怖、羽ばたけゲッP-XXX。	Next time: Terror of the Space|Demon Cannon! Soar, Geppy-XX!
+YK_7_1S.STR:4	16.78	20.12	地球滅亡まで、あと24時間。	24 hours until the|Earth is destroyed!
+YK_7_1S.STR:5	20.12	23.00	あと24時間しかないや。	Only 24 hours left!
+YK_7_2S.STR:1	0.00	2.62	東の空に宵の明星が輝く時	-
+YK_7_2S.STR:2	2.62	5.02	東の空に宵の明星が輝くとき、	When the evening star shines|in the eastern sky,
+YK_7_2S.STR:3	5.02	8.28	一機のロボットが宇宙へと昇っていく。	a lone robot rises|into outer space.
+YK_7_2S.STR:4	8.28	10.92	次回宇宙悪魔法の恐怖	-
+YK_7_2S.STR:5	10.92	15.64	次回、宇宙悪魔法の恐怖、羽ばたけゲッP-XXX。	Next time: Terror of the Space|Demon Cannon! Soar, Geppy-XX!
+YK_7_2S.STR:6	15.64	18.12	地球滅亡まであと24時間	-
+YK_7_2S.STR:7	18.12	22.18	地球滅亡まであと24時間、あと24時間しかないんです!	24 hours until the Earth is destroyed!|There are only 24 hours left!
+YK_7_3S.STR:1	2.22	5.22	東の空に宵の明星が輝くとき、	When the evening star shines|in the eastern sky,
+YK_7_3S.STR:2	5.22	8.20	一機のロボットが宇宙へと昇っていく。	a lone robot rises|into outer space.
+YK_7_3S.STR:3	9.92	15.42	次回、宇宙悪魔法の恐怖、羽ばたけゲッP-XX。	Next time: Terror of the Space|Demon Cannon! Soar, Geppy-XX!
+YK_7_3S.STR:4	16.86	19.94	地球滅亡まで、あと24時間。	24 hours until the|Earth is destroyed!
+YK_7_3S.STR:5	20.40	22.38	あと24時間しかないんだ!	Only 24 hours left!
+YK_7_4S.STR:1	1.80	6.38	ところで、なかなか進まない地球侵略ですが、艦長、	Now, our invasion of Earth|is going nowhere. Captain,
+YK_7_4S.STR:2	6.38	9.48	僕はどうしたらいいんでしょうか。	whatever am I|supposed to do?
+YK_7_4S.STR:3	10.12	13.20	宇宙悪魔砲で撃て!	Fire the Space|Demon Cannon!
+YK_7_4S.STR:4	13.36	19.14	そういうわけで、次回、宇宙悪魔砲の恐怖、羽ばたけゲッP-X。	And so, next time: Terror of the Space|Demon Cannon! Soar, Geppy-X!
+YK_7_4S.STR:5	19.34	21.48	さようなら!	Goodbye!
+YK_8_1S.STR:1	1.78	5.36	今までゲッP-XXを応援してくれたみんな、ありがとう。	To everyone who has cheered on|Geppy-XX until now, thank you!
+YK_8_1S.STR:2	5.86	11.24	次週、宇宙悪魔帝国の最後、ゲッP-XXを永遠に、で、	Next week: The End of the Space Demon|Empire! Geppy-XX Forever!
+YK_8_1S.STR:3	11.24	12.56	最終回だ。	The final episode!
+YK_8_1S.STR:4	13.04	17.22	さよなら、そしてありがとう、ゲッP-XX。	Goodbye, and thank you, Geppy-XX.
+YK_8_1S.STR:5	17.80	21.72	ゲッP-XXは、永久に不滅のマシンだぜ。	The machine Geppy-XX|is forever immortal!
+YK_8_2S.STR:1	1.78	5.62	今までゲッP-XXを応援してくれたみんな、ありがとう。	To everyone who has cheered on|Geppy-XX until now, thank you!
+YK_8_2S.STR:2	5.92	12.00	次週、宇宙悪魔帝国の最後、ゲッP-XXを永遠にで最終回だ。	Next week: The End of the Space Demon|Empire! Geppy-XX Forever! The finale!
+YK_8_2S.STR:3	12.02	15.38	さようなら、そしてありがとう、ゲッP-XX。	Goodbye, and thank you, Geppy-XX.
+YK_8_2S.STR:4	15.80	19.64	ゲッP-XXは永久に不滅の魔神だぜ。	The machine Geppy-XX|is forever immortal!
+YK_8_3S.STR:1	1.74	6.12	今までゲッP-XXを応援してくれたみんな、ありがとう。	To everyone who has cheered on|Geppy-XX until now, thank you!
+YK_8_3S.STR:2	6.46	11.76	次週、宇宙悪魔帝国の最後、ゲッP-XXよ永遠に、	Next week: The End of the Space Demon|Empire! Geppy-XX Forever!
+YK_8_3S.STR:3	11.76	13.76	で最終回です。	The final episode!
+YK_8_3S.STR:4	13.90	18.28	さようなら、そしてありがとう、ゲッP-XX。	Goodbye, and thank you, Geppy-XX.
+YK_8_3S.STR:5	18.28	22.50	ゲッP-XXは永久に不滅のマシンです。	The machine Geppy-XX|is forever immortal!
+YK_8_4S.STR:1	0.00	6.52	我が宇宙悪魔帝国も、次回で最後だ。	My Space Demon Empire, too,|shall meet its end next time.
+YK_8_4S.STR:2	6.84	12.56	しかし、人の心に争いや憎しみがある限り、	But so long as strife and hatred|remain in the hearts of men,
+YK_8_4S.STR:3	12.56	16.44	我々はまた蘇るだろう。	we shall rise again.
+YK_8_4S.STR:4	16.44	20.28	その日を楽しみに待っておるがいい。	You may look forward|to that day.
