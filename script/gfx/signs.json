@@ -2348,7 +2348,7 @@
   {
    "id": "EYE_K_729_1c15",
    "jp": "宇宙悪魔砲|高|月|侵入角度|ゲ|高エネルギー反応|増大中",
-   "en": "SPACE DEMON CANNON|HIGH|MOON|ENTRY\nANGLE|G|HIGH-ENERGY|READING|RISING",
+   "en": "SPACE DEMON CANNON|CANNON|MOON|ENTRY\nANGLE|G|HIGH-ENERGY|READING|RISING",
    "clear": [
     [
      13,
@@ -5482,7 +5482,7 @@
   {
    "id": "EYE_K_729_734d",
    "jp": "宇宙悪魔砲|高|月|侵入角度|ゲ|高エネルギー反応|増大中",
-   "en": "SPACE DEMON CANNON|HIGH|MOON|ENTRY\nANGLE|G|HIGH-ENERGY|READING|RISING",
+   "en": "SPACE DEMON CANNON|CANNON|MOON|ENTRY\nANGLE|G|HIGH-ENERGY|READING|RISING",
    "clear": [
     [
      13,
@@ -9325,6 +9325,43 @@
    "id": "EYE_K_430",
    "jp": "- (wall strips and posters, illegible even enlarged)",
    "en": "-"
+  },
+  {
+   "id": "TIM_P_170",
+   "jp": "- (two white marks on a lantern-shaped part, illegible even enlarged)",
+   "en": "-"
+  },
+  {
+   "id": "TIM_P_078",
+   "jp": "- (金 'gold' as a Kintaro-style emblem on the Kinkaku robot's apron: costume, D20)",
+   "en": "-"
+  },
+  {
+   "id": "TIM_P_079",
+   "jp": "- (銀 'silver' as the emblem on the Ginkaku robot's apron: costume, D20)",
+   "en": "-"
+  },
+  {
+   "id": "TIM_P_020",
+   "jp": "エネルギー",
+   "en": "ENERGY",
+   "clear": [
+    [0, 40, 40, 11, "clear"]
+   ],
+   "text": [
+    {
+     "box": [0, 40, 40, 11],
+     "font": "pixel",
+     "size": 10,
+     "min": 9,
+     "squeeze": 0.9,
+     "track": 1,
+     "mono": true,
+     "align": "r",
+     "fill": "#0000ff",
+     "stroke": [1, "#00bd7b"]
+    }
+   ]
   }
  ]
 }

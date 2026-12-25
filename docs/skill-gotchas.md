@@ -37,3 +37,6 @@ One line each: the reference file it belongs in, then the fact.
 - emulator-qa.md: an autoplayer that forces a boss to 0 health can miss the moment the game checks for it; set 1 and let the next hit kill it. A tour must also report a run that showed no text at all.
 - translation.md §Voiced FMV: song cues timed by speech recognition ran up to 1.4 s ahead of the burned-in lyrics. Time them to the caption instead: take its white pixels a second into the cue and walk back to the first frame that has them.
 - graphics.md: after a drawing fix, look at the drawn picture before rebuilding; splitting a line to free a full stop from the foot of a "1" changed nothing until it also got two pixels of space.
+- graphics.md §Survey: a by-eye survey of 1700 pictures missed a 40x11 gauge label, four mode logos and four "to be continued" strips. Before release, sweep every picture that has no entry again, large (9 per image), with read-only agents; 4 agents did 740 pictures in 30 s each.
+- emulator-qa.md §Agent playtest: playtester reports returned only as final messages are lost if the run is cut off; have each append to a report file as it goes.
+- platform-ps1.md: PCSX-Redux can crash (0xC0000005) reloading a savestate taken during a movie; continuous play and other save points are fine.

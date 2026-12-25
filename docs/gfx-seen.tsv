@@ -7,7 +7,7 @@ BG_B_308	b2b0c5eb	frame, panel or art beside the text; nothing Japanese left
 BG_B_310	75f9a336	phase 7 review: cards redrawn, checked zoomed
 BG_B_332	2ade3fd3	frame, panel or art beside the text; nothing Japanese left
 BG_B_345	e011b011	phase 7 review: cards redrawn, checked zoomed
-BG_B_600	15b25e5f	black letters inside the white notice strips; the strip edges are the art
+BG_B_600	784960d6	disc wording lowercased, looked at 2x
 BG_B_645	bcc1fbfe	frame, panel or art beside the text; nothing Japanese left
 BG_B_656	d00fadcf	frame, panel or art beside the text; nothing Japanese left
 BG_B_670	8f504180	red BLEEDING over the black beside the kanji's cleared part, clear of the figures and the number tab
@@ -24,16 +24,19 @@ BG_B_748	7ee97703	frame, panel or art beside the text; nothing Japanese left
 BG_B_749	707aebb5	frame, panel or art beside the text; nothing Japanese left
 BG_B_757	fbb728be	frame, panel or art beside the text; nothing Japanese left
 EYE_K_002	ff4960fd	frame, panel or art beside the text; nothing Japanese left
+EYE_K_021	7ec12e69	compared with the original at 4x
+EYE_K_023	faf362ed	compared with the original at 4x
 EYE_K_700	83b46c47	frame, panel or art beside the text; nothing Japanese left
 EYE_K_722	c526d960	checked zoomed after the phase 6 review: no strokes left, text inside its sign
 EYE_K_723	8dd37bcd	sign board widened to the left for two readable lines; text inside it
-EYE_K_729_1c15	2877ac87	looked at zoomed beside the original after the phase 8 redraw: no strokes left, text inside its sign
-EYE_K_729_734d	f3072678	looked at zoomed beside the original after the phase 8 redraw: no strokes left, text inside its sign
+EYE_K_729_1c15	80736bed	diagram circle now CANNON, looked at 2x
+EYE_K_729_734d	e1524e50	diagram circle now CANNON, looked at 2x
 EYE_K_820	162bad24	text clean; a background blemish is open in docs/polish.md
 EYE_K_960	6754b3a2	checked zoomed after the phase 6 review: no strokes left, text inside its sign
 EYE_K_961	233053cc	checked zoomed after the phase 6 review: no strokes left, text inside its sign
 EYE_K_964	f4186ddf	checked zoomed after the phase 6 review: no strokes left, text inside its sign
 NOW_K_333	9214c199	frame, panel or art beside the text; nothing Japanese left
 NOW_K_341	709306c5	looked at zoomed beside the original after the phase 8 redraw: no strokes left, text inside its sign
+TIM_P_020	7fccadb3	compared with the original at 6x
 TIM_P_077	2a936dbd	frame, panel or art beside the text; nothing Japanese left
 TIM_P_202	b3d4e696	frame, panel or art beside the text; nothing Japanese left

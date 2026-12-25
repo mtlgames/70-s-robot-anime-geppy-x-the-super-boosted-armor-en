@@ -280,7 +280,7 @@
    "id": "EYE_K_072",
    "kind": "sub",
    "jp": "素晴らしい！諸君らならばきっと、",
-   "en": "Splendid!\nGentlemen, I am sure you"
+   "en": "Splendid!\nMy lads, I am sure you"
   },
   {
    "id": "EYE_K_073",
@@ -1280,6 +1280,10 @@
      ]
     }
    ]
-  }
+  },
+  {"id": "EYE_K_680", "kind": "place", "jp": "つづく", "en": "To Be Continued", "text": [{"box": [1, 1, -2, -2], "style": "place", "size": 16, "min": 9, "stroke": [1, "#406080"]}], "clear": [[0, 0, 24, 29, "flat"], [24, 0, 58, 29, "#a4c5e6"]]},
+  {"id": "EYE_K_690", "kind": "place", "jp": "つづく", "en": "To Be Continued", "text": [{"box": [1, 1, -2, -2], "style": "place", "size": 16, "min": 9, "stroke": [1, "#202020"]}]},
+  {"id": "EYE_K_691", "kind": "place", "jp": "つづく", "en": "To Be Continued", "text": [{"box": [1, 1, -2, -2], "style": "place", "size": 16, "min": 9, "stroke": [1, "#202020"]}]},
+  {"id": "EYE_K_789", "kind": "place", "jp": "つづく", "en": "To Be Continued", "text": [{"box": [1, 1, -2, -2], "style": "place", "size": 16, "min": 9, "stroke": [1, "#202020"]}]}
  ]
 }

@@ -45,6 +45,8 @@ PCSX-Redux (headless QA build). Not tested on a real console.
 
 - Song lyrics and staff credits burned into the movies stay in Japanese (the songs are subtitled).
 - Theme songs playing during a stage have no subtitles, so the screen stays clear while you play.
+- A few bits of background art keep their Japanese: the shop banners in the first stage of The Star Geppys, kanji
+  emblems on some enemies' costumes, and marks too small to read.
 - The Japanese for the subtitles was transcribed by speech recognition and corrected by AI. No one who speaks
   Japanese has checked it by ear; a few lines and speaker attributions may be wrong. Reports are welcome.
 - The patch was made and checked with AI agents (Claude by Anthropic, with a second model reviewing).

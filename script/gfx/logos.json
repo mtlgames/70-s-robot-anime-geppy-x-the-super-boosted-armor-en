@@ -2743,7 +2743,7 @@
   {
    "id": "BG_B_600",
    "jp": "おたのしみに！|DISCが|ちがいます|DISC に|入れ替えて|ください",
-   "en": "Don't miss it!|This is the|wrong DISC.|Insert DISC|to continue|playing.",
+   "en": "Don't miss it!|This is the|wrong disc.|Insert Disc|to continue|playing.",
    "clear": [
     [
      0,
@@ -2867,6 +2867,10 @@
      "fill": "#000000"
     }
    ]
-  }
+  },
+  {"id": "EYE_K_021", "jp": "合体ロボット|アトランジャー", "en": "COMBINING ROBOT|ATLANGER", "clear": [["synth", [30, 60, 70, 18, "art"], [4, 77, 120, 22, "art"]], [95, 76, 30, 24, "clear"]], "text": [{"box": [30, 61, 70, 16], "font": "impact", "size": 13, "min": 8, "squeeze": 0.6, "fill": "#208848", "stroke": [1, "#e8f8e8"]}, {"box": [6, 77, 116, 22], "font": "impact", "size": 24, "squeeze": 0.6, "slant": 14, "fill": ["#e82808", "#f8f818"], "stroke": [2, "#181060"]}]},
+  {"id": "EYE_K_022", "jp": "荒野の|ワイルドジョン", "en": "WILD JOHN|OF THE WASTELAND", "clear": [["synth", [61, 87, 53, 24, "all"], [27, 111, 125, 29, "all"]]], "text": [{"box": [30, 92, 122, 26], "font": "impact", "size": 26, "squeeze": 0.6, "track": 1, "fill": "#f8c868", "stroke": [2, "#782808"]}, {"box": [30, 119, 122, 18], "font": "impact", "size": 16, "min": 10, "squeeze": 0.6, "fill": "#f8c868", "stroke": [2, "#782808"]}]},
+  {"id": "EYE_K_023", "jp": "マシンのエンジェル|クィーン・フェアリー", "en": "ANGEL OF THE MACHINES|QUEEN\nFAIRY", "clear": [["synth", [18, 70, 86, 14, "art"], [17, 85, 84, 48, "art"]], [17, 90, 9, 44, "clear"]], "text": [{"box": [12, 70, 98, 13], "font": "impact", "size": 11, "min": 8, "squeeze": 0.6, "fill": ["#c828f8", "#2038e8"], "stroke": [1, "#ffffff"]}, {"box": [18, 85, 84, 48], "font": "comic", "size": 28, "min": 18, "squeeze": 0.6, "lead": 22, "turn": 5, "fill": "#ffb8d0", "stroke": [2, "#f82870"]}]},
+  {"id": "EYE_K_024", "jp": "B級ロボット大作戦", "en": "B-GRADE ROBOT GREAT BATTLE", "clear": [["synth", [36, 63, 72, 11, "all"]]], "text": [{"box": [20, 62, 104, 13], "font": "impact", "size": 11, "min": 8, "squeeze": 0.6, "fill": "#f8a818", "stroke": [1, "#201000"]}]}
  ]
 }

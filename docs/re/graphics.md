@@ -25,6 +25,7 @@ Most text is white or solid lettering on black or transparent, so it can be type
 | In-scene signs and captions | `EYE\K_606, 700, 716, 717, 722, 723, 729, 751, 788, 793, 794, 820, 860, 868, 869, 960..992` | ~20 | Placards, monitors, TV apology, final episode card; 焼肉 headband |
 | Stage location and boss name cards | `TIM\P_200..P_297` and shadow copies `P_300..P_397` (BOSS) | 71 + 71 | Name card + its drop shadow |
 | Other sprites | `TIM\P_077` (ドカ), `P_512` (record this broadcast?), `P_575`, `P_775` (warnings) | 4 | |
+| Energy gauge | `TIM\P_020` (エネルギー, 40x11 frame at 0,40) | 1 | Found by the phase 9 playtest; the first survey missed it. A second sweep of all 410 unlisted sprite sheets found nothing else |
 | Now Loading pictures | `NOW\K_333, K_341` | 2 | Logo; devil-army poster with name tags. The rest are English |
 
 Staff-roll art (`K_279/379` 心技体, `K_282` アオシマ, `K_295` 九魔) is company names and decoration.

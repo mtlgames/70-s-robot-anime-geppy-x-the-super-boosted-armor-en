@@ -21,7 +21,8 @@ The English is in script/gfx/<group>.json: {"entries": [entry, ...]}. No picture
                                   "@dx,dy" in place of the colour copies the picture's own art from that far away
            ["synth", [x, y, w, h, colour], ...]  textured art: the lettering of that colour (null = white, "all" = the
                                   whole rectangle) is refilled with patches copied from the untouched art nearby;
-                                  colour "avoid" only keeps a rectangle from being copied (art that must not recur)
+                                  colour "avoid" only keeps a rectangle from being copied (art that must not recur);
+                                  "art" = as "all", but a cut-out's transparent pixels stay transparent
            ["radial", cx, cy, r, [[x, y, w, h], ...], [[x, y, w, h], ...]]  a lens flare round (cx, cy): the first
                                   rectangles' pixels within r are refilled from clean pixels at the same distance, never
                                   from the second rectangles
@@ -203,7 +204,11 @@ def synth(pic, rects, reach=4, search=40):
         if ink == "avoid":
             keep_out[y:y + h, x:x + w] = True
         else:
-            bad[y:y + h, x:x + w] |= True if ink == "all" else lettering(rgb, ink)[y:y + h, x:x + w]
+            if ink == "art":  # a cut-out: its transparent pixels stay transparent
+                bad[y:y + h, x:x + w] |= pic.raw[pic.px[y:y + h, x:x + w]] != 0
+                keep_out |= pic.raw[pic.px] == 0  # and are not art to copy
+            else:
+                bad[y:y + h, x:x + w] |= True if ink == "all" else lettering(rgb, ink)[y:y + h, x:x + w]
     height, width, size = *bad.shape, 2 * reach + 1
     img = np.pad(rgb.astype(np.float32), ((reach, reach), (reach, reach), (0, 0)), mode="reflect")
     known = np.pad(~bad, reach, mode="reflect")

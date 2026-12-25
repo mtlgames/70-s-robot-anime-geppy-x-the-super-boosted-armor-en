@@ -21,7 +21,8 @@ Attaching a savestate helps most.
 | Theme songs during stages | Not subtitled, on purpose |
 
 Known limits: the Japanese was transcribed by speech recognition and corrected by AI, and nobody has checked it by ear.
-Company names and decoration in the staff roll stay as they are.
+Company names and decoration in the staff roll stay as they are, and so do the shop banners in the first stage of The
+Star Geppys, kanji emblems on some enemies' costumes and marks too small to read.
 
 ## Supported dump
 
