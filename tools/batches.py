@@ -55,7 +55,7 @@ PRINTF = re.compile(r"(?!)")  # no sprintf'd text
 HONORIFICS = {"さん": "-san", "くん": "-kun", "君": "-kun", "ちゃん": "-chan", "様": "-sama", "さま": "-sama"}
 NEWLINE = "|"  # subtitles: a line break; pictures: the next label
 CARDS = {"memory_card", "save_titles", "save_parts", "debug_menu"}  # groups engine.py lays out in fixed cells
-MAX_CPS = 25  # letters a second a subtitle may ask of the reader
+MAX_CPS = 25 # letters a second a subtitle may ask of the reader
 LEFT_OUT = "-"  # en: not subtitled on purpose (a song in a stage, a mishearing), or a picture already in English
 PADS = set()  # codes that draw a blank cell (e.g. "[F4]"): placed freely, and count as blanks in the leading-blank check
 WIDTH_UNIT = "chars"  # "bytes" when a limit is a byte budget (one-byte English in an SJIS/UTF-8 slot)
@@ -280,8 +280,11 @@ def problems(entry, en, terms):
         return []
     if "seconds" in entry and (bad := sorted(c for c in set(en) if c in subfont.BANNED or not " " <= c <= "~")):
         return [f"characters the subtitle font lacks: {bad}"]
-    if entry.get("group") in CARDS:     # fixed cells: engine.py checks them when it assembles
-        return ["Japanese left in the English"] if JAPANESE.search(en) else []
+    if entry.get("group") in CARDS:     # fixed cells: engine.py checks widths, blanks and tags when it assembles
+        out = ["Japanese left in the English"] if JAPANESE.search(en) else []
+        if bad := sorted({c for c in en if not " " <= c <= "~"}):
+            out.append(f"characters the card font lacks: {bad}")
+        return out + wording(jp, en, terms)
     if not en.strip():
         return ["empty English"] if TOKEN.sub("", jp).strip(BLANK) else []  # blank padding stays blank
     out = []
@@ -307,6 +310,16 @@ def problems(entry, en, terms):
     # only where the JP has conversions: elsewhere an English "100%" is plain text (guardian, printed by shot)
     if (fmt := [c[-1] for c in PRINTF.findall(jp)]) and fmt != [c[-1] for c in PRINTF.findall(en)]:
         out.append(f"printf conversions differ: JP {fmt} EN {[c[-1] for c in PRINTF.findall(en)]}")
+    out += wording(jp, en, terms)
+    if entry.get("box") in LISTS and len(lines(en)) != len(lines(jp)):  # a reflow joined records: blank rows in game
+        out.append(f"list has {len(lines(en))} lines, JP {len(lines(jp))}")
+        return out + width_problems(entry, en)
+    return out + width_problems(entry, en) + (stub(en, jp) if "seconds" in entry else [])     # a logo may stack words
+
+
+def wording(jp, en, terms):
+    """The rules on words, whatever box they land in: ordinals after a number, glossary, Avoid spellings, honorifics."""
+    out = []
     if re.search(VARIABLE + r"(st|nd|rd|th)\b", en):
         out.append('ordinal suffix after a variable (write "No. [var]")')
     jp_plain = TOKEN.sub("", jp)
@@ -327,10 +340,7 @@ def problems(entry, en, terms):
     for jp_form, en_form in HONORIFICS.items():
         if any(n + jp_form in jp_plain and n + jp_form not in names for n in names) and en_form.lower() not in en.lower():
             out.append(f"honorific {jp_form} needs {en_form}")
-    if entry.get("box") in LISTS and len(lines(en)) != len(lines(jp)):  # a reflow joined records: blank rows in game
-        out.append(f"list has {len(lines(en))} lines, JP {len(lines(jp))}")
-        return out + width_problems(entry, en)
-    return out + width_problems(entry, en) + (stub(en, jp) if "seconds" in entry else [])     # a logo may stack words
+    return out
 
 
 def free(token):

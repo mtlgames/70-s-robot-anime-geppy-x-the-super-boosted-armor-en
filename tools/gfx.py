@@ -3,6 +3,8 @@
     python -X utf8 tools/gfx.py export                    # every picture as PNG: work/gfx/jp/<id>.png, work/gfx/meta.tsv
     python -X utf8 tools/gfx.py make [GROUP|ID ...]       # draw: work/gfx/out/<id>.png, exits 1 on any problem
     python -X utf8 tools/gfx.py sheet OUT.png ID ... [--zoom N] [--cols N] [--jp]   # Japanese | English pairs
+    python -X utf8 tools/gfx.py strays [ID ... --seen WHY]   # drawings that may show old strokes or spill over their sign
+        and were not looked at since they last changed; --seen records the named ones as looked at (docs/gfx-seen.tsv)
 
 The English is in script/gfx/<group>.json: {"entries": [entry, ...]}. No picture is committed. An entry:
     id     picture id (meta.tsv)
@@ -15,6 +17,7 @@ The English is in script/gfx/<group>.json: {"entries": [entry, ...]}. No picture
                                   the colour of the lettering (default white)
            [x, y, w, h, "from", id, sx, sy]  copied from the picture `id`, whose rectangle starts at (sx, sy)
            [x, y, w, h, "#rrggbb"] filled with that colour;  [x, y, w, h, "clear"] made transparent
+           ["poly", "#rrggbb", "x,y x,y x,y ..."]  the same for a tilted board: the polygon and its edges are filled
     text   [{"box": [x, y, w, h], "style": "...", ...any style key...}, ...]
     with   [id, ...]  pictures that continue this one below its bottom edge (a scrolling crawl in two files): draw as if
            the canvas were taller; several ids are copies of the same lower half
@@ -22,7 +25,8 @@ The English is in script/gfx/<group>.json: {"entries": [entry, ...]}. No picture
            pixels from them first
 Style keys: font, size, min (smallest size allowed), squeeze (narrowest width factor, 1 = none), fill, stroke [px, colour],
 shadow [dx, dy, colour], align l|c|r, valign t|m|b, lead (line height), track (letter spacing), mono (no smoothing),
-wrap (break lines to the box), slant (degrees), turn (degrees anticlockwise).
+wrap (break lines to the box), slant (degrees), turn (degrees anticlockwise). Font "tiny" is 5 pixels high, one size, only
+the letters in TINY: for a sign too small for anything else.
 Library cards (BG_B_601-764) are stored cut up (left 128 columns; under them the right part's upper half, 62 wide, and its
 lower half, 66 wide); here they are always the 194 x 142 picture the screen shows, 190 wide in the upper half."""
 import argparse
@@ -42,14 +46,19 @@ from PIL import Image, ImageDraw, ImageFont
 sys.path.append(str(Path(__file__).resolve().parent))
 import arc  # noqa: E402
 import tim  # noqa: E402
+from skill import SKILL  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
+SEEN = ROOT / "docs/gfx-seen.tsv"
 EX = ROOT / "work/ex"
 SPECS = ROOT / "script/gfx"
 WORK = ROOT / "work/gfx"
 FONTS = {"pixel": "Jersey10-Regular.ttf", "impact": "Anton-Regular.ttf", "comic": "Bangers-Regular.ttf",
          "speed": "RacingSansOne-Regular.ttf", "narrow": "ArchivoNarrow-wght.ttf", "serif": "Gelasio-wght.ttf"}
 PIXEL = 1400 / 75           # Jersey 10: one font pixel is one screen pixel at this size
+TINY = {" ": ".. .. .. .. ..", "A": ".#. #.# ### #.# #.#", "B": "##. #.# ##. #.# ##.", "C": ".## #.. #.. #.. .##",
+        "E": "### #.. ##. #.. ###", "L": "#.. #.. #.. #.. ###", "O": "### #.# #.# #.# ###", "P": "##. #.# ##. #.. #..",
+        "R": "##. #.# ##. #.# #.#", "S": ".## #.. .#. ..# ##.", "T": "### .#. .#. .#. .#.", "Y": "#.# #.# .#. .#. .#."}
 WHITE, BLACK = "#ffffff", "#000000"
 STYLES = {
     "small": dict(font="narrow", weight=600, size=13, min=11, squeeze=0.85, fill=WHITE),
@@ -149,10 +158,31 @@ def colour(value):
     return np.array([int(value[i:i + 2], 16) for i in (1, 3, 5)], np.float64)
 
 
+def corners(rule):
+    return [tuple(map(int, p.split(","))) for p in rule[2].split()]
+
+
+def region(rule, shape):
+    """Mask (rows x columns) of the pixels a clear rule may change."""
+    if rule[0] == "poly":
+        canvas = Image.new("L", (shape[1], shape[0]))
+        ImageDraw.Draw(canvas).polygon(corners(rule), fill=1, outline=1)
+        return np.asarray(canvas) > 0
+    x, y, w, h = rule[:4]
+    out = np.zeros(shape, bool)
+    out[y:y + h, x:x + w] = True
+    return out
+
+
 def wipe(pic, rule, twins=(), others=None):
+    height, width = pic.px.shape
+    if rule[0] == "poly":
+        if any(not (0 <= x < width and 0 <= y < height) for x, y in corners(rule)):
+            raise ValueError(f"clear {rule[2]} is outside the {width} x {height} picture")
+        pic.px[region(rule, pic.px.shape)] = pic.nearest(colour(rule[1])[None])[0]
+        return
     x, y, w, h = rule[:4]
     how = rule[4] if len(rule) > 4 else "rim"
-    height, width = pic.px.shape
     if x < 0 or y < 0 or x + w > width or y + h > height:
         raise ValueError(f"clear rectangle {rule[:4]} is outside the {width} x {height} picture")
     area = pic.px[y:y + h, x:x + w]
@@ -301,8 +331,22 @@ def length(text, f, track):
     return f.getlength(text) + track * max(0, len(text) - 1)
 
 
+def tiny(lines, lead):
+    """The coverage canvas of `mask` for the 5-pixel letters, each line centred."""
+    rows = [["".join(TINY[c].split()[y] + "." for c in t)[:-1] for y in range(5)] for t in lines]
+    wide = max(len(r[0]) for r in rows)
+    canvas = np.zeros((lead * len(lines) + 5, wide), np.uint8)
+    for n, line in enumerate(rows):
+        left = (wide - len(line[0])) // 2
+        for y, row in enumerate(line):
+            canvas[n * lead + y, left:left + len(row)] = [255 * (c == "#") for c in row]
+    return Image.fromarray(canvas)
+
+
 def mask(lines, s, f, box):
     """Smoothed coverage (0-255) of the text in a box-sized canvas with room around it, at size `f`; and its ink size."""
+    if f is None:
+        return tiny(lines, s["lead"]), 1
     up = 1 if s["mono"] else 4
     big = font(s["font"], s["size"] * up, s["weight"])
     lead = (s["lead"] or round(sum(f.getmetrics()) * 0.92)) * up
@@ -338,7 +382,7 @@ def paint(pic, text, spec):
         if s["lead"] and size != s["size"]:
             s["lead"] = round(s["lead"] * size / s["size"])
         s["size"] = size
-        f = font(s["font"], size, s["weight"])
+        f = None if s["font"] == "tiny" else font(s["font"], size, s["weight"])
         lines = wrap(text, f, room_w / (1 if s["mono"] else 1), s["track"]) if s["wrap"] else text.split("\n")
         canvas, up = mask(lines, s, f, spec["box"])
         ink = canvas.getbbox()
@@ -575,6 +619,49 @@ def make(wanted=None, found=None):
     return new, images, errors
 
 
+# ---------------------------------------------------------------- left over, or drawn too wide
+def stray(job):
+    """(id, digest of the drawing, what a person must look at or "") for one entry with clear rules."""
+    sys.path.append(str(Path(SKILL) / "scripts"))
+    from rectcover import spill
+    entry, before, after = job
+    shape = before.shape[:2]
+    cover = np.zeros(shape, bool)
+    for rule in entry["clear"]:
+        cover |= region(rule, shape)
+    notes, px = [], [[tuple(v) for v in row] for row in before.tolist()]
+    for rule in entry["clear"]:
+        if rule[0] == "poly" or rule[4:5] in (["paint"], ["flat"], ["from"]):
+            continue
+        x, y, w, h = rule[:4]
+        left, right, top, bottom, art = spill(px, rule[:4], 4, 48)
+        wide = np.zeros(shape, bool)
+        wide[max(0, y - top):y + h + bottom, max(0, x - left):x + w + right] = True
+        if (wide & ~cover).any():
+            notes.append(f"strokes run out of {rule[:4]}" + " (or join the art)" * art)
+    drawn = int(((np.abs(before - after).max(2) > 0) & ~cover).sum())
+    if drawn and not any(rule[4:5] in (["paint"], ["flat"]) for rule in entry["clear"]):
+        notes.append(f"{drawn} pixels drawn outside the cleared part")
+    return entry["id"], hashlib.md5(after.astype(np.uint8).tobytes()).hexdigest()[:8], "; ".join(notes[:3])
+
+
+def strays(images, found):
+    """{id: (digest, notes)} of the drawn pictures that may show old strokes or spill over their sign."""
+    names, jobs = ids(found), []
+    for pid, entry in specs().items():
+        if entry.get("clear") and pid in images:
+            before = Picture(names[pid][0], found[names[pid]][0])
+            after = np.asarray(images[pid].convert("RGB")).astype(np.int32)
+            jobs.append((entry, before.rgb[before.px], after))
+    with ProcessPoolExecutor(8) as pool:
+        return {pid: (digest, notes) for pid, digest, notes in pool.map(stray, jobs, chunksize=4) if notes}
+
+
+def seen():
+    """{id: digest}: drawings with stray notes that were looked at and found right (docs/gfx-seen.tsv)."""
+    return dict(line.split("\t")[:2] for line in SEEN.read_text(encoding="utf-8").splitlines()[1:]) if SEEN.exists() else {}
+
+
 def replace(blob, new):
     """An archive with some members swapped ({name: bytes}); it may not outgrow its sectors on the disc."""
     packed = arc.pack([(name, new.get(name, data)) for name, data in arc.unpack(blob)])
@@ -657,7 +744,8 @@ def sheet(out, names, zoom, cols, jp_only):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cmd", choices=("export", "make", "sheet"))
+    ap.add_argument("cmd", choices=("export", "make", "sheet", "strays"))
+    ap.add_argument("--seen", metavar="WHY")
     ap.add_argument("names", nargs="*")
     ap.add_argument("--zoom", type=int, default=2)
     ap.add_argument("--cols", type=int, default=1)
@@ -667,6 +755,20 @@ def main():
         export()
     elif a.cmd == "sheet":
         sheet(a.names[0], a.names[1:], a.zoom, a.cols, a.jp)
+    elif a.cmd == "strays":
+        found = members()
+        flagged = strays(make(set(a.names), found)[1], found)
+        if a.seen:
+            old = [line.split("\t") for line in SEEN.read_text(encoding="utf-8").splitlines()[1:]] if SEEN.exists() else []
+            rows = {r[0]: r for r in old} | {pid: [pid, digest, a.seen] for pid, (digest, _) in flagged.items()}
+            SEEN.write_text("".join("\t".join(r) + "\n" for r in [["id", "drawing", "why"], *sorted(rows.values())]),
+                            encoding="utf-8", newline="\n")
+        ok = seen()
+        todo = {pid: notes for pid, (digest, notes) in flagged.items() if ok.get(pid) != digest}
+        for pid, notes in todo.items():
+            print(f"{pid}: {notes}")
+        print(f"{len(flagged)} drawings to look at, {len(todo)} not looked at yet")
+        sys.exit(1 if todo else 0)
     else:
         _, images, errors = make(set(a.names))
         (WORK / "out").mkdir(parents=True, exist_ok=True)

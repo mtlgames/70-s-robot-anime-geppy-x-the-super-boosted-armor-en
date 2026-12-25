@@ -1,9 +1,9 @@
 """phase6.py: is everything translated and reviewed? Exit 0 only when phase 6's done-when holds. Parts run at once:
 
 - text: `batches.py lint`: every Japanese line has checked English (or a reason in script/keep_jp.txt)
-- cues: `subs.py check`: every subtitle fits its lines and its disc's space
-- pictures: every one in script/gfx draws without a problem, and every picture of the survey (docs/re/graphics.md) has
-  an entry there
+- cues: `subs.py check`: every subtitle fits its lines, its movie's frames and ENG.BIN on each disc
+- pictures: every one in script/gfx draws without a problem, every picture of the survey (docs/re/graphics.md) has an
+  entry there, and a drawing that may show old strokes or spill over its sign was looked at (docs/gfx-seen.tsv)
 - story: every chapter of docs/synopsis.md, as the script stands now, has a story verdict `ok` or `fixed`"""
 import subprocess
 import sys
@@ -20,10 +20,10 @@ PY = [sys.executable, "-X", "utf8"]
 STORY = ROOT / "work/qa/story"
 RANGES = {   # the survey's rows; numbers without a picture are skipped
     "BG_B": "10 17 19 21 27 28 32 37 38 40 43 45 46 50 55 56 62 65 66 71 75 76 85 86 90-93 111 221 300-308 310 320-329 "
-            "332 333 340 342 345 347 352 355 358 600-764 801-964",
+            "332 333 340 342 345 347 350 352 353 355 356 358 600-764 801-964",
     "EYE_K": "2 5 7 12 13 34-47 51-82 101 113 118 121 131 141 161 171 176 181 201 206 209 228 301 406 430 485 529 552 562 "
              "567 575 583 598 606 700 716 717 722 723 729 749 751 788 793 794 820 860 868 869 901 906-908 920 948 960-965 992",
-    "TIM_P": "77 512 530 575 750 751 775 200-297",
+    "TIM_P": "77 371 372 512 530 575 750 751 775 200-297",
     "NOW_K": "333 341 342",
 }
 AMERICAN = ("203 204 208 209 213 214 218 219 223 224 228 229 233 234 238 239 243 244 245 249 253 254 258 259 263 264 268 "
@@ -48,7 +48,10 @@ def pictures():
     have = {pid for pid, e in specs.items() if e.get("en")} | {t for e in specs.values() for t in e.get("with", [])}
     want = surveyed()
     missing = sorted(p for p in names if "_".join(p.split("_")[:3]) in want and p not in have)
-    _, _, errors = gfx.make(found=found)
+    _, images, errors = gfx.make(found=found)
+    seen = gfx.seen()
+    errors += [f"{pid}: {notes}: look at it, then `gfx.py strays {pid} --seen WHY`"
+               for pid, (digest, notes) in gfx.strays(images, found).items() if seen.get(pid) != digest]
     return missing, errors
 
 

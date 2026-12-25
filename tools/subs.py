@@ -1,19 +1,23 @@
 """subs.py: subtitle cues for movies (STR) and in-stage voices (XA), drawn at run time by asm/eng.asm.
 
     python -X utf8 tools/subs.py extract     # script/movies.tsv + script/voices.tsv from work/{str,xa}/transcripts.tsv
-    python -X utf8 tools/subs.py check       # every `en` fits: characters, 2 lines, width, room in the frame
+    python -X utf8 tools/subs.py check       # every `en` fits: characters, 2 lines, width; every movie's frames have room
+                                             # for its cues, and ENG.BIN with the voice cues fits its space on each disc
 
 Cue files: id, start, end (seconds), jp, en. A movie id is <MOVIE>:<n>; a voice id is <digest>:<n>, the digest naming
 the unique sound (188 track slots hold 180 sounds). In `en`, `|` splits the two lines and a leading `^` puts the cue at
 the top of the screen. `en` empty = nothing is drawn; `-` = left out on purpose (a mishearing, a song in a stage).
 
 Movies: the text travels in the zero padding after each frame's data (every movie has room, docs/re/engine.md): u32 magic,
-u32 cue id (0 = clear), text. No frame is re-encoded and no sector moves."""
+u32 cue id (0 = clear), text. No frame is re-encoded and no sector moves. A frame without room keeps what is on screen;
+the first frame needs none, as the engine forgets the last movie's cue on frames 1-3 (movie_frame in asm/eng.asm)."""
 import argparse
 import collections
 import hashlib
 import struct
 import sys
+import tempfile
+from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
 from pathlib import Path
 
 sys.path.append(str(Path(__file__).resolve().parent))
@@ -167,10 +171,8 @@ def embed(data, cues, key):
             out[where] = byte
         if cue:
             shown[cue[0]] += 1
-    first = min(table)
-    size = struct.unpack_from("<I", data, table[first][0] + 8 + 12)[0]
-    if len(table[first]) * PAYLOAD - size < 12:
-        notes.append(f"{key}: frame {first} has no room, an old cue could stay on screen")
+    if min(table) > 3:
+        notes.append(f"{key}: begins at frame {min(table)}, the engine clears an old cue on frames 1-3")
     for t in timed:
         want = min(t[2], max(table)) - t[1] + 1
         if want > 0 and shown[t[0]] < want * 0.6:
@@ -312,8 +314,35 @@ def extract():
     print(f"wrote {path.relative_to(ROOT)} ({len(where)} slots)")
 
 
+def movie_room(job):
+    key, path, rows = job
+    return embed(path.read_bytes(), rows, key)[1]
+
+
+def voice_room(engine, disc):
+    exe = next((EX / f"d{disc}").glob("SLPS_019.*")).read_bytes()
+    size, room = len(engine.make(disc, exe)[1]), engine.ENG_END - engine.ENG_BASE
+    return f"disc {disc}: ENG.BIN {size} of {room}", size > room
+
+
+def space(movies):
+    """(errors, report lines) from placing the real cues: every movie's padding, ENG.BIN on every disc."""
+    grouped = group(movies)
+    jobs = [(key, paths[0], grouped[key]) for key, paths in movie_files().items()
+            if any(text_of(r["en"]) for r in grouped.get(key, []))]
+    import engine       # imports this module
+    with (tempfile.TemporaryDirectory() as work, ThreadPoolExecutor(4) as threads, ProcessPoolExecutor(6) as pool):
+        engine.WORK = Path(work)        # a build or the tests may be assembling in the usual place
+        engines = threads.map(lambda disc: voice_room(engine, disc), (1, 2, 3, 4))
+        errors = [note for notes in pool.map(movie_room, jobs) for note in notes]
+        report = [f"{len(jobs)} movies carry their cues"]
+        for line, over in engines:
+            (errors if over else report).append(line)
+    return errors, report
+
+
 def main():
-    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap =argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("cmd", choices=("extract", "check"))
     a = ap.parse_args()
     if a.cmd == "extract":
@@ -321,6 +350,9 @@ def main():
         return
     movies, voices = read_cues(MOVIES), read_cues(VOICES)
     errors = lint(movies) + lint(voices)
+    if not errors:
+        errors, report = space(movies)
+        print("\n".join(report))
     for e in errors[:40]:
         print("ERROR:", e)
     print(f"{len(movies)} movie cues, {len(voices)} voice cues, {len(errors)} errors")

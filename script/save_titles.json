@@ -176,7 +176,7 @@
    "0x013F38"
   ],
   "jp": "ゲッＰＸ．００　　Ｗ・ジョン　ＴＡＲＧＥＴ＿　　図鑑　　　％{end}",
-  "en": "GEPPY-X.{no} W.John {clear}Target {ep}{lib}%",
+  "en": "GEPPY-X.{no} W.John {clear}Target{ep} {lib}%",
   "raw_len": 61,
   "max": 64,
   "status": "done",

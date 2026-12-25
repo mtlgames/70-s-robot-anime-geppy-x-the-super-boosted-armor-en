@@ -25,3 +25,5 @@ One line each: the reference file it belongs in, then the fact.
 - translation.md: laughs and cries in passing: write one rule for them (cue or `-`) in the translator brief before the batches start, or every batch decides for itself.
 - translation.md: the story reviewer finds new Minors every round; after two rounds rule on each (applied, or kept with the reason) in `docs/polish.md` so the next reviewer and phase 7 see it.
 - translation.md: whisper can invent a whole clip (a count from 1 to 56 over a spoken scene): list clips whose cues are all left out or full of digits and hear them again in 3 to 10 s pieces before calling them silent.
+- emulator-qa.md: `qa_gate.py` keeps every hash that ever had an ok/fixed in `MANIFEST.ok`: deleting a wrong verdict file does not reopen the sheet, its hash must leave that file too (a hand-written `fixed` hid 11 unreviewed chapters).
+- graphics.md: `rectcover.py` calls a stroke that touches a frame line "joins art" and passes it, which hid cut-off kanji tops: list those too, look at each once, and store the digest of the drawing so a redraw is looked at again (`tools/gfx.py strays`).

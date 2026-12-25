@@ -1,6 +1,7 @@
 """check.py: the repo's one-command check (the pre-commit hook runs it). Exit 1 when any part fails.
 
-Parts run at the same time: pytest over tests/, and the text lint once tools/batches.py and script/ exist."""
+Parts run at the same time: pytest over tests/, the text lint once tools/batches.py and script/ exist, and the room for
+cues and card texts once the discs are extracted."""
 import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
@@ -14,6 +15,8 @@ def parts():
     jobs = [("tests", PY + ["-m", "pytest", "-q", "tests"])]
     if (ROOT / "tools/batches.py").exists() and (ROOT / "script").is_dir():
         jobs.append(("text lint", PY + ["tools/batches.py", "check"]))
+    if (ROOT / "work/ex/d4").is_dir():      # the real cues and card texts, placed on all four discs
+        jobs.append(("cues and card texts", PY + ["tools/subs.py", "check"]))
     return jobs
 
 
