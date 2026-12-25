@@ -409,12 +409,14 @@ def font(name, size, weight):
 
 
 def wrap(text, f, width, track):
+    """`width`: pixels, or a function of the line's number."""
     out = []
     for para in text.split("\n"):
         line = ""
-        for word in re.split(r"(?<=[a-z]{3}-)(?=[a-z]{3})| ", para):       # mass-|produced, never Geppy-|X
+        # mass-|produced, never Geppy-|X; 23 m stays together
+        for word in re.split(r"(?<=[a-z]{3}-)(?=[a-z]{3})|(?<!\d) | (?!(?:k?m|t)\b)", para):
             trial = (line + word if re.search(r"[a-z]{3}-$", line) and word[:1].islower() else f"{line} {word}").strip()
-            if line and length(trial, f, track) > width:
+            if line and length(trial, f, track) > (width(len(out)) if callable(width) else width):
                 out.append(line)
                 line = word
             else:
@@ -547,35 +549,46 @@ def spread(cover, r):
 
 # ---------------------------------------------------------------- layouts
 def page(pic, entry):
-    """Library description: text columns 82 wide every 128 pixels, one per screen; the text flows from one to the next."""
+    """Library description: text columns 82 wide every 128 pixels, one per screen; the text flows from one to the next.
+    The game's scroll arrows lie on the right end of the first line (page before) and of the ninth (page after)."""
     pages = (pic.px.shape[1] + 40) // 128
     s = STYLES["page"]
     f = font(s["font"], s["size"], s["weight"])
-    lines = wrap(entry["en"], f, 80, 0)
-    wide = [t for t in lines if length(t, f, 0) > 91]        # `grid` condenses a long word by up to a tenth
-    if wide:
-        raise ValueError(f"a word is wider than the column (80): {wide}")
     room = (pic.px.shape[0] - 6) // s["lead"]
-    if len(lines) > room * pages:
+    # the fewest lines a page that hold the text; if none do, with lines that `grid` condenses by up to a tenth
+    for tight, each in ((t, e) for t in (1, 1.05, 1.1) for e in range(6, room + 1)):
+        def width(k):
+            n, i = divmod(k, each)
+            return 65 if n and not i or n < pages - 1 and i == 8 else 80
+        lines = wrap(entry["en"], f, lambda k: width(k) * tight, 0)
+        if len(lines) <= each * pages:
+            break
+    else:
         raise ValueError(f"{len(lines)} lines, {pages} pages hold {room * pages}")
+    wide = [t for k, t in enumerate(lines) if length(t, f, 0) > width(k) * 1.14]
+    if wide:
+        raise ValueError(f"a word is wider than the column (80, 65 beside an arrow): {wide}")
     pic.px[:] = Counter(pic.px[0].tolist()).most_common(1)[0][0]
-    each = min(room, max(-(-len(lines) // pages), 6))
     for n in range(pages):
         if "".join(lines[n * each:(n + 1) * each]).strip():
             for i, line in enumerate(lines[n * each:(n + 1) * each]):
                 if line.strip():        # one line at a time: a fixed grid whatever letters a line holds
-                    grid(pic, line, 128 * n + 3, 4 + i * s["lead"], s)
+                    grid(pic, line, 128 * n + 3, 4 + i * s["lead"], s, width(n * each + i) - 3)
         elif n:
             raise ValueError(f"page {n + 1} of {pages} is empty: write more, or keep the original's page breaks")
 
 
-def grid(pic, line, x, y, s):
-    """One line of text with its baseline on whole pixels: `y` is the top of the line."""
+def grid(pic, line, x, y, s, most=81):
+    """One line of text with its baseline on whole pixels: `y` is the top of the line. Condensed to `most` pixels."""
     f = font(s["font"], s["size"], s["weight"])
     tile = Image.new("L", (100, s["lead"] + 6), 0)
-    ImageDraw.Draw(tile).text((0, s["size"]), line, 255, font=f, anchor="ls")
-    if (w := f.getlength(line)) > 81:
-        tile = tile.resize((round(100 * 81 / w), tile.height), Image.LANCZOS)
+    w = 0
+    for part in re.split(r"(?<=1)(?=[.,])", line):
+        ImageDraw.Draw(tile).text((w, s["size"]), part, 255, font=f, anchor="ls")
+        w += f.getlength(part) + 2      # a full stop right after a 1 would vanish in the foot of the 1
+    w -= 2
+    if w > most:
+        tile = tile.resize((round(100 * most / w), tile.height), Image.LANCZOS)
     cover = np.asarray(tile, np.float64)[:, :pic.px.shape[1] - x] / 255
     cover = cover[:pic.px.shape[0] - y]
     area = pic.px[y:y + cover.shape[0], x:x + cover.shape[1]]

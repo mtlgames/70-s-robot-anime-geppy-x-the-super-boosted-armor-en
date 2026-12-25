@@ -40,7 +40,7 @@ VOICES      equ 188
 MAGIC       equ 0x53425547      ; "GUBS" in a movie frame's padding, then u32 cue id (0 = clear), then the text
 MOVIE_Y     equ 196             ; screen row of FILL row 0
 VOICE_Y     equ 150             ; above the stage HUD
-TOP_Y       equ 20              ; for lines that start with ^
+TOP_Y       equ 12              ; for lines that start with ^; the endings' credits begin at row 42
 
 ; free VRAM in stages (docs/re/engine.md): texture 48x14 at (272,482), palettes 32x4 at (272,501)
 TEX_X       equ 272

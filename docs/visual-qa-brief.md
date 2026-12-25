@@ -39,21 +39,40 @@ or "nit" is never a reason for `ok`: a systematic defect is the most important k
 
 Standing non-bugs, `ok`:
 - a frame caught in a fade, a wipe, a flash or the film's scratches and grain, or a card still sliding in or fading;
-- a black or empty tile between scenes;
+- a black or empty tile between scenes, or a tile with no subtitle just before the picture changes (the shot fell in the
+  few frames of the switch; another check proves that every subtitle is drawn);
 - anything identical in the original's sheet;
 - Japanese that is part of the film footage itself, which is left untouched: the song lyrics along the bottom and the
   staff credits of the openings and endings, title lettering, signs, packaging and captions inside films and commercials.
   It is an `issue` only if a caption or title in it that a viewer needs has no English subtitle at that moment;
 - song subtitles at the top of the screen: they are there on purpose, clear of the burned-in lyrics below;
 - a subtitle sentence that goes on in the next subtitle, ending in a comma or with no full stop;
+- the short tails of g, p, q, y and the comma in the subtitles: that is the game's own font, nothing is cut off;
+- how wide a space or how many dots a subtitle or name caption seems to have: a program checks the script for missing or
+  double spaces and for "..", and the narrow font hides them at sheet scale;
+- in films, spoken "Double X Thunder!" and the like for XX Thunder;
 - two speakers in one subtitle, each line starting with a dash;
 - names with -san, -kun, -chan;
 - the Star Geppys mode's own loud or odd English (`star` sheets: title, episode cards, "THE ... BEAST" boss cards,
   "BREAK THE OPPERATION DEEP-OCEAN!!!") and the black backgrounds of the boss rush (`usa` sheets);
 - the game's own English as it was: PRESS STARTBUTTON, NOW LOADING, DATA SAVE, GATTAI ROBOT ATLANGER, and the staff
   roll's lettering with its company names and logos, which stay as they are (aroma, Aoshima, Studio Kyuma's 九魔);
-- the robot, enemies or shots in front of or behind a subtitle, and score, armour and life numbers of any value;
-- an empty box in the memory card screens at the one message that is blank in the original too (cards/, 7th tile).
+- the robot, enemies, shots or the flashing WARNING box in front of or behind a subtitle, and score, armour and life numbers of any value;
+- an empty box in the memory card screens at the two messages that are blank in the original too (`cards/cards` 7th tile,
+  `cards/cards_2` 10th tile);
+- white recap text on black cut at the screen's top or bottom edge (`eyetext` sheets, the story recaps): it is scrolling;
+- a subtitle over a commercial's or a magazine's own lettering when the subtitle itself is readable;
+- in the library's narrow text column (`library` sheets): a one-word line, and text that comes close to the frame on the
+  right; it is an `issue` only if a letter really lies on the orange;
+- the boss card "Reincarnated Peacock Beast / Sbx-0" dark grey on black (`pictures` sheets): the shot is from its fade-out;
+  it stands in white for about a second before (dense shots checked);
+- a library entry whose text stops in mid-sentence, down arrow showing, on a sheet's last tile: its next page is the first
+  tile of the sheet's second part (`l104` goes on in `l104_2`);
+- a library card whose small upper line ("Meteoborg") stands left of the big name: where the robot fills the middle, the
+  original puts it there too (entry 37);
+- "Demon King Devin (Voice: Goro Naya)": the gap before the bracket is there, a pale fang of the picture shows through it;
+- "...!" on a heavy title card looking like four dots (entry 143): the fourth is the foot of the exclamation mark;
+- the library's scroll arrows touching the corner of its text column without covering a letter.
 
 ## Verdicts
 Write your verdict file once you have read every sheet, one line per id in the chunk:

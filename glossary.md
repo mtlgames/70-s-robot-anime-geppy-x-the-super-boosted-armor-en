@@ -200,7 +200,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 合体巨艦ヤマト | Combining Battleship Yamato | - | | |
 | タイガーシャーク | Tiger Shark | - | | |
 | ジャーグの指揮船 | Jarg's Command Ship | - | | |
-| XXファイヤー | XX Fire | - | 号 is dropped | |
+| XXファイヤー | XX Fire | - | 号 is dropped; spoken ダブルエックス is "Double X" ("Double X Fire!"), written names keep XX | |
 | XXサンダー | XX Thunder | - | | |
 | XXトルネード | XX Tornado | - | | |
 | コウ・ミヤハラ | Ko Miyahara | - | ..専用ザッキュン -> Ko Miyahara's Personal ZAKKYUN | |

@@ -303,6 +303,9 @@ def problems(entry, en, terms):
     # beet: descs padded with spaces to a measured wrap of 36 split words in a box that wraps at 38
     if re.search(r" {3,}", plain.strip(BLANK)) and not re.search(f"[{BLANK}]{{2,}}", jp):
         out.append("run of spaces inside the English (padding to force a wrap? use the line-break code)")
+    # subtitles: the visual review can't see these at sheet scale, so they are proven here
+    if "seconds" in entry and (m := re.search(r"  |[,;!?][A-Za-z]|[a-z]\.[A-Z]|(?<!\.)\.\.(?!\.)|\.{4,}| [,.!?](?= |$)", plain)):
+        out.append(f"spacing or dots around {plain[max(0, m.start() - 8):m.end() + 8]!r}")
     want = Counter(t.lower() for t in TOKEN.findall(jp) if not free(t))  # [color 0f] == [color 0F]
     have = Counter(t.lower() for t in TOKEN.findall(en) if not free(t))
     if want != have:

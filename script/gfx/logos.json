@@ -2743,7 +2743,7 @@
   {
    "id": "BG_B_600",
    "jp": "おたのしみに！|DISCが|ちがいます|DISC に|入れ替えて|ください",
-   "en": "Don't miss it!|Wrong|DISC|Insert DISC|to continue|playing.",
+   "en": "Don't miss it!|This is the|wrong DISC.|Insert DISC|to continue|playing.",
    "clear": [
     [
      0,
@@ -2797,35 +2797,37 @@
     },
     {
      "box": [
-      2,
+      10,
       181,
-      114,
+      106,
       16
      ],
      "font": "narrow",
      "weight": 600,
-     "size": 16,
+     "size": 15,
      "min": 12,
+     "align": "l",
      "fill": "#000000"
     },
     {
      "box": [
-      2,
+      10,
       201,
-      114,
+      106,
       16
      ],
      "font": "narrow",
      "weight": 600,
-     "size": 16,
+     "size": 15,
      "min": 12,
+     "align": "l",
      "fill": "#000000"
     },
     {
      "box": [
-      131,
+      138,
       181,
-      62,
+      55,
       16
      ],
      "font": "narrow",
@@ -2833,33 +2835,35 @@
      "size": 15,
      "min": 11,
      "squeeze": 0.8,
-     "align": "r",
+     "align": "l",
      "fill": "#000000"
     },
     {
      "box": [
-      129,
+      138,
       201,
-      116,
+      107,
       16
      ],
      "font": "narrow",
      "weight": 600,
-     "size": 16,
+     "size": 15,
      "min": 12,
+     "align": "l",
      "fill": "#000000"
     },
     {
      "box": [
-      129,
+      138,
       221,
-      116,
+      107,
       16
      ],
      "font": "narrow",
      "weight": 600,
-     "size": 16,
+     "size": 15,
      "min": 12,
+     "align": "l",
      "fill": "#000000"
     }
    ]

@@ -277,6 +277,10 @@ def library(a, pool):
     return [p for ps in [*parts, *(f.result() for f in futures)] for p in ps]
 
 
+# Runs without a spoken line: voicelog.lua showed only the background songs (cues "-") and the 3 s jingle being played.
+QUIET = {"ex_pilot2_1_1", "ex_pilot3_1_1", "ex_6_1", "usa_1_1"}
+
+
 def stage_scenes():
     """[(scene, disc)] for the first stage of every chapter of every mode, from the scene lists; the second follows.
     American mode is one run from its start: its later stages take robot and background from the stage before."""
@@ -303,7 +307,8 @@ def stages(a, pool):
         newest = max(p.stat().st_mtime for p in [image(disc, a.original), *sources])
         if a.redo or not (log.is_file() and log.stat().st_mtime > newest and "final frame" in log.read_text("utf-8", "replace")):
             usa = scene.startswith("usa")
-            last = a.frames * 2 if usa else a.frames * 5 // 4 if scene.endswith("_8_1") else a.frames   # 8: staff roll too
+            # chapter 8's first boss has to be fought: Atlanger (ex) takes twice as long over it
+            last = a.frames * 2 if usa or scene == "ex_8_1" else a.frames * 5 // 4 if scene.endswith("_8_1") else a.frames   # 8: staff roll too
             out, _ = emu(name, disc, last, ["warp.lua", "autoplay.lua"],
                          {"SCENE": scene, "NOSKIP": 1} | ({"GO_ON": 1} if usa else {}), a.original)
             if not a.original:
@@ -313,6 +318,8 @@ def stages(a, pool):
         text = log.read_text(encoding="utf-8", errors="replace")
         done =re.search(r"^(NEXT STAGE|STAGE LEFT).*", text, re.M)
         print(f"{scene}: {done[0] if done else 'still in the stage at the last frame'}", flush=True)
+        if not a.original and scene not in QUIET and not re.search(r"^TEXT ", text, re.M):      # stuck on a boss? --redo
+            return [f"{scene}: no subtitle was drawn"]
         return [] if done or scene.endswith("_8_1") else [f"{scene}: the chapter was not finished"]
 
     jobs = [(s, d) for s, d in stage_scenes() if not a.only or s in a.only]

@@ -29,7 +29,7 @@ local function value(a) return a > 0 and u16(a) or u16(-a) + u16(2 - a) end
 -- the bar shows v: exactly, or, for a boss with a bar per phase (stage 6-2: 32000 as four of 8000), less whole bars
 local function shows(v, health, full) return v == health or (v > health and v <= 4 * full and (v - health) % full == 0) end
 
-local gauge, module, first, last, found, step, calm, last_bit = nil, nil, nil, 0, {}, 0, 0, 0
+local gauge, module, first, last, found, step, calm, last_bit, finished = nil, nil, nil, 0, {}, 0, 0, 0, 0
 local function drain(n)
   local id = m()[ID]
   if id ~= module then
@@ -72,14 +72,16 @@ local function drain(n)
     last_bit = health <= least and last_bit + 1 or 0
     if last_bit > 0 and last_bit % 4 == 0 then L.press("triangle", 6) end    -- the super attack: shots may never hit it
     -- a minute and a half on and still there: out of this robot's reach (stage 2-2's submarine). At 0 it dies as usual;
-    -- not sooner: a boss of the movie version, set to 0 while an attack takes it off screen, never comes back
+    -- not sooner: a boss of the movie version, set to 0 while an attack takes it off screen, never comes back. First to
+    -- 1, so that the next hit kills it: the Fake Geppy (6-1) set to 0 between two hits fights on for ever
     if last_bit > 90 and #found <= 4 then
+      finished = finished + 1
       for _, a in ipairs(found) do
         for part = math.abs(a), a < 0 and 2 - a or a, 2 do
-          if u16(part) <= least then put16(part, 0) end
+          if u16(part) <= least then put16(part, finished % 3 == 0 and 0 or math.min(u16(part), 1)) end
         end
       end
-      L.log("FINISHED OFF f=" .. n); last_bit = 0
+      L.log("FINISHED OFF f=" .. n .. (finished % 3 == 0 and " to 0" or " to 1")); last_bit = 45
     end
     if health > least and #found <= 4 then
       for _, a in ipairs(found) do
