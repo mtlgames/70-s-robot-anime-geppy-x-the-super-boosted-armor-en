@@ -12,10 +12,10 @@ read of a big file comes back cut. `PY` is `python -X utf8`, run from the repo r
 3. `docs/synopsis.md` - plot, who is who, the late reveals. Don't give a reveal away early.
 
 ## Input: `work/tl/<batch>.tsv`
-`id<TAB>start-end<TAB>letters<TAB>second reading<TAB>Japanese`, one subtitle cue a row, in playing order; cues with the same
+`id<TAB>start-end<TAB>letters<TAB>other readings<TAB>Japanese`, one subtitle cue a row, in playing order; cues with the same
 id before the last `:` are one movie or one sound. `letters` is the comfortable length for the time it is on screen.
-**Both Japanese columns are speech recognition and full of mishearings**: weigh them against each other, the
-neighbouring cues, the synopsis and genre sense, work out what is really said, then translate that. (`友軍を語るとは` is
+Other readings: `second recogniser // first pass` (the first pass covers a longer stretch, often several cues).
+**All three are speech recognition and full of mishearings**: weigh them against each other, the neighbouring cues, the synopsis and genre sense, work out what is really said, then translate that. (`友軍を語るとは` is
 友軍を騙るとは; `まだ嫌がったのか` is まだいやがったのか.) A recogniser also invents text over music and silence
 (`ご視聴ありがとうございました`, `作詞・作曲...`): such a cue gets `-`.
 For every movie, Read its sheet `work/tl/frames/<MOVIE>.png` first (one frame per cue, labelled with the cue number): who is on

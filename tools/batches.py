@@ -373,11 +373,12 @@ def existing():
 
 
 def second_readings():
-    """{cue id: another speech recogniser's text} from tools/recue.py, for the translator to weigh."""
+    """{cue id: "another speech recogniser's text // the first pass around that time"} from tools/recue.py, for the
+    translator to weigh."""
     path = ROOT / "work/asr/alt.tsv"
     if not path.exists():
         return {}
-    return {r[0]: r[1] for r in (line.split("\t") for line in path.read_text(encoding="utf-8").splitlines())}
+    return {r[0]: f"{r[1]} // {r[2]}" for r in (x.split("\t") for x in path.read_text(encoding="utf-8").splitlines())}
 
 
 def split(size):
