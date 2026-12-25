@@ -1,0 +1,8 @@
+# Skill gotchas
+
+One line each: the reference file it belongs in, then the fact.
+
+- emulator-qa.md: `emu.py --selfcheck` on PS1 with a real BIOS fails as "black screen" at its default 900 frames when the game's first load is long (Geppy-X shows its first picture at ~1300-1500): pass `--frames 1900`.
+- emulator-qa.md: PCSX-Redux's window (SDL) ignores `PostMessage` WM_KEYDOWN while unfocused, so the GUI keyboard check can't be done from an unattended session that must not take focus.
+- emulator-qa.md: when stopping an emulator by hand, match `ExecutablePath` against this repo's `tools/`; "every pcsx-redux process newer than mine" also matches other repos' parallel runs.
+- setup.md: `setup_repo.py --rom` takes one file; a multi-disc game's `rom.sha1` is written by hand, one line per .bin.
