@@ -243,10 +243,11 @@ def marker_title(name, tags):
     return text + " " * (26 - used) + "{lib}%"
 
 
-def assemble(disc, exe_bytes, blob):
-    """Run armips on a copy of the executable. Returns (exe bytes, ENG.BIN bytes)."""
+def assemble(disc, exe_bytes, blob, folder):
+    """Run armips on a copy of the executable. Returns (exe bytes, ENG.BIN bytes). `folder`: its own for the marker, whose
+    test runs while a build or tour reads the real one."""
     armips = next((ROOT / "tools/armips").rglob("armips.exe"), None) or next((ROOT / "tools/armips").rglob("armips"))
-    out = WORK / f"d{disc}"
+    out = WORK / folder
     out.mkdir(parents=True, exist_ok=True)
     glyphs = subfont.load()
     (out / "font_rows.bin").write_bytes(b"".join(struct.pack(f"<{subfont.ROWS}H", *rows) for rows, _ in glyphs))
@@ -273,7 +274,7 @@ def make(disc, exe_bytes, marker=False, scripts=None, voices=None):
         entries, cues = markers(entries), subs.with_markers(cues, short=True)
     exe = Exe(exe_bytes)
     patch_text(exe, entries)
-    return assemble(disc, bytes(exe.data), subs.voice_blob(disc, cues))
+    return assemble(disc, bytes(exe.data), subs.voice_blob(disc, cues), f"d{disc}" + ("_marker" if marker else ""))
 
 
 def main():

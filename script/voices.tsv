@@ -166,7 +166,7 @@ dce68ee6d1bd:10	27.74	30.52	俺たちの心の中に	In our hearts.
 dce68ee6d1bd:11	31.56	34.28	この場にぴったりのセリフじゃ	The perfect line|for the occasion.
 dce68ee6d1bd:12	34.28	37.53	ケイは生きてる	-
 9fa64cbc474c:1	1.42	2.90	待て待て!	Hold it! Hold it!
-9fa64cbc474c:2	3.78	6.62	民間人は下がっていなさい!	Civilians, stand back!
+9fa64cbc474c:2	3.78	6.62	民間人は下がっていなさい!	Civilians, stand back!|
 9fa64cbc474c:3	7.84	10.32	六四ビーム!	Type 64 Beam!
 9fa64cbc474c:4	10.32	12.76	隊長、ビームが効きません!	Captain, sir!|The beam has no effect!
 9fa64cbc474c:5	13.00	14.20	かーっ!	Gaaah!
@@ -282,7 +282,7 @@ aa48d8939243:3	2.20	3.22	了解!	Roger!
 9e5e0756b010:20	69.72	72.78	まさか、そ、そりゃ	-You can't mean...!|-Th-That's it!
 9e5e0756b010:21	73.00	76.12	地球にはまだ、あいつがおるんや	The Earth's still got him!
 9e5e0756b010:22	80.72	82.76	アトランチャー、ゴー!	Atlanger, go!
-77c736d6513d:1	1.10	4.78	スターゲッピーズ!	The Star Geppies!
+77c736d6513d:1	1.10	4.78	スターゲッピーズ!	The Star Geppys!
 77c736d6513d:2	6.28	12.38	彼らは地球を侵略者の魔の手から守る自由の戦士たちである。	They are the warriors of freedom, guarding|the Earth from the invaders' evil clutches.
 77c736d6513d:3	13.08	14.86	ケイン・カラテン。	Cain Karate!
 77c736d6513d:4	14.86	20.50	彼は極東某所で空手の特訓を受けたスーパーガイである。	A super guy who underwent special|karate training somewhere in the Far East.
@@ -291,19 +291,19 @@ aa48d8939243:3	2.20	3.22	了解!	Roger!
 77c736d6513d:7	27.26	29.12	リッキー・ロドリーゲス	Ricky Rodriguez!
 77c736d6513d:8	29.26	31.86	地下プロレスのスーパーヒーローだ	The superhero of|underground wrestling.
 77c736d6513d:9	32.52	34.30	ドクター・クレイシー	Dr. Kureishi!
-77c736d6513d:10	34.40	37.08	スター・ゲッピーズの生みの親だ	The father of the Star Geppies.
+77c736d6513d:10	34.40	37.08	スター・ゲッピーズの生みの親だ	The father of the Star Geppys.
 77c736d6513d:11	37.72	42.24	宇宙悪魔帝国に完全と戦いを挑む4人の男たち	Four men who boldly challenge|the Space Demon Empire!
-77c736d6513d:12	42.24	45.54	スター・ゲッピーズ	The Star Geppies!
+77c736d6513d:12	42.24	45.54	スター・ゲッピーズ	The Star Geppys!
 4b65f55f048d:1	0.00	4.78	突然、地球を侵略し始めた宇宙ビースト軍団に対抗すべく、	To stand against the army of Space Beasts|that had suddenly begun to invade the Earth,
 4b65f55f048d:2	4.78	8.34	ここ、とある絶海の孤島。	here, on a certain lonely island|far out at sea,
 4b65f55f048d:3	8.74	11.76	宇宙ロボット研究所では、ひ	in the Space Robot Laboratory,
 4b65f55f048d:4	13.20	16.98	そかに秘密兵器の開発が進められていた。	a secret weapon was quietly|being developed.
 4b65f55f048d:5	17.50	22.48	ターター、宇宙悪魔帝国の侵略が開始された。	The Space Demon Empire|has begun its invasion!
-4b65f55f048d:6	22.56	25.30	さあゲッP-X、出動じゃ。	Now, Star Geppies! Move out!
+4b65f55f048d:6	22.56	25.30	さあゲッP-X、出動じゃ。	Now, Star Geppys! Move out!
 4b65f55f048d:7	25.30	28.88	了解。ジーン、リッキー、レッツゴー。	Roger! Gene, Ricky, let's go!
 4b65f55f048d:8	29.02	31.98	はあ、待ちかねちまったぜ	Hah! I was getting|tired of waiting!
 4b65f55f048d:9	32.08	35.60	さて、第一ラウンド開始していくかな	Well now, let's get|round one started!
-4b65f55f048d:10	35.86	38.38	おう、サダゲティーズ	Oh! Star Geppies!
+4b65f55f048d:10	35.86	38.38	おう、サダゲティーズ	Oh! Star Geppys!
 7b41c0a7f3c7:1	0.00	5.20	突然地球を侵略し始めた宇宙ビースト軍団に対抗すべく、	To stand against the army of Space Beasts|that had suddenly begun to invade the Earth,
 7b41c0a7f3c7:2	5.20	9.76	ここ地球防衛隊青木ヶ原駐屯地では、	here at the Earth Defense Force's|Aokigahara Garrison,
 7b41c0a7f3c7:3	10.20	16.40	密かに帝都防衛用人型超兵器の開発が進められていた。	a humanoid superweapon to defend the|capital was being developed in secret.
@@ -397,16 +397,16 @@ fc04832271b4:5	13.96	19.66	ウシビーストが爆発すれば、貴様ら諸�
 9879b6bf2522:4	10.72	15.44	地球の未来は君たちの双剣にかかっているのだ。	The future of the Earth|rests upon your shoulders!
 e7283fcf97fd:1	2.88	6.24	大変じゃ!宇宙悪魔帝国の奴ら、	This is terrible! Those Space|Demon Empire scoundrels
 e7283fcf97fd:2	6.24	9.72	火口にスーパーデストロイ爆弾を撃ち込みよった、	have shot a Super Destroy Bomb|into the crater!
-e7283fcf97fd:3	9.72	11.90	スターゲッP-X発進じゃ!	Star Geppies, launch!
-e7283fcf97fd:4	11.90	14.38	おう!スターゲッP-X!	Oh! Star Geppies!
+e7283fcf97fd:3	9.72	11.90	スターゲッP-X発進じゃ!	Star Geppys, launch!
+e7283fcf97fd:4	11.90	14.38	おう!スターゲッP-X!	Oh! Star Geppys!
 82efdb633803:1	0.00	3.34	わしの娘のスーザンジャー。	This is my daughter, Susan.
 82efdb633803:2	3.56	4.76	よろしくね。	Nice to meet you!
 82efdb633803:3	4.92	7.52	たまんねぇぜ。すごいな。	-Oh, mama!|-She's really something!
-82efdb633803:4	7.92	10.68	スターゲッピーズ、発進じゃ。	Star Geppies, launch!
-82efdb633803:5	11.32	13.72	おう、スターゲッピーズ。	Oh! Star Geppies!
+82efdb633803:4	7.92	10.68	スターゲッピーズ、発進じゃ。	Star Geppys, launch!
+82efdb633803:5	11.32	13.72	おう、スターゲッピーズ。	Oh! Star Geppys!
 521a2ee9402a:1	5.18	7.98	アラスカにスタービーストが現れた。	A Star Beast has|appeared in Alaska!
-521a2ee9402a:2	7.98	10.30	スターゲッP-X発信や!	Star Geppies, launch!
-521a2ee9402a:3	10.30	12.80	おう!スターゲッP-X!	Oh! Star Geppies!
+521a2ee9402a:2	7.98	10.30	スターゲッP-X発信や!	Star Geppys, launch!
+521a2ee9402a:3	10.30	12.80	おう!スターゲッP-X!	Oh! Star Geppys!
 521a2ee9402a:4	12.80	16.80	スターゲッピーズ発進	-
 4cc6c71ae725:1	0.00	4.90	宇宙悪魔帝国の日本氷河期作戦は阻止された。	The Space Demon Empire's Operation|Japan Ice Age has been stopped.
 4cc6c71ae725:2	4.94	6.96	ありがとう、64式ロボ。	Thank you, Type 64 Robot!
@@ -414,7 +414,7 @@ e7283fcf97fd:4	11.90	14.38	おう!スターゲッP-X!	Oh! Star Geppies!
 bb48ea4d9323:1	0.00	1.80	爆弾はどこだ?	Where's the bomb?
 bb48ea4d9323:2	1.80	4.12	もしかして、こいつが?	Could this thing be it?
 bb48ea4d9323:3	4.12	6.28	さっさと片付けちまうぜ。	Let's finish this fast!
-bb48ea4d9323:4	6.28	8.76	おう、スターゲピーズ!	Oh! Star Geppies!
+bb48ea4d9323:4	6.28	8.76	おう、スターゲピーズ!	Oh! Star Geppys!
 696b5afb6336:1	0.00	2.76	エイ、見ろよ、戦艦だぜ。	Hey, look at that! A battleship!
 696b5afb6336:2	2.76	5.02	パールハーバーから来たやつかな。	Think it came from Pearl Harbor?
 696b5afb6336:3	5.40	8.08	ケイトゥ、ジャーパン星だぜ。	I bet it's made in Japan!
@@ -426,7 +426,7 @@ e2f3b755796a:2	2.48	6.00	この借りは来週、必ず返してやるからな!
 4cb8a7622da5:1	0.00	4.16	空手の極意を極めれば、スタービーストなんか名じゃないぜ!	Once you master the secrets of karate,|a Star Beast is nothing!
 e0db505ff238:1	0.00	1.88	敵の本拠地は海底だ!	The enemy's base|is on the sea floor!
 e0db505ff238:2	1.94	3.24	レッツゴー!	Let's go!
-e0db505ff238:3	3.42	5.72	おう!スターゲットピーズ!	Oh! Star Geppies!
+e0db505ff238:3	3.42	5.72	おう!スターゲットピーズ!	Oh! Star Geppys!
 21853ef1dd91:1	0.00	2.62	友軍を語るとは不届きな奴だ。	Posing as our own troops?|Of all the dirty nerve!
 21853ef1dd91:2	2.96	4.20	立ち入れよ!	Charge in!
 21853ef1dd91:3	4.20	5.40	突入します!	Charging in, sir!
@@ -436,7 +436,7 @@ e0db505ff238:3	3.42	5.72	おう!スターゲットピーズ!	Oh! Star Geppies!
 311ba3a7f7b7:1	0.00	1.70	このまま外に運び出す!	We're carrying it|outside, just like this!
 311ba3a7f7b7:2	1.76	2.76	了解!	Roger!
 46e8fee466cf:1	0.00	2.72	7時の歩行、敵急速接近。	Seven o'clock! Enemy|closing in fast!
-b42a9ba7b2f2:1	1.10	4.78	スターゲッピーズ!	The Star Geppies!
+b42a9ba7b2f2:1	1.10	4.78	スターゲッピーズ!	The Star Geppys!
 b42a9ba7b2f2:2	6.28	12.38	彼らは地球を侵略者の魔の手から守る自由の戦士たちである。	They are the warriors of freedom, guarding|the Earth from the invaders' evil clutches!
 b42a9ba7b2f2:3	13.08	14.86	ケイン・カラテン。	Cain Karate!
 b42a9ba7b2f2:4	14.86	20.50	彼は極東某所で空手の特訓を受けたスーパーガイである。	The super guy who underwent special|karate training somewhere in the Far East!
@@ -445,9 +445,9 @@ b42a9ba7b2f2:6	22.76	26.52	ニューヨークで最も恐れられたガンマ�
 b42a9ba7b2f2:7	27.26	29.12	リッキー・ロドリーゲス	Ricky Rodriguez!
 b42a9ba7b2f2:8	29.26	31.86	地下プロレスのスーパーヒーローだ	The superhero of|underground wrestling!
 b42a9ba7b2f2:9	32.52	34.30	ドクター・クレイシー	Dr. Kureishi!
-b42a9ba7b2f2:10	34.40	37.08	スター・ゲッピーズの生みの親だ	The father of the Star Geppies!
+b42a9ba7b2f2:10	34.40	37.08	スター・ゲッピーズの生みの親だ	The father of the Star Geppys!
 b42a9ba7b2f2:11	37.72	42.24	宇宙悪魔帝国に完全と戦いを挑む4人の男たち	Four men who boldly challenge|the Space Demon Empire!
-b42a9ba7b2f2:12	42.24	45.54	スター・ゲッピーズ	The Star Geppies!
+b42a9ba7b2f2:12	42.24	45.54	スター・ゲッピーズ	The Star Geppys!
 ac218bb620ca:1	0.00	2.86	6・4式ロボ、不在をチャンスとばかりに、	Seizing upon the absence|of the Type 64 Robot,
 ac218bb620ca:2	2.86	7.08	宇宙悪魔帝国の大攻勢が開始されていた。	the Space Demon Empire had|begun a great offensive.
 ac218bb620ca:3	10.46	12.14	燃えろ、燃えろ!	Burn! Burn!
@@ -838,20 +838,20 @@ b66ff457f14c:1	1.92	4.72	ありがとう!ゲッP-XX!	Thank you, Geppy-XX!
 9006fb7fb6ae:4	16.80	22.66	我が宇宙悪魔帝国の建設用地にしてくれるわ。	and turn it into a construction site|for our Space Demon Empire!
 9dc15a881630:1	0.00	1.00	待て!	Hold it!
 9dc15a881630:2	1.68	2.60	誰だ?	Who goes there!?
-9dc15a881630:3	2.60	5.02	おう、スタッフゲッP-X!	Oh! Star Geppies!
+9dc15a881630:3	2.60	5.02	おう、スタッフゲッP-X!	Oh! Star Geppys!
 9dc15a881630:4	5.14	6.56	な、なに?	Wh-What!?
 9dc15a881630:5	6.58	9.56	アウトライトか、メテヲボーグ。	Surprised, Meteoborg!?
 9dc15a881630:6	10.06	14.54	これが、こんなこともあろうかと、ひそかに用意していた。	Here's what we secretly had ready,|just in case it ever came to this...
 9dc15a881630:7	15.08	17.34	ニューゲッP-XXだ!	The new Geppy-XX!
 9dc15a881630:8	17.34	19.72	おのれ、行くぞ!	Curse you! Here I come,
 9dc15a881630:9	19.72	21.70	ゲッP-XX!	Geppy-XX!
-9dc15a881630:10	21.84	24.30	おう、スタッフゲッP-X!	Oh! Star Geppies!
+9dc15a881630:10	21.84	24.30	おう、スタッフゲッP-X!	Oh! Star Geppys!
 edeec99285a3:1	0.00	3.18	作戦を説明する	-
 edeec99285a3:2	3.18	5.22	作戦を説明する。	I shall explain the operation.
 edeec99285a3:3	5.54	10.26	今回はグランドキャニオンに捕らえられた仲間の救出じゃ。	This time you are to rescue our comrades|held prisoner in the Grand Canyon.
 edeec99285a3:4	10.52	15.56	宇宙悪魔帝国は新型ビーストを投入してくるという情報もある。	We also have word that the Space Demon|Empire will send in a new type of Beast.
 edeec99285a3:5	15.56	17.46	十分注意してくれ。	Be well on your guard.
-edeec99285a3:6	17.46	19.90	おう!スターゲッP's!	Oh! Star Geppies!
+edeec99285a3:6	17.46	19.90	おう!スターゲッP's!	Oh! Star Geppys!
 8add2ee0c395:1	2.48	5.34	はぁ、やっぱりニュータイプはいいぜ	Ahh, nothing beats|this new model!
 8add2ee0c395:2	5.34	8.24	スピードもパワーもだんちがい	The speed, the power...|It's in another league!
 8add2ee0c395:3	8.68	10.74	そうだな、飛ばすか	You said it. Let's open her up!
@@ -873,11 +873,11 @@ a9d77d2b8032:3	5.28	7.20	行くぞ!弟よ!	Let's go, Brother!
 a9d77d2b8032:4	7.30	9.52	おう!任せとけ!	Right! Leave it to me,
 a9d77d2b8032:5	9.52	10.58	兄じゃ!	Brother!
 8498f6f0cb74:1	0.00	4.94	日本で所属不明の列車が街を破壊しながら走っておる。	In Japan, an unidentified train is|running wild and destroying the cities!
-8498f6f0cb74:2	4.94	7.24	スターゲッP-X、発信じゃ!	Star Geppies, launch!
-8498f6f0cb74:3	7.24	9.66	おう!スターゲッP-X!	Oh! Star Geppies!
+8498f6f0cb74:2	4.94	7.24	スターゲッP-X、発信じゃ!	Star Geppys, launch!
+8498f6f0cb74:3	7.24	9.66	おう!スターゲッP-X!	Oh! Star Geppys!
 9777aad94358:1	1.50	3.40	せっかく日本まで来たんだ。	We came all the way to Japan,
 9777aad94358:2	3.40	6.36	日本にいるスペースビーストもやっつけて帰ろうぜ。	so let's whip the Space Beasts here|too before we head home!
-9777aad94358:3	6.62	8.90	おう、スターゲッP-X!	Oh! Star Geppies!
+9777aad94358:3	6.62	8.90	おう、スターゲッP-X!	Oh! Star Geppys!
 d051df10bdcf:1	0.00	4.60	隊長、七四式、発進準備完了であります。	Captain, the Type 74|is ready for launch, sir!
 d051df10bdcf:2	4.60	9.18	よーし、見てろよ宇宙悪魔帝国。	All right! Just you watch,|Space Demon Empire!
 d051df10bdcf:3	9.18	11.40	新型の威力を見せてやる。	I'll show you what|this new model can do!
@@ -1196,8 +1196,8 @@ a1b70f48e884:3	11.78	14.38	地球破壊砲って、なんだ?	Earth Destruction 
 a1b70f48e884:4	14.52	17.68	地球を破壊する大砲のことだろう。	A cannon that destroys|the Earth, I guess.
 a1b70f48e884:5	17.68	20.58	やれやれ、敵さんも必死じゃな。	Man, looks like the enemy's|getting desperate.
 a1b70f48e884:6	20.58	22.00	とにかく時間がない。	There is no time to lose!
-a1b70f48e884:7	22.00	24.44	スターゲッP-Z、直ちに発進じゃ。	Star Geppies, launch at once!
-a1b70f48e884:8	24.44	26.98	おう、スターゲッP-Z。	Oh! Star Geppies!
+a1b70f48e884:7	22.00	24.44	スターゲッP-Z、直ちに発進じゃ。	Star Geppys, launch at once!
+a1b70f48e884:8	24.44	26.98	おう、スターゲッP-Z。	Oh! Star Geppys!
 9ab0bb13264f:1	0.00	2.00	ああ、アハハハハ!!	Ahahahaha!
 9ab0bb13264f:2	2.66	6.32	私は今までの宇宙ビーストとはわけが違う。	I am nothing like the Space Beasts|you have fought till now!
 9ab0bb13264f:3	6.62	11.40	私はビーストの大幹部、メテオボーグなのだ。	I am a senior officer of the Beasts,|a Meteoborg!
@@ -1332,15 +1332,15 @@ bc0ad5f0dbb7:1	0.00	1.26	アトランチャー!	Atlanger!
 67d50395c993:24	82.82	84.78	断る理由もないな	No reason to refuse.
 67d50395c993:25	85.30	88.06	よーし帰還するぞ	All right! We're going home!
 cc4c17c21cf5:1	0.00	4.25	こちらスターゲッピーズ	-
-cc4c17c21cf5:2	7.00	8.80	こちら、スターゲッP-X。	Star Geppies here.
+cc4c17c21cf5:2	7.00	8.80	こちら、スターゲッP-X。	Star Geppys here.
 cc4c17c21cf5:3	8.80	10.06	任務完了。	Mission accomplished.
 cc4c17c21cf5:4	10.30	12.02	これより帰還します。	Returning to base now.
-cc4c17c21cf5:5	12.12	15.10	よくやってくれた、スターゲッP-X。	Splendid work, Star Geppies.
+cc4c17c21cf5:5	12.12	15.10	よくやってくれた、スターゲッP-X。	Splendid work, Star Geppys.
 cc4c17c21cf5:6	15.54	21.22	着陸はヒューストンにしてくれ、そこで大統領閣下がお待ちじゃ。	Make your landing in Houston. The|President himself awaits you there.
 cc4c17c21cf5:7	21.22	25.10	そいつは身に余る光栄だな。	Now that's quite an honor!
 cc4c17c21cf5:8	25.16	26.80	さあ、行くぞ。	Come on, let's move!
 cc4c17c21cf5:9	27.62	29.70	よし、みんな行くぜ。	All right, everybody, let's go!
-cc4c17c21cf5:10	30.26	32.86	おー!サナゲティーズ!	Oh! Star Geppies!
+cc4c17c21cf5:10	30.26	32.86	おー!サナゲティーズ!	Oh! Star Geppys!
 c826ff1a5081:1	0.00	3.50	えぇっへっへっへっへっへっへっ	-
 c826ff1a5081:2	3.56	8.44	よくここまで来たものだアトランジャー	You have done well|to come this far, Atlanger.
 c826ff1a5081:3	8.63	9.88	貴様がデイビンか	So you are Devin.
@@ -1350,16 +1350,16 @@ c826ff1a5081:6	16.28	18.70	貴様を倒す	I shall strike you down!
 c826ff1a5081:7	18.70	23.40	ねっへっへっへっへっへっへ	-
 d00919af9203:1	0.00	4.25	よくここまで来たものだ	-
 d00919af9203:2	4.96	7.64	よくここまで来たものだ	You have done well|to come this far,
-d00919af9203:3	7.64	10.82	スターゲッピーズの諸君	gentlemen of the Star Geppies.
+d00919af9203:3	7.64	10.82	スターゲッピーズの諸君	gentlemen of the Star Geppys.
 d00919af9203:4	11.08	14.64	だがそれもこれで終わりだ	But it all ends here.
 d00919af9203:5	14.96	18.08	我が威力を見るがいい	Behold my might!
-d00919af9203:6	18.50	21.12	おうスターゲッピーズ	Oh! Star Geppies!
+d00919af9203:6	18.50	21.12	おうスターゲッピーズ	Oh! Star Geppys!
 e5c74e8ffedf:1	0.00	2.98	ヘイ!このままじゃキリがない!	Hey! At this rate|there'll be no end to 'em!
 e5c74e8ffedf:2	2.98	5.32	オールボーイ突入するぜ!	All right, boys,|we're going in!
 e5c74e8ffedf:3	5.82	7.42	どうかんじゃな。	I'm with you.
 e5c74e8ffedf:4	7.58	8.82	行くぜ!	Here we go!
 e5c74e8ffedf:5	8.82	10.00	いくぜ!	-
-e5c74e8ffedf:6	10.50	12.98	オー!サーケティーズ!	Oh! Star Geppies!
+e5c74e8ffedf:6	10.50	12.98	オー!サーケティーズ!	Oh! Star Geppys!
 c7bdb2845819:1	8.78	9.78	by H.	-
 9f6772c22426:1	0.00	5.32	ムハハハハ!よくぞここまで来たな、防衛隊の諸君。	Mwahahaha! You have done well to come|this far, men of the Defense Force.
 9f6772c22426:2	5.34	8.32	しかし貴様らはここで死ぬのだ!	But here you shall die!

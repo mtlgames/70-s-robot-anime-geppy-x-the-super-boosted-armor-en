@@ -7,7 +7,8 @@ Verified on the dumps by disassembly and emulator runs. `$gp` = 0x80078610.
 |---|---|
 | 0x80078788 (`0x178($gp)`) | stage module id: 0x00-0x0F normal `GAME11..82`, 0x10 EX (`EX1/`), 0x20 R-64 (`EX2/`), 0x30 USA (`EX3/GAME..M`, disc 3) |
 | 0x80078789 | one-shot module override (title 0x40, movies 0x41..); table of (file name, entry) pairs at 0x8005AB24 |
-| 0x8007883C | mode: 0 normal, 2/3/4 EX (pilot 1-3), 5 R-64, 7 USA (title code 0x801CECE0, 0x801CBFD0) |
+| 0x8007883C | mode: 0 normal, 1 The Star Geppys (the normal stage modules, English cards, story scenes `KM2xx`), 2/3/4 EX (pilot 1-3), 5 R-64, 7 the movie version, a boss rush (its scenes and modules are called `usa` here) (title code 0x801CECE0, 0x801CBFD0) |
+| 0x800786FA | the pilot who died at the end of chapter 4 (GAME42 0x801EC008/0x801EC050): 0-2 pick one of three story routes in chapters 5-8 (`KM51x`, `KM60x`, `KM70x`, `KM08x`); NEW GAME writes 0xFF, and then those chapters have no story scenes |
 | 0x80078814 / 0x80197802 | group (1 EX, 2 R-64) / EX pilot 0-2 |
 | 0x80078708 | 1 while the stage is paused |
 | 0x8007873E | stage main loop: 1 playing, 0 ends the stage (writing 0 clears it: the next stage, ending or save prompt follows) |
@@ -33,7 +34,8 @@ The only font text is the memory card messages, drawn by 0x80025DCC(id 0-25). `-
       --var "SCENE='card_confirm'" --var STRING=19 --frames 25000
 
 ## Warps (`tools/debug/warp.lua`)
-Scenes: `stage_N_M`, `ex_N_M`, `r64_N_M`, `usa_N_M`, `ex_pilot2_1_1`, `ex_pilot3_1_1`, `ending_stage|ex|r64|usa`,
+Scenes: `stage_N_M`, `lost0_N_M` `lost1_` `lost2_` (the same with a pilot dead: use these from chapter 5 on),
+`star_N_M` (The Star Geppys), `now_loading` (the random loading picture, fixed), `ex_N_M`, `r64_N_M`, `usa_N_M`, `ex_pilot2_1_1`, `ex_pilot3_1_1`, `ending_stage|ex|r64|usa`,
 `save_prompt`, `card_screen`, `card_confirm`, `game_over`, the title menus, option, controller, data load, library.
 Graphics not yet on the list (phase 8): boss name cards come late in a stage (warp a stage, then run long), and the
 tutorial and movie library need their unlock found.

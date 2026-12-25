@@ -9,6 +9,8 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Text:     `python -X utf8 tools/phase6.py` (all text and pictures translated, fitting and story-reviewed; how to change one: `docs/status.md`)
 - Verify:   `python -X utf8 tools/phase7.py` (the above, tests, build, `tools/romcheck.py`: no write outside what may change)
 - Debug:    `python -X utf8 tools/debug/regen.py` (every scene, state + proof shot; scenes and flags: `docs/re/flow.md`)
+- Tour:     `python -X utf8 tools/tour.py stages|movies|voices|library|screens|cards` (the build played and shot, 4 emulators; ~40 min in all), then `tools/pictures.py`
+- Seen:     `python -X utf8 tools/phase8.py` (smoke, tour younger than the build, every subtitle and picture seen, review verdicts; `--sheets` after a tour)
 - Smoke:    `python -X utf8 tools/smoke.py` (all 4 built discs in parallel; `--original` boots the dumps, `--disc N` picks one)
 - One run:  `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" "<disc>.cue" --out work/qa/<name> --frames 5400 --shot-every 300 --sheet`
 - Release:  `python -X utf8 tools/release.py --version X.Y` (planned, phase 9; never publish without the user)

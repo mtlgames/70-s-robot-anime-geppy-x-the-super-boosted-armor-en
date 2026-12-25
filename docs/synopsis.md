@@ -33,7 +33,7 @@ jokes about ratings, budget and plots running dry. Nobody in it knows it is funn
 | Kantaro and Taro-kun | gentle yeti remodeled into a Beast, and the boy who is his friend | **LATE:** Taro-kun dies; the narrator suggests he was a mountain sprite. Gag: Riki shouts his name as if he knew him, but nobody on the Team knows who he was |
 | Type 64 crew | the Captain and his men, Earth Defense Force; wartime army manner | 隊長; であります |
 | Ichijiku Yamamoto | man; Admiral of the Earth Defense Force, wants to hand the Type 74 over. Name plays on Isoroku Yamamoto | 諸君ら |
-| Star Geppies | the American remake team: Cain Karate, Gene Bruce, Ricky Rodriguez, Dr. Kureishi and his daughter Susan | dubbed-TV hipness; every reply is "Oh! Star Geppies!" |
+| Star Geppys | the American remake team: Cain Karate, Gene Bruce, Ricky Rodriguez, Dr. Kureishi and his daughter Susan | dubbed-TV hipness; every reply is "Oh! Star Geppys!" |
 | Narrator | the TV announcer | solemn, then begs for ratings |
 
 # The three routes
@@ -55,12 +55,12 @@ In movie names `F` = the new woman flies, `M` = the man does; the last digit is 
   The spirits of Kei, Jin and Riki tell her a life is the greatest weapon. She rams Devin, smiling. The End.
 
 # Extra modes and other parts
-- **Star Geppies** (EX): the show remade for America, eight stages with its own titles and enemies.
+- **Star Geppys** (EX): the show remade for America, eight stages with its own titles and enemies.
 - **Atlanger, Wild John, Queen Fairy** (EX): the same war fought alone by a helper robot, since Geppy-X "was not finished".
 - **R-64 / R-74**: the war seen by the Defense Force crew, eight OPERATIONs. The Type 64 is lost at Mount Fuji; the crew then
   steals the Type 74 out of a peace deal, attacks headquarters and is saved by a space shuttle.
 - **Movie version** (EIGABANS): the show cut to CinemaScope with the full theme song; all six pilots appear together.
-- **American mode** (disc 3): already English, never touched. **Commercials:** salad dressing, shampoo, toys, a magazine, a film.
+- The Star Geppys' title, episode and boss cards were already English, never touched. **Commercials:** salad dressing, shampoo, toys, a magazine, a film.
 
 # Chapters
 
@@ -109,7 +109,7 @@ Keiichi, Jin and Romi. Romi wakes alone among the dead, Devin gloats, and her fr
 From here her lines are quiet; the idol chirp is gone.
 scripts: movies:FINALE3S*
 
-## Star Geppies
+## Star Geppys
 The American version: a karate man, a New York gunman and an underground wrestling hero, sent out by an un-Japanese Dr. Kureishi.
 Their jokes about "made in Japan" and geisha are the parody. They report to Houston, where the President is waiting.
 scripts: voices:EXTRA1_A.XA/[12] voices:EXTRA1_C.XA/[0124567] voices:EXTRA1_D.XA/[023] voices:EXTRA2_A.XA/[12356] voices:EXTRA2_B.XA/* voices:EXTRA3_A.XA/3 voices:EXTRA3_B.XA/3 voices:EXTRA4_A.XA/[134]

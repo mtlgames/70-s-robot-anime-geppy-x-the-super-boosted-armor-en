@@ -6,6 +6,8 @@
 A picture counts as seen when its lettering (one of the two largest text boxes of its entry in script/gfx) is found in a shot by masked
 correlation, at a quarter of the size first and then at full size, with a score of SEEN or more. Fades, moving
 backgrounds and scrolling leave the score high; another picture's does not reach it.
+Lettering that shines through bright art stays under it: docs/pictures-shown.tsv names the frame, found by eye, and that
+frame goes on the sheet for the reviewer like the others.
 Output: work/qa/pictures.tsv (id, score, shot, x, y), sheets work/qa/tour/pictures/<group>_NN.png with the best shot of
 each picture. Library cards and pages are left out: tour.py library shows them by number. Exit 1 while a picture has
 no shot and no reason in docs/pictures-unseen.tsv."""
@@ -20,12 +22,14 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
+import gfx  # noqa: E402
 import tour  # noqa: E402
 
 QA = ROOT / "work/qa"
-UNSEEN = ROOT / "docs/pictures-unseen.tsv"
+UNSEEN = ROOT / "docs/pictures-unseen.tsv"      # id, why no player can see it
+SHOWN = ROOT / "docs/pictures-shown.tsv"        # id, run/frame.png, why the search can't find it there
 LIBRARY = {"libcards1", "libcards2", "libpages1", "libpages2", "movietitles"}
-SEEN, COARSE, FULL = 0.80, 4, (256, 512)
+SEEN, COARSE, FULL = 0.80, 4, (240, 320)    # no padding: only places where the whole template fits are read
 KEEP = 6                # coarse candidates looked at in full
 
 
@@ -40,6 +44,12 @@ def entries(only):
             if e["en"] != "-" and not library and (not only or path.stem in only or e["id"] in only):
                 out.append((path.stem, e))
     return out
+
+
+def table_of(path):
+    """Rows of one of the two lists in docs/; a row without its reason does not count."""
+    rows = [r.split("\t") for r in path.read_text(encoding="utf-8").splitlines()] if path.is_file() else []
+    return [r for r in rows if len(r) == (2 if path == UNSEEN else 3) and r[-1].strip()]
 
 
 def grey(image):
@@ -58,11 +68,14 @@ def templates_of(entry, original):
 def template(im, box):
     """(lettering, mask) of one box, cut to what fits on a screen."""
     x, y, w, h = box
-    im = im.crop((x, y, min(im.width, x + min(w, 300)), min(im.height, y + min(h, 110))))
+    im = im.crop((x, y, min(im.width, x + w), min(im.height, y + h)))
+    ink = Image.composite(im, Image.new("RGBA", im.size), im.getchannel("A")).convert("RGB").getbbox() or (0, 0, *im.size)
+    im = im.crop((ink[0], ink[1], min(ink[2], ink[0] + 300), min(ink[3], ink[1] + 110)))     # an empty edge may be off screen
     alpha = np.asarray(im.getchannel("A"), dtype=np.float32) / 255
     light = grey(Image.alpha_composite(Image.new("RGBA", im.size, (0, 0, 0, 255)), im))
+    alpha *= np.asarray(im.convert("RGB")).any(2)       # colour 0 (pure black) is not drawn on the PlayStation
     if (alpha < 0.5).mean() > 0.02:         # see-through: judge only the letters and the pixels round them
-        near = np.asarray(im.getchannel("A").point(lambda v: 255 if v else 0), dtype=np.float32) / 255
+        near = (alpha > 0).astype(np.float32)
         pad = np.pad(near, 1)
         mask = np.max([pad[1 + dy:pad.shape[0] - 1 + dy, 1 + dx:pad.shape[1] - 1 + dx]
                        for dy in (-1, 0, 1) for dx in (-1, 0, 1)], axis=0)
@@ -91,33 +104,59 @@ def score_maps(spectra, energies, light, mask, size, shape):
     return np.where(spread > 2.0 * np.sqrt(total), cross / (norm * np.maximum(spread, 1e-3)), 0)
 
 
-_shots = {}
-
-
 def load(paths):
-    """Coarse spectra of the shots, once a process."""
+    """Spectra of the shots at 1/COARSE of their size, and which shots they are."""
     small = []
     for p in paths:
         im = Image.open(p)
         small.append(shrink(grey(im if im.size == (320, 240) else im.resize((320, 240))), COARSE))
-    a = np.stack(small)
-    return np.fft.rfft2(a, (128, 128)).astype(np.complex64), np.fft.rfft2(a * a, (128, 128)).astype(np.complex64)
+    keep = [i for i, s in enumerate(small) if not i or np.abs(s - small[i - 1]).max() > 6]     # not the same still again
+    a = np.stack([small[i] for i in keep])
+    return np.fft.rfft2(a).astype(np.complex64), np.fft.rfft2(a * a).astype(np.complex64), [paths[i] for i in keep]
 
 
 def search(job):
     """Best coarse hits of every template in one block of shots: [(picture index, score, path)]."""
     paths, templates = job
-    spectra, energies = load(paths)
+    spectra, energies, paths = load(paths)
+    size = (240 // COARSE, 320 // COARSE)
     out = []
     for n, (light, mask) in enumerate(templates):
         sl, sm = shrink(light * mask, COARSE), shrink(mask, COARSE)
         sl = np.where(sm > 0.01, sl / np.maximum(sm, 0.01), 0)
         if min(sl.shape) < 2:
             sl, sm = np.pad(sl, ((0, 2), (0, 2))), np.pad(sm, ((0, 2), (0, 2)))
-        best = score_maps(spectra, energies, sl, sm, (128, 128), (60, 80)).max((1, 2))
+        best = score_maps(spectra, energies, sl, sm, size, size).max((1, 2))
         for i in np.argsort(-best)[:3]:
             out.append((n, float(best[i]), paths[i]))
     return out
+
+
+def places(ids):
+    """{picture id: beginnings of the names of the runs that load it}, by the disc and mode folder of its archives."""
+    members = gfx.members()
+    keys, out = gfx.ids(members), {}
+    for pid in ids:
+        out[pid] = tuple({f"stages_d{disc}_" + {"EX1": "ex", "EX2": "r64", "EX3": "usa"}.get(str(rel).split("/")[0], "")
+                          for disc, rel in members[keys[pid]][1]})
+    return out
+
+
+def exhaust(job):
+    """{picture index: best full-size hit} of a few templates in every shot of a block."""
+    paths, templates = job
+    best, before = {}, None
+    for p in paths:
+        im = Image.open(p)
+        a = grey(im if im.size == (320, 240) else im.resize((320, 240)))
+        if before is not None and np.abs(a - before).max() < 16:
+            continue
+        before, spectra, energies = a, np.fft.rfft2(a), np.fft.rfft2(a * a)
+        for n, (light, mask) in templates:
+            m = score_maps(spectra, energies, light, mask, FULL, FULL)
+            y, x = np.unravel_index(np.argmax(m), m.shape)
+            best[n] = max(best.get(n, (0.0, "", 0, 0)), (float(m[y, x]), p, int(x), int(y)))
+    return best
 
 
 def refine(job):
@@ -150,7 +189,10 @@ def main():
     paths = shots(a.original)
     table = QA / ("pictures_jp.tsv" if a.original else "pictures.tsv")
     rows = {} if not table.is_file() else {r.split("\t")[0]: r for r in table.read_text(encoding="utf-8").splitlines()}
-    pieces = [(n, t) for n, (_, e) in enumerate(wanted) for t in templates_of(e, a.original)]
+    reasons = {r[0] for r in table_of(UNSEEN)}
+    shown = {r[0]: QA / "cover" / r[1] for r in table_of(SHOWN) if (QA / "cover" / r[1]).is_file()} if not a.original else {}
+    pieces = [(n, t) for n, (_, e) in enumerate(wanted) if e["id"] not in shown and e["id"] not in reasons
+              for t in templates_of(e, a.original)]
     results = [(0.0, "", 0, 0)] * len(wanted)
 
     def settle(some, scored):
@@ -169,10 +211,23 @@ def main():
                 found[n].append((score, path))
         settle(left, pool.map(refine, [(t, [p for _, p in sorted(f, reverse=True)[:KEEP]])
                                        for (_, t), f in zip(left, found)], chunksize=4))
+        # thin captions are lost at that size: every shot of the chapters that load the picture, at full size
+        left = [(n, t) for n, t in pieces if results[n][0] < SEEN]
+        homes = places([wanted[n][1]["id"] for n, _ in left]) if left else {}
+        runs = {}
+        for p in paths:
+            runs.setdefault(Path(p).parent.name, []).append(p)
+        jobs = []
+        for run, shots_ in runs.items():
+            here = [(n, t) for n, t in left if run.startswith(homes[wanted[n][1]["id"]])]
+            jobs += [(part, here) for part in tour.chunks(shots_, 60)] if here else []
+        for hits in pool.map(exhaust, jobs):
+            for n, hit in hits.items():
+                results[n] = max(results[n], hit)
     groups, missing = {}, []
-    reasons = {r.split("\t")[0] for r in UNSEEN.read_text(encoding="utf-8").splitlines()
-               if "\t" in r and r.split("\t")[1].strip()} if UNSEEN.is_file() else set()
     for (group, e), (score, path, x, y) in zip(wanted, results):
+        if e["id"] in shown:
+            score, path = 1, str(shown[e["id"]])
         rows[e["id"]] = f"{e['id']}\t{score:.2f}\t{Path(path).relative_to(QA).as_posix() if path else '-'}\t{x}\t{y}"
         if score >= SEEN:
             groups.setdefault(group, []).append(path)

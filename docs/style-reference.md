@@ -30,7 +30,7 @@ The joke is that everyone means it. Write each line as if the show were real; ne
 | R-64 crew | であります, 了解, 報告します | "Sir!", "Reporting, sir!", times and numbers read out as in a report |
 | Admiral Yamamoto | 諸君ら, 命令だ | Cold official English: "That is an order." |
 | Villagers | だ, だべ, ねえだ, じさま | Rustic and slow: "ain't never", "Gramps", "I'll go telephone 'em." Keep "reckon" for them alone. だども is "but" (transcribed だとも): "But Gramps, that's..." |
-| Star Geppies | dubbed-film hipness, ゲイシャガール, おう! | 1970s American TV hero talk: "Let's go!", "punks", "made in Japan". The team reply is always "Oh! Star Geppies!" |
+| Star Geppys | dubbed-film hipness, ゲイシャガール, おう! | 1970s American TV hero talk: "Let's go!", "punks", "made in Japan". The team reply is always "Oh! Star Geppys!" |
 | Commercials | 大変身, 新発売だよ, 発売中 | Period ad copy: "Now on sale!", "And it's a salad with style!" Children whine: "I don't wanna!" |
 | Newsreader | 申し上げます, 当選されました | Flawless news English, however silly the news |
 | Extra-mode previews | the actors talking nonsense | Casual, quick, straight-faced; then the episode title in the loud announcer voice |
@@ -119,7 +119,7 @@ Where = movie, or voice file/channel (cue numbers change when the transcripts ar
    -> `The Admiral said to hand them the Type 74 in|space. He never said it'd be unmanned.`
 25. Villager, DISK1_C/0: この寒さじゃ、今年の冬は越せねえだよ。
    -> `Cold like this, we ain't never|gonna make it through the winter.`
-26. Star Geppies, EXTRA1_C/7: ふっふん、ブロンクスのチンピラの方が手強かったぜ!
+26. Star Geppys, EXTRA1_C/7: ふっふん、ブロンクスのチンピラの方が手強かったぜ!
    -> `Heh! The punks back in the Bronx|put up a better fight!`
 27. Commercial, DRES_CMS (two cues): オシャレなサラダに大変身! / バニラ味も新発売だよ!
    -> `And it's a salad|with style!` / `Now in vanilla|flavor, too!`

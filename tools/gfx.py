@@ -41,6 +41,7 @@ import functools
 import hashlib
 import json
 import re
+import os
 import struct
 import sys
 from collections import Counter
@@ -57,6 +58,7 @@ import tim  # noqa: E402
 from skill import SKILL  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
+JOBS = int(os.environ.get("JOBS", 8))      # worker processes here and in build.py: JOBS=2 when memory is short
 SEEN = ROOT / "docs/gfx-seen.tsv"
 EX = ROOT / "work/ex"
 SPECS = ROOT / "script/gfx"
@@ -583,11 +585,15 @@ def grid(pic, line, x, y, s):
 
 
 def stage(pic, entry):
-    """Place name or `kind|BOSS NAME` over the action, as on the game's own American cards."""
+    """Place name or `kind|BOSS NAME` over the action, as on the game's own American cards.
+    `halves`: the game shows the upper and the lower half one after the other, each with its own line."""
     parts = entry["en"].split("|")
     h, w = pic.px.shape
     pic.px[:] = Counter(pic.px[0].tolist()).most_common(1)[0][0]
-    if len(parts) == 1:
+    if entry.get("halves"):
+        for i, text in enumerate(parts):
+            paint(pic, text, {"box": [4, 4 + i * (h // 2), w - 8, h // 2 - 7], "style": "name", "size": 24})
+    elif len(parts) == 1:
         paint(pic, parts[0], {"box": [4, 2, w - 8, h - 5], "style": "place" if h < 40 else "name"})
     else:
         paint(pic, parts[0], {"box": [4, 1, w - 8, 14], "style": "small"})
@@ -703,7 +709,7 @@ def make(wanted=None, found=None):
         jobs.append((entry, names[pid][0], found[names[pid]][0], dark and (dark[0], found[dark][0]), tails, twins,
                      others))
     new, images = {}, {}
-    with ProcessPoolExecutor(8) as pool:
+    with ProcessPoolExecutor(JOBS) as pool:
         for pid, out, error in pool.map(make_one, jobs, chunksize=4):
             if error:
                 errors.append(f"{pid}: {error}")
@@ -747,7 +753,7 @@ def strays(images, found):
             before = Picture(names[pid][0], found[names[pid]][0])
             after = np.asarray(images[pid].convert("RGB")).astype(np.int32)
             jobs.append((entry, before.rgb[before.px], after))
-    with ProcessPoolExecutor(8) as pool:
+    with ProcessPoolExecutor(JOBS) as pool:
         return {pid: (digest, notes) for pid, digest, notes in pool.map(stray, jobs, chunksize=4) if notes}
 
 

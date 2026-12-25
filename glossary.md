@@ -13,7 +13,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 - Sound effects: English onomatopoeia (ドカ -> WHAM).
 - Attack names shouted in Japanese-English stay as the English words they imitate.
 - Abbreviations: full names and terms everywhere; prefer engine changes over shortening.
-- American mode (disc 3, GAME..M, "THE ... BEAST" cards) is a parody of a US dub and already English: never changed.
+- The Star Geppys mode ("THE ... BEAST" cards) is a parody of a US remake; its cards were already English: never changed.
   Its names bind ours, except where the dub renames for a joke (カンタロー, there DiCAPLION; にせゲッP, there THE DEVIL
   GEPPY) or misspells a character (JERG).
 
@@ -45,8 +45,8 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 北花田 | Kitahanada | - | 二等兵 -> Private; CV Gaten | |
 | 太郎くん / 太郎 | Taro-kun / Taro | - | Kantaro's friend | |
 | デービン様 | Lord Devin | - | | Devin-sama |
-| スターゲッピーズ | Star Geppies | - | "Oh! Star Geppies!" | |
-| ケイン・カラテ | Cain Karate | - | Star Geppies; ジーン・ブルース -> Gene Bruce, リッキー・ロドリゲス -> Ricky Rodriguez, スーザン -> Susan | |
+| スターゲッピーズ | Star Geppys | - | "Oh! Star Geppys!"; spelled so on the mode's own title screen | Star Geppies |
+| ケイン・カラテ | Cain Karate | - | Star Geppys; ジーン・ブルース -> Gene Bruce, リッキー・ロドリゲス -> Ricky Rodriguez, スーザン -> Susan | |
 | ジャーグ / ジャーグ将軍 | Jarg / General Jarg | - | CV Shuichi Ikeda | Jerg, Jagu, Jaag |
 | ヒッサー / ヒッサー将軍 | Hisser / General Hisser | - | CV Konami Yoshida | Hissa, Hissar |
 | デービン / 魔王デービン | Devin / Demon King Devin | - | CV Goro Naya | Debin, Dabin, Davin |
@@ -108,7 +108,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | サンダースマッシュ | Thunder Smash | - | Finale 2; 超六甲山おとし -> Super Rokko Otoshi | |
 | シャイニングハート | Shining Heart | - | the last attack, Finale 1 | |
 | シャインクラッシュ | Shine Crash | - | theme song; X Beam, X Drill, X Fire like X Missile | |
-| スタービースト | Star Beast | - | Star Geppies; スーパーデストロイ爆弾 -> Super Destroy Bomb, 地球破壊砲 -> Earth Destruction Cannon | |
+| スタービースト | Star Beast | - | Star Geppys; スーパーデストロイ爆弾 -> Super Destroy Bomb, 地球破壊砲 -> Earth Destruction Cannon | |
 | R64作戦 | Operation R-64 | - | | |
 | 宇宙ロケットセンター | Space Rocket Center | - | 議会 -> the Diet | |
 | くるぶし玉太郎 | Tamataro Kurubushi | - | election winner; くるぶし村 -> Kurubushi Village, Aroma County; くるぶし合金 -> Kurubushi Alloy | |

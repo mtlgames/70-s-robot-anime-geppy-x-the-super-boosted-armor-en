@@ -48,7 +48,8 @@ Standing non-bugs, `ok`:
 - a subtitle sentence that goes on in the next subtitle, ending in a comma or with no full stop;
 - two speakers in one subtitle, each line starting with a dash;
 - names with -san, -kun, -chan;
-- the American mode's own loud or odd English (cards, `usa` screens) and the black backgrounds of its stages;
+- the Star Geppys mode's own loud or odd English (`star` sheets: title, episode cards, "THE ... BEAST" boss cards,
+  "BREAK THE OPPERATION DEEP-OCEAN!!!") and the black backgrounds of the boss rush (`usa` sheets);
 - the game's own English as it was: PRESS STARTBUTTON, NOW LOADING, DATA SAVE, GATTAI ROBOT ATLANGER, and the staff
   roll's lettering with its company names and logos, which stay as they are (aroma, Aoshima, Studio Kyuma's 九魔);
 - the robot, enemies or shots in front of or behind a subtitle, and score, armour and life numbers of any value;

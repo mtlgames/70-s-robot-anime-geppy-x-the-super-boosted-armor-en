@@ -38,7 +38,7 @@ character there. Characters outside the table (kanji) come from the BIOS font (0
 - Rows of the save list (0x800251A8) are copied to 32-byte buffers; the game writes two-byte digits into them at fixed
   offsets, which `ROWS` in `tools/engine.py` moves to the `{tags}` of the English.
 - Card titles (0x8002328C) are 30 full-width characters, handled the same way (`TITLES`).
-- Mode numbers: 0 Geppy-X and XX, 1 Star Geppies, 2 Atlanger, 3 W. John, 4 Q. Fairy, 5 R-64, 7 movie (6 unused).
+- Mode numbers: 0 Geppy-X and XX, 1 Star Geppys, 2 Atlanger, 3 W. John, 4 Q. Fairy, 5 R-64, 7 movie (6 unused).
   Episode shown = (n + 1) / 2 + 1; n = 15 means cleared; modes 2-4 add 0x10 and mode 5 adds 0x20.
 
 ## Seeing it

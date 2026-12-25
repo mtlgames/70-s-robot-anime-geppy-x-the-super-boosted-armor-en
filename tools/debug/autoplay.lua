@@ -29,7 +29,7 @@ local function value(a) return a > 0 and u16(a) or u16(-a) + u16(2 - a) end
 -- the bar shows v: exactly, or, for a boss with a bar per phase (stage 6-2: 32000 as four of 8000), less whole bars
 local function shows(v, health, full) return v == health or (v > health and v <= 4 * full and (v - health) % full == 0) end
 
-local gauge, module, first, last, found, step, calm = nil, nil, nil, 0, {}, 0, 0
+local gauge, module, first, last, found, step, calm, last_bit = nil, nil, nil, 0, {}, 0, 0, 0
 local function drain(n)
   local id = m()[ID]
   if id ~= module then
@@ -69,7 +69,18 @@ local function drain(n)
   if found.sure and n >= step and calm >= 2 then
     step = n + 60
     local least = math.max(60, math.floor(full / 60))
-    if health <= least and n % 240 < 60 then L.press("triangle", 6) end      -- the super attack: shots may never hit it
+    last_bit = health <= least and last_bit + 1 or 0
+    if last_bit > 0 and last_bit % 4 == 0 then L.press("triangle", 6) end    -- the super attack: shots may never hit it
+    -- a minute and a half on and still there: out of this robot's reach (stage 2-2's submarine). At 0 it dies as usual;
+    -- not sooner: a boss of the movie version, set to 0 while an attack takes it off screen, never comes back
+    if last_bit > 90 and #found <= 4 then
+      for _, a in ipairs(found) do
+        for part = math.abs(a), a < 0 and 2 - a or a, 2 do
+          if u16(part) <= least then put16(part, 0) end
+        end
+      end
+      L.log("FINISHED OFF f=" .. n); last_bit = 0
+    end
     if health > least and #found <= 4 then
       for _, a in ipairs(found) do
         if not shows(value(a), health, full) then found = {} break end
@@ -133,7 +144,7 @@ L.on_frame(function(n)
   m()[LIVES] = 3
   local hp = u16(ARMOUR)
   if hp > 0 and hp < 300 then put16(ARMOUR, 300) end
-  if id >= 0x10 and t < 900 then                 -- an EX mode's title menu already counts as the main loop: up or down
+  if (id >= 0x10 or m()[0x7883C] == 1) and t < 900 then     -- an extra mode's title menu already counts as the main loop: up or down
     if t % 150 == 0 then L.press("circle", 6) end   -- would leave the cursor on EXIT
     return
   end

@@ -107,7 +107,7 @@ def stage_movies(discs, marker):
         for path in paths:
             tree = path.relative_to(EX_DIR)
             out[int(tree.parts[0][1:])]["/".join(tree.parts[1:])] = target
-    with ProcessPoolExecutor(min(8, max(1, len(jobs)))) as pool:
+    with ProcessPoolExecutor(min(gfx.JOBS, max(1, len(jobs)))) as pool:
         for notes in pool.map(movie_job, jobs):
             for note in notes:
                 print("note:", note)

@@ -42,15 +42,21 @@ local SCENES = {
 }
 -- stage_<n>_<m> (normal), ex_ (EX), r64_ (R-64), usa_ (USA): ids 0x00.., 0x10.., 0x20.., 0x30..
 -- What the title's mode select writes for each (title code 0x801CECE0 and 0x801CBFD0): mode 0x8007883C,
--- group 0x80078814, pilot 0x80197802
+-- group 0x80078814, pilot 0x80197802. star_ is The Star Geppys: the normal stages with story scenes of its own.
+-- lost<p>_ (chapters 5-8): 0x800786FA, set as chapter 4 ends, is the pilot who died (0-2) and picks that route's story
+-- scenes; NEW GAME leaves 0xFF there, so a bare stage_5_1 and later has no story scenes at all
 local MODES = {
+  star = { base = 0x00, mode = 1, group = 0, pilot = 0 },
+  lost0 = { base = 0x00, mode = 0, group = 0, pilot = 0, lost = 0 },
+  lost1 = { base = 0x00, mode = 0, group = 0, pilot = 0, lost = 1 },
+  lost2 = { base = 0x00, mode = 0, group = 0, pilot = 0, lost = 2 },
   stage = { base = 0x00, mode = 0, group = 0, pilot = 0 },
   ex = { base = 0x10, mode = 2, group = 1, pilot = 0 },
   r64 = { base = 0x20, mode = 5, group = 2, pilot = 0 },
   usa = { base = 0x30, mode = 7, group = 0, pilot = 0 },
 }
 local function stage_scene(m, s)
-  return { id = m.base + s, mode = m.mode, group = m.group, pilot = m.pilot,
+  return { id = m.base + s, mode = m.mode, group = m.group, pilot = m.pilot, lost = m.lost,
     press = route(MENU, { 2606, "circle" }, { 3212, "circle" }) }
 end
 for prefix, m in pairs(MODES) do
@@ -83,6 +89,9 @@ SCENES.card_write = after("stage_1_2", { clear = 9000,
   press = route(SCENES.stage_1_2.press, { 23000, "circle" }, { 24600, "circle" }, { 25200, "left" },
     { 25400, "circle" }) })
 SCENES.game_over = after("stage_1_1", { lives = 9000 })
+-- Loading a save or starting an extra mode shows NOW/K_325 plus a random number below 24 (title code 0x801D0E60, called
+-- at 0x801D17D0): here NEW GAME shows it too, and always K_341
+SCENES.now_loading = after("stage_1_1", { loading = 341 })
 
 local scene = SCENE and SCENE ~= "" and (SCENES[SCENE] or error("warp.lua: no scene " .. tostring(SCENE))) or nil
 local ram = function() return PCSX.getMemPtr() end
@@ -109,6 +118,7 @@ L.on_frame(function(n)
       ram()[GP + MODE] = scene.mode
       ram()[0x78814] = scene.group
       ram()[0x197802] = scene.pilot
+      if scene.lost then ram()[0x786FA] = scene.lost end
     end
     if scene.id and not (NOSKIP or scene.noskip) and n > PICK_END and n <= SKIP_END then
       if n % 600 == 0 then L.press("start", 6) end   -- Start skips movies and crawls, Circle does not
@@ -117,6 +127,11 @@ L.on_frame(function(n)
     -- a skip's Start that landed in the stage paused it (0x80078708 = 1 while paused): unpause
     if scene.id and not (NOSKIP or scene.noskip) and n > SKIP_END and n % 300 == 0 and ram()[0x78708] == 1 then
       L.press("start", 6)
+    end
+    if scene.loading and n < PICK_END and ram()[0x1D0E60] == 0x45 and ram()[0x1D0E62] == 0x43 and ram()[0x1D0E63] == 0x24 then
+      ram()[0x1D0E60] = scene.loading % 256          -- addiu $v1,$v0,0x145 becomes addiu $v1,$zero,<picture>
+      ram()[0x1D0E62] = 0x03
+      for i = 0, 3 do ram()[0x1D17C8 + i] = 0 end    -- the branch round the call
     end
     if n == (CLEAR or scene.clear) then ram()[0x7873E] = CLEARVAL or 0 end
     if n == (LIVES or scene.lives) then ram()[0x78740] = 0 end

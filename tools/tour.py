@@ -25,6 +25,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
+import engine  # noqa: E402
 import subs  # noqa: E402
 from check_rom import listed  # noqa: E402
 from skill import SKILL  # noqa: E402
@@ -145,9 +146,9 @@ def voice_plan(disc):
 
 def voice_addresses(disc):
     """{cue id: RAM address of its record}, walking the blob the way the engine does (asm/eng.asm xa_data)."""
-    work = ROOT / f"work/en/asm/d{disc}"
-    blob = (work / "voices.bin").read_bytes()
-    base = int(re.search(r"^(\S+) xa_data$", (work / "eng.sym").read_text(encoding="utf-8"), re.M | re.I)[1], 16)
+    symbols = (ROOT / f"work/en/asm/d{disc}/eng.sym").read_text(encoding="utf-8")
+    base = int(re.search(r"^(\S+) xa_data$", symbols, re.M | re.I)[1], 16)
+    blob = (ROOT / f"work/en/d{disc}/ENG.BIN").read_bytes()[base - engine.ENG_BASE:]       # the file on the disc
     cues, by_sound, out = subs.group(subs.read_cues(subs.VOICES)), subs.slots(), {}
     for track, file, channel, _ in subs.tracks():
         at = struct.unpack_from("<H", blob, 2 * track)[0]
@@ -259,7 +260,21 @@ def library(a, pool):
             sheet(f"library/l{few[0]:03d}", shots, a.original, 3, 4)
         return [f"library entry {e}: not reached" for e in part if e not in shown]
 
-    return [p for ps in pool.map(one, chunks(range(ENTRIES), ENTRIES_PER_RUN)) for p in ps]
+    def notice(job):
+        """What a page says instead: of an entry not met yet, and of a movie that is on another disc."""
+        kind, options, wanted = job
+        out, _ = emu(f"library_d1_{kind}", 1, 9000, ["warp.lua", "libview.lua"],
+                     {"SCENE": "library_entry", **options}, a.original)
+        shots = sorted([*out.glob("l*.png"), *out.glob("s*.png")])
+        kept = [p for i, p in enumerate(shots) if not i or p.read_bytes() != shots[i - 1].read_bytes()]
+        sheet(f"library/{kind}", kept, a.original)
+        return [] if len(kept) >= wanted else [f"library {kind}: only {len(kept)} different pictures"]
+
+    notices = [("locked", {"FIRST": 3, "LAST": 5, "LOCKED": 1}, 1),
+               ("movie", {"FIRST": 138, "LAST": 138, "MOVIE": 1}, 3)]
+    futures = [pool.submit(notice, job) for job in notices]
+    parts = pool.map(one, chunks(range(ENTRIES), ENTRIES_PER_RUN))
+    return [p for ps in [*parts, *(f.result() for f in futures)] for p in ps]
 
 
 def stage_scenes():
@@ -269,7 +284,12 @@ def stage_scenes():
     for disc in (1, 2, 3, 4):
         text = (DEBUG / f"scenes_d{disc}.tsv").read_text(encoding="utf-8")
         out += [(s, disc) for s in re.findall(r"^((?:stage|ex|r64|usa|ex_pilot\d)_\d_1)\t", text, re.M)]
-    return [(s, d) for s, d in out if not s.startswith("usa") or s == "usa_1_1"]
+    out = [(s, d) for s, d in out if not s.startswith("usa") or s == "usa_1_1"]
+    chapters = [(int(s[6]), s, d) for s, d in out if s.startswith("stage")]
+    # chapters 5-8 once for each pilot who may have died (without one they have no story scenes), and The Star Geppys
+    return ([(s, d) for s, d in out if not re.match(r"stage_[5-8]", s)]
+            + [(f"lost{p}_{n}_1", d) for n, _, d in chapters if n > 4 for p in (0, 1, 2)]
+            + [(f"star_{n}_1", d) for n, _, d in chapters])
 
 
 def stages(a, pool):
@@ -283,7 +303,8 @@ def stages(a, pool):
         newest = max(p.stat().st_mtime for p in [image(disc, a.original), *sources])
         if a.redo or not (log.is_file() and log.stat().st_mtime > newest and "final frame" in log.read_text("utf-8", "replace")):
             usa = scene.startswith("usa")
-            out, _ = emu(name, disc, a.frames * 2 if usa else a.frames, ["warp.lua", "autoplay.lua"],
+            last = a.frames * 2 if usa else a.frames * 5 // 4 if scene.endswith("_8_1") else a.frames   # 8: staff roll too
+            out, _ = emu(name, disc, last, ["warp.lua", "autoplay.lua"],
                          {"SCENE": scene, "NOSKIP": 1} | ({"GO_ON": 1} if usa else {}), a.original)
             if not a.original:
                 shutil.copy(QA / f"cover/strings_d{disc}.tsv", out / "strings.tsv")
@@ -302,7 +323,7 @@ def stages(a, pool):
 SCREENS = {
     **{s: (1, 1920, 4800, 120) for s in ("press_start", "main_menu", "load_menu", "data_load", "option", "controller",
                                          "extra_menu", "library_grid")},
-    "card_write": (1, 9000, 30000, 300), "game_over": (1, 9000, 45000, 300), "ending_usa": (3, 9000, 60000, 300),
+    "now_loading": (1, 3180, 4200, 30), "card_write": (1, 9000, 30000, 300), "game_over": (1, 9000, 45000, 300), "ending_usa": (3, 9000, 60000, 300),
     "ending_stage": (4, 9000, 60000, 300), "ending_ex": (4, 9000, 60000, 300), "ending_r64": (4, 9000, 60000, 300),
 }
 
