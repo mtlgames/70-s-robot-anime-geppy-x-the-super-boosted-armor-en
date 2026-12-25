@@ -19,6 +19,32 @@ def entries(data, base=0):
     return out
 
 
+def unpack(data, base=0):
+    """[(name, bytes), ...] for every member in the archive directory at `base`."""
+    return [(name, data[offset:offset + size]) for name, offset, size in entries(data, base)]
+
+
+def pack(members, header_align=0x1000):
+    """Build a resource archive from [(name, bytes), ...]. Directory header is 0x1000-aligned; members 4-byte aligned."""
+    dir_end = len(members) * 32
+    # Keep at least one zero terminator slot after the directory entries.
+    data_start = ((dir_end + 32 + header_align - 1) // header_align) * header_align
+    head = bytearray()
+    body = bytearray()
+    for name, raw in members:
+        encoded = name.encode("ascii")
+        if len(encoded) > 19:
+            raise ValueError(f"archive member name too long (max 19 bytes): {name!r}")
+        offset = data_start + len(body)
+        head += encoded.ljust(20, b"\0") + struct.pack("<3I", offset // 4, len(raw), 0)
+        body += raw
+        pad = (-len(body)) & 3
+        if pad:
+            body += b"\0" * pad
+    head += b"\0" * (data_start - len(head))
+    return bytes(head + body)
+
+
 if __name__ == "__main__":
     blob = Path(sys.argv[1]).read_bytes()
     for name, offset, size in entries(blob):

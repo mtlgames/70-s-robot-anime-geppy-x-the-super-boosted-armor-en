@@ -1,6 +1,7 @@
 # Disc layout and containers
 
 Verified on the four dumps (`rom.sha1`) with mkpsxiso 2.30 `dumpsxiso`, run from `work/ex/` with relative `-x d1..d4`.
+Rebuilding all four discs with `tools/build.py --verify` (mkpsxiso 2.30) is byte-identical to `rom.sha1`.
 
 ## Files
 - `SLPS_019.95..98`: the executable, **identical on all 4 discs** (verified, byte compare). PS-X EXE, entry 0x80026A74,
@@ -18,6 +19,8 @@ Directory of 32-byte entries from offset 0, while the entry starts with `..\`:
 `name[20]` NUL padded (`..\TIM\P_510.TIM`), `u32 offset/4`, `u32 size in bytes`, `u32 0`.
 Members are stored raw, 4-byte aligned. Types: TIM, TIZ, ANM (animation), EVT (event script, no text), DAT, MIM.
 Some archives hold further directories as members.
+All 426 `.BIN` archives across discs 1-4 have a `0x1000`-aligned directory header, 4-byte-aligned members, zero-byte
+gaps/tail, and repack byte-identically with `arc.pack(arc.unpack(raw))` (verified in `tests/test_identity.py`).
 
 ## TIZ: TIM with a compressed pixel block (verified: all 1715 unique images decode) - `tools/tim.py`
 TIM header and CLUT are stored plain. The pixel block keeps its rect, then:
