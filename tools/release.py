@@ -127,8 +127,8 @@ def make_patch(scripts, orig, built, out):
         # -C: a deeper match search (large_look,large_step,small_look,small_chain,small_lchain,max_lazy,long_enough).
         # At the -9 default a patch can store blocks of redrawn tilemaps and tiles inline although the original holds
         # the same 512 bytes elsewhere, and patchaudit.py refuses it; this finds them. large_step 1 runs out of
-        # memory on a 700 MB source.
-        cmd = [xdelta(), "-f", "-e", "-9", "-B", str(max(orig.stat().st_size, 1 << 20)), "-C", "8,2,4,4096,1024,512,512",
+        # memory on a 700 MB source, and 2 takes 5.2 GB: the owner's harness ends such a process when memory is short.
+        cmd = [xdelta(), "-f", "-e", "-9", "-B", str(max(orig.stat().st_size, 1 << 20)), "-C", "8,4,4,4096,1024,512,512",
                "-s", str(orig), str(built), str(out)]
     return subprocess.run(cmd, cwd=ROOT).returncode and "patch tool failed"
 

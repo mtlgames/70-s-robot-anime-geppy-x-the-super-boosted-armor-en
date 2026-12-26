@@ -3,7 +3,7 @@
 Unofficial English fan translation of **70's Robot Anime: Geppy-X - The Super Boosted Armor** (PlayStation, 4 discs,
 Aroma, 1999): the source text and tools that build the patch. No pre-patched discs.
 
-**Just want to play?** Download the patch from [Releases](../../releases) (when one is published) and follow its README
+**Just want to play?** Download the patch from [Releases](../../releases) and follow its README
 ([how to patch](docs/release/README.md)). This repository holds no game data you can play; you need your own dump of
 the Japanese game.
 
