@@ -2,7 +2,11 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release (not started). Phases 0-8 passed 2026-12-26.
+- **Phase:** 9. Release passed 2026-12-26: all phases are done.
+- **Release 1.0:** `release/GeppyX_EN_v1.0.zip` (not in git; four xdelta patches and README, SHA-1
+  `04860119c0ae4dd6eb2dbf787b6a82187fa193f8`), built by `python -X utf8 tools/release.py --version 1.0 --force` (about
+  35 minutes, 5 a disc to encode). Not published: the owner decides that. Agent playtests of every chapter are in
+  `docs/bugs.md`, all fixed or ruled.
 - **Phase 7:** `python -X utf8 tools/phase7.py` (phase 6, tests, build, `tools/romcheck.py`, `docs/polish.md` ticked).
   `romcheck.py` compares the built images with the dumps sector by sector: nothing outside the allowed places changes and
   no file moves. It found that redrawn archives came out shorter and pulled later files forward; they are now padded to
@@ -32,7 +36,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Seeing it:** `tools/debug/cards.py` (card messages), `tools/debug/voices.py` (cues in stages), `emu.py` with
   `tools/debug/warp.lua` and `--var NOSKIP=1` (crawl, opening, story scenes; scene names in `tools/debug/scenes_d*.tsv`),
   `tools/debug/regen.py` (84 scenes).
-- **Phase 8** (passed on the build of 2026-12-26 09:12; any rebuild needs the tour again, ~20 min with `--jobs 5`):
+- **Phase 8** (passed again on the release build; a rebuild that changes the discs needs the tour again):
   `python -X utf8 tools/phase8.py`: smoke; every tour run younger than the build; every subtitle drawn
   (`textcover.py`); every redrawn picture seen (`tools/pictures.py`, with `docs/pictures-shown.tsv` for the ones found by
   eye and `docs/pictures-unseen.tsv` for the 39 the game never shows: tutorial, two old eyecatch sets, unused cards);
@@ -55,8 +59,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (disc 4, before the last battle), whose transcript was once invented; the speakers marked `?` in `script/speakers.tsv`
   (187 cues, `FINALE3S` 47-54 first). An agent can't listen: worth a look by a player who knows Japanese.
 - **When memory is short:** `JOBS=2 python -X utf8 tools/build.py` (other projects' runs share this machine).
-- **Next:** phase 9: `tools/release.py`, README with the base ROM hashes and the staff list in English (D18), agent
-  playtests of every chapter on the release candidate.
+- **Next:** nothing planned. Player reports go through GitHub issues.
 - **Open bugs:** none.
 - **Waiting on the user:** (not blocking) physical keyboard input in the PCSX-Redux window is unconfirmed: keys posted
   to the unfocused window did not register, and taking focus unattended was avoided. Start

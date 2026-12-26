@@ -40,3 +40,4 @@ One line each: the reference file it belongs in, then the fact.
 - graphics.md §Survey: a by-eye survey of 1700 pictures missed a 40x11 gauge label, four mode logos and four "to be continued" strips. Before release, sweep every picture that has no entry again, large (9 per image), with read-only agents; 4 agents did 740 pictures in 30 s each.
 - emulator-qa.md §Agent playtest: playtester reports returned only as final messages are lost if the run is cut off; have each append to a report file as it goes.
 - platform-ps1.md: PCSX-Redux can crash (0xC0000005) reloading a savestate taken during a movie; continuous play and other save points are fine.
+- pipeline.md §Release: assets/release.py's xdelta -C "8,1,4,65536,8192,1024,1024" fails with 'xdelta3: out of memory' on 700 MB PS1 discs; "8,2,4,4096,1024,512,512" encodes (about 5 min a disc) and passes patchaudit on all discs; shallower chains left a 512-byte original block on disc 4.

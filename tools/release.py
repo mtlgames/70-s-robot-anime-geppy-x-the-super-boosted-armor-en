@@ -126,8 +126,9 @@ def make_patch(scripts, orig, built, out):
     else:  # -B: by default xdelta only matches within 64 MB, and a disc patch came out 994 MB instead of 8 MB
         # -C: a deeper match search (large_look,large_step,small_look,small_chain,small_lchain,max_lazy,long_enough).
         # At the -9 default a patch can store blocks of redrawn tilemaps and tiles inline although the original holds
-        # the same 512 bytes elsewhere, and patchaudit.py refuses it; this finds them (minutes, not seconds).
-        cmd = [xdelta(), "-f", "-e", "-9", "-B", str(max(orig.stat().st_size, 1 << 20)), "-C", "8,1,4,65536,8192,1024,1024",
+        # the same 512 bytes elsewhere, and patchaudit.py refuses it; this finds them. large_step 1 runs out of
+        # memory on a 700 MB source.
+        cmd = [xdelta(), "-f", "-e", "-9", "-B", str(max(orig.stat().st_size, 1 << 20)), "-C", "8,2,4,4096,1024,512,512",
                "-s", str(orig), str(built), str(out)]
     return subprocess.run(cmd, cwd=ROOT).returncode and "patch tool failed"
 
