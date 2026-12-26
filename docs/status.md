@@ -2,7 +2,11 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release passed 2026-12-26: all phases are done.
+- **Phase:** 9. Release passed 2026-12-26, then the owner's human QA began and changed the build.
+- **Human QA (open, started 2026-12-26):** `humanqa.py serve --orca --rom build/geppyx_en_disc1.cue` (`$SKILL/scripts`),
+  fixes after each session (`fix-when after`), reports in `work/qa/human/`, results in `docs/bugs.md`. `build/` is newer
+  than the 1.0 zip, **so that zip is out of date** (its option menus have dirty letters). When the owner is done: tour,
+  `phase8.py` and `release.py` again. Until then phases 8 and 9 stand only for the old build.
 - **Release 1.0:** `release/GeppyX_EN_v1.0.zip` (not in git; four xdelta patches and README, SHA-1
   `04860119c0ae4dd6eb2dbf787b6a82187fa193f8`), built by `python -X utf8 tools/release.py --version 1.0 --force` (about
   35 minutes, 5 a disc to encode). Not published: the owner decides that. Agent playtests of every chapter are in

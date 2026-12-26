@@ -135,8 +135,10 @@ class Picture:
             low = self.px[142:]
             upper = np.pad(low[:, :62], ((0, 0), (0, 4)), mode="edge")      # the last 4 columns aren't stored
             self.px = np.hstack([self.px[:142], np.vstack([upper, low[:, 62:]])])
-        self.raw = np.array(cluts[0], np.int32)
-        self.rgb = np.array([tim.rgb(v) for v in cluts[0]], np.int32)
+        # A 4-bit pixel reaches 16 colours; a longer row holds the game's other palettes (EYE_K_007: the lit line's).
+        row = cluts[0][:16] if self.mode == 0 else cluts[0]
+        self.raw = np.array(row, np.int32)
+        self.rgb = np.array([tim.rgb(v) for v in row], np.int32)
 
     def image(self):
         return Image.fromarray(self.rgb[self.px].astype(np.uint8))
@@ -146,6 +148,8 @@ class Picture:
         px = self.px
         if is_library(self.name):
             px = np.vstack([px[:, :128], np.hstack([px[:71, 128:190], px[71:, 128:]])])
+        if px.min() < 0 or px.max() >= (16 if self.mode == 0 else 256):     # would spill into the next pixel
+            raise ValueError(f"palette number {px.max()} doesn't fit a {4 if self.mode == 0 else 8}-bit pixel")
         flat = px.reshape(-1).astype(np.uint8)
         body = (flat[0::2] | flat[1::2] << 4).tobytes() if self.mode == 0 else flat.tobytes()
         pos = 8

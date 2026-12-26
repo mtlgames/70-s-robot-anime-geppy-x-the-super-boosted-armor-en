@@ -24,6 +24,18 @@ def test_untouched_pictures_keep_their_pixels():
         assert tim.parse(fresh)[1:] == tim.parse(data)[1:], pid
 
 
+def test_the_disc_gets_the_pixels_we_drew():
+    """EYE_K_007 (options menu) is 4-bit with a 48-colour row: numbers past 15 spilled into the next pixel."""
+    found = gfx.members()
+    name, digest = gfx.ids(found)["EYE_K_007"]
+    pic = gfx.Picture(name, found[name, digest][0])
+    gfx.draw(pic, gfx.specs()["EYE_K_007"])
+    assert (gfx.Picture(name, pic.pack()).px == pic.px).all()
+    pic.px[0, 0] = 16
+    with pytest.raises(ValueError, match="4-bit"):
+        pic.pack()
+
+
 def test_every_entry_names_a_picture_once():
     names = gfx.ids(gfx.members())
     entries = gfx.specs()

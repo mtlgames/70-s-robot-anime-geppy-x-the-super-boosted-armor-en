@@ -1,5 +1,11 @@
 # Bugs
 
+## Human QA (from 2026-12-26)
+
+- [x] 002: stray pixels in the option and controller menus' labels: fixed, `EYE\K_007`. It is 4-bit but its palette row
+  has 48 colours; `gfx.py` used numbers past 15, which spilled into the next pixel when packed. The preview PNGs, made
+  before packing, looked right. It was the only one of the 341 redrawn 4-bit pictures; `pack` now refuses such numbers.
+
 ## Agent playtest of the release candidate (phase 9, 2026-12-26)
 
 Five playtesters played every chapter from `tools/debug/play_states.py` states (session dirs `work/playtest2/`). A
