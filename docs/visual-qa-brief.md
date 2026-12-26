@@ -72,7 +72,15 @@ Standing non-bugs, `ok`:
   original puts it there too (entry 37);
 - "Demon King Devin (Voice: Goro Naya)": the gap before the bracket is there, a pale fang of the picture shows through it;
 - "...!" on a heavy title card looking like four dots (entry 143): the fourth is the foot of the exclamation mark;
-- the library's scroll arrows touching the corner of its text column without covering a letter.
+- the library's scroll arrows touching the corner of its text column without covering a letter;
+- a boss name card drawn see-through or dark against its picture ("Jellyfish Beast / CRAMGEI V3" over the Earth,
+  `pictures/stagecards_4`): the shot is from the card's fade, it stands in solid white before and after;
+- the CAUTION / WARNING box's small top line in red or orange against a red or orange sky (`pictures/signs_2`): the box
+  is half see-through and its colours are the original's;
+- an enemy's "ENERGY nn%" gauge crossing the score line or another gauge (`pictures/signs_3`): the gauge follows the
+  enemy, and the Japanese label crossed them the same way;
+- the upright yellow nameplates of the villains' loading picture (`pictures/signs_3`, "SCIENTIST A" and the others):
+  checked at 3x, each name is whole and inside its plate.
 
 ## Verdicts
 Write your verdict file once you have read every sheet, one line per id in the chunk:
