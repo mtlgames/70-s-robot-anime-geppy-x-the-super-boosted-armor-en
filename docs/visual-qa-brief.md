@@ -80,7 +80,11 @@ Standing non-bugs, `ok`:
 - an enemy's "ENERGY nn%" gauge crossing the score line or another gauge (`pictures/signs_3`): the gauge follows the
   enemy, and the Japanese label crossed them the same way;
 - the upright yellow nameplates of the villains' loading picture (`pictures/signs_3`, "SCIENTIST A" and the others):
-  checked at 3x, each name is whole and inside its plate.
+  checked at 3x, each name is whole and inside its plate;
+- the two "Transform" labels of the controller menu (`screens/controller`) running up to the slanted blue lines: the
+  Japanese labels end at the same column and touch the lines the same way;
+- the small board of wavy red lines in the protest crowd (`pictures/signs`, beside "NO PRICE HIKES"): scribble in the
+  original art, five wavy strokes and no letters (checked at 10x).
 
 ## Verdicts
 Write your verdict file once you have read every sheet, one line per id in the chunk:
