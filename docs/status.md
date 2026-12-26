@@ -2,15 +2,17 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release passed 2026-12-26, then the owner's human QA began and changed the build.
-- **Human QA (open, started 2026-12-26):** `humanqa.py serve --orca --rom build/geppyx_en_disc1.cue` (`$SKILL/scripts`),
-  fixes after each session (`fix-when after`), reports in `work/qa/human/`, results in `docs/bugs.md`. `build/` is newer
-  than the 1.0 zip, **so that zip is out of date** (its option menus have dirty letters). When the owner is done: tour,
-  `phase8.py` and `release.py` again. Until then phases 8 and 9 stand only for the old build.
+- **Phase:** 9. Done: 1.0 published 2026-12-27 (repo public, release `v1.0`; D22).
+- **Human QA:** closed by the owner 2026-12-26 ("all good"). One report, 002, fixed and in 1.0 (`docs/bugs.md`); the
+  records are in `work/qa/human/`.
 - **Release 1.0:** `release/GeppyX_EN_v1.0.zip` (not in git; four xdelta patches and README, SHA-1
-  `04860119c0ae4dd6eb2dbf787b6a82187fa193f8`), built by `python -X utf8 tools/release.py --version 1.0 --force` (about
-  35 minutes, 5 a disc to encode). Not published: the owner decides that. Agent playtests of every chapter are in
-  `docs/bugs.md`, all fixed or ruled.
+  `dab647fcc86bc15a7a1aecab851395c633f0aee7`, the same file as on GitHub), built by
+  `python -X utf8 tools/release.py --version 1.0 --force` (about 35 minutes, 5 a disc to encode). If a patch step dies
+  with exit code 1 and no message, another project's harness ended it for memory: run that disc again. Agent playtests of
+  every chapter are in `docs/bugs.md`, all fixed or ruled.
+- **Cleaned 2026-12-27** (`tools/clean.py --yes`): `build/`, most of `work/` and the emulators in `tools/` are gone.
+  Before new work: `fetch_emu.py` for each tool under Paths in `AGENTS.md`, `python -X utf8 tools/build.py`, then
+  `tools/debug/regen.py`. A new release needs a fresh tour.
 - **Phase 7:** `python -X utf8 tools/phase7.py` (phase 6, tests, build, `tools/romcheck.py`, `docs/polish.md` ticked).
   `romcheck.py` compares the built images with the dumps sector by sector: nothing outside the allowed places changes and
   no file moves. It found that redrawn archives came out shorter and pulled later files forward; they are now padded to
